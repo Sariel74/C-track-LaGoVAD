@@ -1,0 +1,12 @@
+torch>=2.6,<3
+transformers>=4.57,<5
+lightning>=2.5,<3
+torchmetrics
+einops
+PyYAML
+decord
+matplotlib
+numpy
+Pillow
+av
+tqdm

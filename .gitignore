@@ -1,0 +1,40 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Model weights
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+/clip16/
+/upstream/ckpts/
+
+# Local datasets and videos
+/data/
+/dataset/
+/C_track_test/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Caches and generated local outputs
+.cache/
+.cache_lagovad/
+local_scores/
+local_results/
+*.npz
+
+# Local secrets
+.env
+.env.*

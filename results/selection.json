@@ -1,0 +1,493 @@
+{
+  "selected": 14,
+  "trials": [
+    {
+      "id": 0,
+      "name": "官方文本条件异常分",
+      "kind": "official",
+      "policy": {
+        "decoder": "threshold",
+        "smooth": 0,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -3.4848251820926004
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 27,
+        "fp": 427,
+        "fn": 93,
+        "precision": 0.05947136563876652,
+        "recall": 0.225,
+        "f1": 0.09407665505226481,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 10,
+        "start_mae_frames": 117.5925925925926,
+        "end_mae_frames": 83.77777777777777
+      }
+    },
+    {
+      "id": 1,
+      "name": "官方文本匹配分",
+      "kind": "similarity",
+      "policy": {
+        "decoder": "threshold",
+        "smooth": 0,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -2.29867410709118
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 15,
+        "fp": 152,
+        "fn": 105,
+        "precision": 0.08982035928143713,
+        "recall": 0.125,
+        "f1": 0.10452961672473868,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 3,
+        "start_mae_frames": 127.2,
+        "end_mae_frames": 65.86666666666666
+      }
+    },
+    {
+      "id": 2,
+      "name": "匹配分与异常分融合",
+      "kind": "combine",
+      "policy": {
+        "decoder": "threshold",
+        "smooth": 0,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -2.5481466812923035
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 15,
+        "fp": 155,
+        "fn": 105,
+        "precision": 0.08823529411764706,
+        "recall": 0.125,
+        "f1": 0.10344827586206896,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 3,
+        "start_mae_frames": 127.2,
+        "end_mae_frames": 65.86666666666666
+      }
+    },
+    {
+      "id": 3,
+      "name": "异常与正常描述对照",
+      "kind": "paired",
+      "policy": {
+        "decoder": "threshold",
+        "smooth": 0,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -6.793585630745723
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 14,
+        "fp": 207,
+        "fn": 106,
+        "precision": 0.06334841628959276,
+        "recall": 0.11666666666666667,
+        "f1": 0.08211143695014662,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 7,
+        "start_mae_frames": 58.857142857142854,
+        "end_mae_frames": 25.214285714285715
+      }
+    },
+    {
+      "id": 4,
+      "name": "双描述与正常场景对照",
+      "kind": "expanded",
+      "policy": {
+        "decoder": "threshold",
+        "smooth": 0,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -6.752534060708407
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 16,
+        "fp": 223,
+        "fn": 104,
+        "precision": 0.06694560669456066,
+        "recall": 0.13333333333333333,
+        "f1": 0.08913649025069638,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 6,
+        "start_mae_frames": 100.125,
+        "end_mae_frames": 85.3125
+      }
+    },
+    {
+      "id": 5,
+      "name": "文本匹配加时序去碎片",
+      "kind": "similarity",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 3,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -2.0789391592617683
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 14,
+        "fp": 15,
+        "fn": 106,
+        "precision": 0.4827586206896552,
+        "recall": 0.11666666666666667,
+        "f1": 0.18791946308724833,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 3,
+        "start_mae_frames": 148.5,
+        "end_mae_frames": 52.642857142857146
+      }
+    },
+    {
+      "id": 6,
+      "name": "双描述加时序去碎片",
+      "kind": "expanded",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 1,
+        "extension": 0.08,
+        "gap": 0,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -6.480869061502916
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 16,
+        "fp": 69,
+        "fn": 104,
+        "precision": 0.18823529411764706,
+        "recall": 0.13333333333333333,
+        "f1": 0.15609756097560976,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 5,
+        "start_mae_frames": 85.5,
+        "end_mae_frames": 105.4375
+      }
+    },
+    {
+      "id": 7,
+      "name": "训练轻量校准层",
+      "kind": "learned",
+      "policy": {
+        "decoder": "threshold",
+        "smooth": 0,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": 0.4638527036931949
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 14,
+        "fp": 132,
+        "fn": 106,
+        "precision": 0.0958904109589041,
+        "recall": 0.11666666666666667,
+        "f1": 0.10526315789473684,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 4,
+        "start_mae_frames": 131.0,
+        "end_mae_frames": 144.5
+      }
+    },
+    {
+      "id": 8,
+      "name": "校准层加时序去碎片",
+      "kind": "learned",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 1,
+        "extension": 0.25,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": 0.9530475962715363
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 13,
+        "fp": 20,
+        "fn": 107,
+        "precision": 0.3939393939393939,
+        "recall": 0.10833333333333334,
+        "f1": 0.16993464052287582,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 3,
+        "start_mae_frames": 159.30769230769232,
+        "end_mae_frames": 44.92307692307692
+      }
+    },
+    {
+      "id": 9,
+      "name": "官方异常分加时序去碎片",
+      "kind": "official",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 0,
+        "extension": 0.25,
+        "gap": 1,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -3.2473681807682433
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 26,
+        "fp": 89,
+        "fn": 94,
+        "precision": 0.22608695652173913,
+        "recall": 0.21666666666666667,
+        "f1": 0.22127659574468084,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 9,
+        "start_mae_frames": 86.92307692307692,
+        "end_mae_frames": 76.53846153846153
+      }
+    },
+    {
+      "id": 10,
+      "name": "融合分加时序去碎片",
+      "kind": "combine",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 3,
+        "extension": 0,
+        "gap": 0,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -2.326547712161623
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 14,
+        "fp": 15,
+        "fn": 106,
+        "precision": 0.4827586206896552,
+        "recall": 0.11666666666666667,
+        "f1": 0.18791946308724833,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 3,
+        "start_mae_frames": 150.21428571428572,
+        "end_mae_frames": 52.5
+      }
+    },
+    {
+      "id": 11,
+      "name": "官方检测头改动：视觉权重 25%",
+      "kind": "gate25",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 3,
+        "extension": 0.08,
+        "gap": 1,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -6.650305841248611
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 15,
+        "fp": 36,
+        "fn": 105,
+        "precision": 0.29411764705882354,
+        "recall": 0.125,
+        "f1": 0.17543859649122806,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 6,
+        "start_mae_frames": 171.13333333333333,
+        "end_mae_frames": 108.53333333333333
+      }
+    },
+    {
+      "id": 12,
+      "name": "官方检测头改动：视觉权重 50%",
+      "kind": "gate50",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 3,
+        "extension": 0.25,
+        "gap": 0,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -4.949142368777045
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 14,
+        "fp": 30,
+        "fn": 106,
+        "precision": 0.3181818181818182,
+        "recall": 0.11666666666666667,
+        "f1": 0.17073170731707318,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 6,
+        "start_mae_frames": 150.42857142857142,
+        "end_mae_frames": 102.0
+      }
+    },
+    {
+      "id": 13,
+      "name": "官方检测头改动：视觉权重 75%",
+      "kind": "gate75",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 3,
+        "extension": 0.25,
+        "gap": 1,
+        "minimum": 1,
+        "prominence": 0,
+        "threshold": -3.2887415094046757
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 14,
+        "fp": 30,
+        "fn": 106,
+        "precision": 0.3181818181818182,
+        "recall": 0.11666666666666667,
+        "f1": 0.17073170731707318,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 6,
+        "start_mae_frames": 129.14285714285714,
+        "end_mae_frames": 96.64285714285714
+      }
+    },
+    {
+      "id": 14,
+      "name": "局部区间参数复查 1",
+      "kind": "official",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 0,
+        "extension": 0.20500000000000002,
+        "gap": 1,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -3.2473681807682433
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 28,
+        "fp": 95,
+        "fn": 92,
+        "precision": 0.22764227642276422,
+        "recall": 0.23333333333333334,
+        "f1": 0.23045267489711935,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 9,
+        "start_mae_frames": 122.07142857142857,
+        "end_mae_frames": 71.85714285714286
+      }
+    },
+    {
+      "id": 15,
+      "name": "局部区间参数复查 2",
+      "kind": "official",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 0,
+        "extension": 0.20500000000000002,
+        "gap": 1,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -3.2473681807682433
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 28,
+        "fp": 95,
+        "fn": 92,
+        "precision": 0.22764227642276422,
+        "recall": 0.23333333333333334,
+        "f1": 0.23045267489711935,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 9,
+        "start_mae_frames": 122.07142857142857,
+        "end_mae_frames": 71.85714285714286
+      }
+    },
+    {
+      "id": 16,
+      "name": "局部区间参数复查 3",
+      "kind": "official",
+      "policy": {
+        "decoder": "hysteresis",
+        "smooth": 0,
+        "extension": 0.20500000000000002,
+        "gap": 1,
+        "minimum": 2,
+        "prominence": 0,
+        "threshold": -3.2473681807682433
+      },
+      "development": {
+        "iou_threshold": 0.5,
+        "tp": 28,
+        "fp": 95,
+        "fn": 92,
+        "precision": 0.22764227642276422,
+        "recall": 0.23333333333333334,
+        "f1": 0.23045267489711935,
+        "negative_queries": 13,
+        "negative_queries_with_predictions": 9,
+        "start_mae_frames": 122.07142857142857,
+        "end_mae_frames": 71.85714285714286
+      }
+    }
+  ],
+  "learned": {
+    "offset": [
+      -3.799452781677246,
+      -3.909336566925049,
+      -6.962858200073242,
+      -7.0423455238342285,
+      -3.266761064529419,
+      -3.289435863494873,
+      -3.1916332244873047
+    ],
+    "scale": [
+      0.9482215046882629,
+      1.6097713708877563,
+      3.1749792098999023,
+      3.0453317165374756,
+      1.3304826021194458,
+      1.3476063013076782,
+      2.2791249752044678
+    ],
+    "weight": [
+      -0.014107976108789444,
+      0.2361552119255066,
+      0.1386675089597702,
+      0.20229651033878326,
+      0.010008985176682472,
+      0.01253434456884861,
+      0.32862845063209534
+    ]
+  }
+}
