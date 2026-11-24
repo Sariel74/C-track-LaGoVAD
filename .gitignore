@@ -38,3 +38,33 @@ local_results/
 # Local secrets
 .env
 .env.*
+
+# External research datasets
+/data_external/
+
+# Additional local model and video files
+/weights/
+*.webm
+*.m4v
+*.mpeg
+*.mpg
+
+# Credentials and local proxy configuration
+.ssh/
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+/.proxy/
+/.proxy.local.*
+/.local_proxy/
+/.flclash/
+/.clash/
+/proxy.local.*
+/proxy.yaml
+/proxy.yml
+/proxy.json
+/proxy.env

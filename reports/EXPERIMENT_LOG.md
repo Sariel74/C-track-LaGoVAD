@@ -1,0 +1,56 @@
+# 实验日志
+
+时间采用 Asia/Shanghai。新增实验追加到文末。历史条目来自已保存的记录，缺失的信息明确标注。
+
+## 导入前记录 · 竞赛 C 题迭代，确切运行日期未记录
+
+随首次导入保存了 `RESULTS.md`、`RUN.md` 及 `results/` 的第 0–16 轮记录。原记录使用 40 段开发数据与 75 段测试数据，CPU BF16、2 帧/秒、128 像素。原记录基线测试 F1 为 0.120，开发集所选第 14 轮测试 F1 为 0.248，测试 Precision 0.237、Recall 0.260。每轮指标、匹配标准和执行命令见对应文件。当前会话未复跑这批数据，不能将这些指标与后续校园数据集 AUC 直接比较。
+
+## 2026-11-24 · Avenue 原版基线
+
+- 数据为官方 21 段测试 AVI，15,324 帧，3,712 正帧。25 FPS，640×360。每 8 帧采样，224×224 输入。
+- 使用原版 LaGoVAD 与 CLIP ViT-B/16，CPU float32。通用英文查询、环境和权重位置见 [HANDOFF.md](HANDOFF.md)。
+- 实测全帧 ROC-AUC 0.507119，AP 0.295511，最大分数 0.050709。固定 0.50 阈值下 0 预测区间，对 74 个标注区间的时间 IoU-mF1 为 0。
+- 历史结果在本地 `local_results/avenue/`。逐帧表曾被重复运行部分覆盖，见下一条。复跑应使用独立目录。
+
+~~~powershell
+& .\.venv\Scripts\python.exe .\avenue_baseline.py --threads 8 --batch-size 16
+~~~
+
+## 2026-11-24 · 单视频体验与推理诊断
+
+- 交互输入已验证能进入 `query_captions`。视频 04 中，输入“有人在跑步”传给模型 `a person running`，峰分 0.0069，峰位 15.36 秒，固定阈值下无区间。
+- 独立完整复跑得 AUC 0.507119，采用作者 FFmpeg JPEG 流程并保留同一查询得 0.509085。权重、标签、分支、激活和帧对齐检查通过。旧基线 CSV 检查时只有前 9 段、8,626 行，旧指标却记录了 21 段。完整诊断证据另存于本机 Codex 输出 `LaGoVAD_diagnosis/`。
+- 历史诊断使用一次性脚本，真实运行参数已记录于报告。该诊断入口未加入本仓库。
+
+~~~powershell
+& .\.venv\Scripts\python.exe .\avenue_demo.py
+~~~
+
+## 2026-11-24 · 实验 B，Avenue 六条固定查询
+
+- 测试 21 段、15,324 帧，使用同一套原版权重、固定采样和二分类异常分。按下列固定查询分别运行。AUC 的标签为普通异常掩码。
+- 通用异常 `0.507119`，摔倒 `0.506991`，打斗 `0.512275`，逆向行走 `0.507773`，奔跑 `0.507411`，抛包 `0.506994`。数值均为实测全帧 ROC-AUC。
+- 正常帧分数的逐视频中位数约 0.002239–0.021532。通用查询同视频帧对 AUC 为 0.501441，跨视频帧对为 0.507423。另五条查询的时间排序中位 Spearman 均超过 0.998。
+- 结果目录 `local_results/experiment_B_avenue_queries_20261124_204418_326083/`，含 21 张对照曲线、逐视频 AUC、行为片段对照和逐帧分数。
+
+## 2026-11-24 · 实验 A，ShanghaiTech 固定通用查询
+
+- 107 段、40,791 帧、17,326 正帧。使用经独立标注校验的测试划分，采样 5,192 张 856×480 JPEG。预处理、模型与通用查询同上，25 FPS 只适用于 Avenue。
+- 实测全帧 ROC-AUC 0.470248，106 段可计算视频平均 AUC 0.498786。同视频帧对 AUC 0.497866，跨视频帧对 0.470021。正常帧分数的逐视频中位数约 0.002567–0.020621。
+- 结果目录 `local_results/experiment_A_shanghaitech_20261124_205353_478859/`。对照报告另存于本机 Codex 输出 `LaGoVAD_AB/`。
+- 官方下载入口返回 403 后从公开测试镜像提取样本；107 份标签与独立公开副本逐字节一致。数据来源见 [ShanghaiTech 官方页](https://svip-lab.github.io/dataset/campus_dataset.html)、[测试镜像](https://www.kaggle.com/datasets/mohammedabyan/shanghaitech-testing-dataset) 和 [标注交叉校验来源](https://github.com/fjchange/MIST_VAD/tree/master/data/test_frame_mask)。
+
+### A/B 历史运行命令
+
+当时的运行器仍在本机临时目录，复现需同时保留该脚本、已验证的数据目录、标注清单和本仓库源码。它不随这次交接提交同步。两个入口默认写入带时间戳的独立目录。
+
+~~~powershell
+$runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_experiments.py'
+& .\.venv\Scripts\python.exe -u $runner (Get-Location).Path avenue
+& .\.venv\Scripts\python.exe -u $runner (Get-Location).Path shanghaitech
+~~~
+
+## 2026-11-24 · 建立协作与交接规则
+
+本次未运行新实验。核验前述 A/B 已保存指标及当前环境，建立交接文档并检查 Git 上传范围。历史结果保留原位置。
