@@ -54,3 +54,7 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 ## 2026-11-24 · 建立协作与交接规则
 
 本次未运行新实验。核验前述 A/B 已保存指标及当前环境，建立交接文档并检查 Git 上传范围。历史结果保留原位置。
+
+## 2026-11-25 · 首次同步至私有 GitHub
+
+本次未运行新实验。按用户授权创建 Sariel74/C-track-LaGoVAD，配置远程 origin。首次 Push 后核验远程 main 对应本地提交 8042493。数据、权重、视频、缓存和本地的实验明细在项目忽略范围内。

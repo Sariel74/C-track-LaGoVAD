@@ -1,24 +1,20 @@
 # C-track-LaGoVAD 最新交接
 
-更新于 2026-11-24，Asia/Shanghai。
+更新于 2026-11-25，Asia/Shanghai。
 
 ### 1. 本次任务
 
-建立 Codex 与 ChatGPT 的长期交接规范。检查了现有项目、Git 状态、远程配置及忽略规则。将此前已验证的 Avenue 基线和单视频体验脚本纳入版本管理。此次未运行新实验。最近完成的研究是原版 LaGoVAD 的推理诊断，以及 ShanghaiTech 和 Avenue 两组固定查询对照。
+在用户授权后，在 Sariel74 账号下创建私有仓库 C-track-LaGoVAD，配置本地远程 `origin`，将本地 `main` 首次推送至 GitHub，并核对远程分支指向已审核的提交。此次未运行新实验。最近完成的研究仍为原版推理诊断及 ShanghaiTech、Avenue 两组固定查询对照。
 
 ### 2. 修改的代码
 
-| 操作 | 文件 | 用途 |
-|---|---|---|
-| 新增 | `AGENTS.md` | 仓库级协作、实验记录和 Git 规则 |
-| 新增 | `reports/HANDOFF.md` | 最新任务与研究状态 |
-| 新增 | `reports/EXPERIMENT_LOG.md` | 按时间保留历史实验和口径 |
-| 新增 | `reports/CHANGELOG.md` | 记录代码、功能和文件变化 |
-| 修改 | `.gitignore` | 保留原规则，补充本地权重、视频、密钥和代理配置的忽略范围 |
-| 纳入跟踪 | `avenue_baseline.py` | 使用原版权重验证 Avenue 数据、生成逐帧分数、区间、图及指标 |
-| 纳入跟踪 | `avenue_demo.py` | 手动选择视频和输入查询，同一段视频可复用图像特征 |
+| 文件 | 变化 |
+|---|---|
+| `reports/HANDOFF.md` | 更新最新任务和 GitHub 同步状态 |
+| `reports/EXPERIMENT_LOG.md` | 追加本次同步记录，注明没有新增实验 |
+| `reports/CHANGELOG.md` | 记录首次建立私有远程及分支跟踪 |
 
-无删除文件。模型源码位于 `upstream/`。竞赛适配入口 `infer.py`、`lago.py`、`encoder.py` 与原版对照入口需区分。
+远程地址保存在本地 Git 配置中。模型和实验代码未在本次调整，历史结果保留原位置。
 
 ### 3. 实验环境
 
@@ -72,7 +68,7 @@ ChatGPT 优先审查如何用独立视频构造带动作起止时间的匹配/�
 
 ### 8. Git 信息
 
-- 当前分支 `main`。写入前的最新提交为 `1009ed2 Import C Track LaGoVAD project`。
-- 本交接文件与 `Establish project handoff and track Avenue tools` 同次本地提交。以 `git log -1 --oneline` 查询提交后最新短哈希。
-- 本次范围内的文件纳入该本地提交。可用 `git status --short --branch` 查看当前是否另有改动。
-- 项目尚无配置的 GitHub 远程仓库，未 Push。建议用户确认 GitHub 所属账号或组织和私有仓库 `C-track-LaGoVAD` 的地址后，再配置 `origin` 并授权首次 Push。
+- 当前分支 `main`，跟踪 `origin/main`。
+- 远程为 [Sariel74/C-track-LaGoVAD](https://github.com/Sariel74/C-track-LaGoVAD)，已通过 GitHub 确认是私有仓库。
+- 首次 Push 已成功，远程 `main` 当时与本地 `8042493 Establish project handoff and track Avenue tools` 一致。本次追加的交接文件另作同步记录提交。
+- 用 `git log -1 --oneline` 查询最新提交，用 `git status --short --branch` 查看未提交改动及与远程同步状态。GitHub 上可直接阅读 `reports/`。
