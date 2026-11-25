@@ -69,3 +69,7 @@
 ## 2026-11-26 · 记录 JupyterLab 传输和云端预检
 
 更新 `CLOUD_HANDOFF.md`、`reports/AUTODL_SSH_STATUS.md`、`reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md` 和本文件。补录上传失败位置、成功传输、权重校验、CUDA 实测与独立环境安装恢复命令。代码和模型无修改。
+
+## 2026-11-26 · 记录 RTX 3090 安装完成与 CUDA 推理
+
+更新 `CLOUD_HANDOFF.md`、`reports/AUTODL_SSH_STATUS.md`、`reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md` 和本文件。记录缓存续装、软件包校验、Decord 包装修正、模型权重加载与合成视频实测。未修改共享代码或模型结构。

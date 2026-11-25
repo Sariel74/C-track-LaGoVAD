@@ -34,6 +34,6 @@
 
 ## 当前部署状态
 
-已经通过现有实例的 JupyterLab 上传并校验比赛和官方两个 Git bundle 及配套权重，随后在数据盘克隆为两个独立目录。基础 CUDA 运算通过。独立 Python 3.11.9 和 FFmpeg 4.3 已就绪，PyTorch 2.6 的官方下载过慢，已结束安装进程。无视频模型加载待补齐依赖后执行，UCF 视频尚未下载。 [连接排查和部署进度](reports/AUTODL_SSH_STATUS.md)
+CUDA 独立运行环境已安装并通过 `pip check`。作者 LaGoVAD 与 CLIP 权重完整加载到 RTX 3090。合成视频 48 帧抽取 6 帧，六个分数均有限。LaGoVAD 前向 0.242 秒，显存峰值分配 691.8 MiB。本次保持原实例运行。 [连接、安装与实测](reports/AUTODL_SSH_STATUS.md)
 
-预检日志位于 `/root/autodl-tmp/preflight-3090.log`、`/root/autodl-tmp/preflight-3090-resume.log` 和 `/root/autodl-tmp/preflight-3090-ffmpeg.log`。完成无视频验证后，先用合法可用的少量视频查实际显存、速度和帧对齐。 [部署步骤](docs/cloud/CLOUD_SETUP.md) · [复现清单](docs/cloud/REPRODUCTION_CHECKLIST.md)
+运行记录保存在 `/root/autodl-tmp/lagovad-3090-resume-20261126.RB96fi/`。首次下载超时后以校验过的软件源续装。Decord 0.6.0 的本地 wheel 仅修正了包装标签和校验清单。UCF-Crime 数据和 290 段评估仍待确认。 [最新交接](reports/HANDOFF.md) · [部署步骤](docs/cloud/CLOUD_SETUP.md)
