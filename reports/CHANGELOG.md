@@ -33,3 +33,8 @@
 ## 2026-11-25 · 记录 Intel XPU 兼容性测试
 
 - 新增 `reports/XPU_TEST.md`，更新交接与实验日志。独立环境、测试脚本及适配副本存于项目外。
+
+## 2026-11-25 · 准备 AutoDL 官方复现
+
+- 项目外独立克隆作者仓库，提供 `CLOUD_SETUP.md`、`REPRODUCTION_CHECKLIST.md` 和 `cloud/`。
+- 更新三份交接文档。比赛项目源码、PyCharm 环境和实验结果保留。

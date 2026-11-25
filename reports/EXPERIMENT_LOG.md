@@ -70,3 +70,9 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 - Windows 11，驱动 32.0.101.7026，独立 Python 3.11.18、PyTorch 2.8.0+xpu 和 Transformers 4.56.0。XPU 识别到一台 Intel Arc 140T。随机 256×256 矩阵乘法与 GELU 通过。
 - 现有 Avenue 测试视频 01.avi 的 8 张采样帧跑通了官方 CLIP ViT-B/16 和 LaGoVAD 权重。8×512 特征与 1×8 异常分数均为有限值且位于 XPU。CLIP／LaGoVAD 单次前向分别为 0.708／2.076 秒，XPU 峰值分配约 723 MiB。
 - 运行命令、权重哈希与副本改动见 [XPU 兼容性报告](XPU_TEST.md)。本次未计算 AUC。
+
+## 2026-11-25 · AutoDL RTX 4090 正式复现准备
+
+- 本次未运行新实验。独立克隆作者提交 `e2b93f8`，核对发行权重和 OpenAI CLIP 哈希。对官方 ZIP 只查目录索引，匹配 290 个测试文件，无视频载荷下载。
+- 准备单卡 CUDA 12.4 环境、数据筛选、评估入口和存档脚本。本机验证 Bash/Python 语法、合成数据筛选和权重加载，未做模型前向。
+- 云端尚未创建。UCF-Crime ROC-AUC 和 AP 未测，81.12% 为论文参考。

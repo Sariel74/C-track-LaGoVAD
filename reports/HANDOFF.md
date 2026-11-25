@@ -4,38 +4,40 @@
 
 ### 1. 本次任务
 
-在项目外建立独立 `xpu_test` 环境，验证 Intel Arc 140T 能运行官方 CLIP ViT-B/16 和官方 LaGoVAD 发布权重。1 个短窗口的完整推理通过。 [XPU 验证报告](XPU_TEST.md)
+为 RTX 4090 AutoDL 环境准备论文 UCF-Crime 复现。已在比赛项目外完整克隆作者仓库并固定 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`。部署准备完成，尚未租用实例或启动正式实验。
 
 ### 2. 修改的代码
 
-- 新增 `reports/XPU_TEST.md`，记录源码审查、实测数据、权重哈希和命令。
-- 更新 `reports/HANDOFF.md`，追加 `reports/EXPERIMENT_LOG.md` 与 `reports/CHANGELOG.md`。
-- 项目外 `C:/Users/13288/Documents/Codex/LaGoVAD_XPU_20261125/` 新增两个测试入口和独立环境。源代码副本只适配 `src/models/LaGoVAD/modeling_clip.py` 的 Transformers 接口和本地文本权重加载。项目原环境与原始源码保留。
+- 比赛项目仅更新 `reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md`、`reports/CHANGELOG.md`。
+- 独立仓库位于 `C:/Users/13288/Documents/Codex/LaGoVAD-official-reproduction`。其中新增 `CLOUD_SETUP.md`、`REPRODUCTION_CHECKLIST.md` 与 `cloud/`。部署文件覆盖环境配置、安装、校验、数据整理、官方入口适配和一键运行。
+- 独立仓库的官方跟踪文件与提交内容一致。官方模型代码、原始权重、比赛适配和 PyCharm 环境保留。权重后续直接传到私有实例，留在 Git 排除范围内。
 
 ### 3. 实验环境
 
-Windows 11 家庭版中文版 25H2（26200.9974），Core Ultra 7 255H、Intel Arc 140T，Windows 显卡驱动 32.0.101.7026。测试用 Python 3.11.18、PyTorch 2.8.0+xpu、TorchVision 0.23.0+xpu、Transformers 4.56.0、Lightning 2.3.3、PyAV 16.1.0、NumPy 1.26.4。XPU 检测到 1 台设备。CUDA 不可用。
+本地 Windows 11、Core Ultra 7 255H、Intel Arc 140T。使用独立 Python 3.11.18、PyTorch 2.8.0+xpu、Transformers 4.56.0 环境做非推理验证。云端目标是 Linux x86-64、单张 RTX 4090、兼容 CUDA 12.4 的 NVIDIA 驱动、Python 3.11.9、Torch 2.6.0+cu124、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3、Decord 0.6.0 和 FFmpeg 4.3 作者构建。云端尚未创建。
 
 ### 4. 实验设置
 
-作者发布的 `best.ckpt` 和 `config.yaml`，OpenAI CLIP ViT-B/16 TorchScript 视觉编码及同型号本地文本权重。使用现有 Avenue 测试视频 `01.avi`，640×360、25 FPS，取 0 到 56 帧内每 8 帧一张，输入 224×224。分类提示来自作者 UCF 类别与 verbalizer，随机种子 7，使用 `sigmoid(cls_bin_logits)`。执行命令与哈希见 [XPU 验证报告](XPU_TEST.md)。
+- 从作者发行 ZIP 复用 `best.ckpt` 和 `config.yaml`，检查 ZIP CRC 和成员哈希。OpenAI CLIP ViT-B/16 的 TorchScript 视觉权重和同型号文本权重已就位。独立仓库 `cloud/weights.sha256` 记录各文件哈希。
+- 采用作者固定的 UCF-Crime 测试标注，290 个视频，150 正常、140 异常。官方 ZIP 中央目录核对通过，整包约 103 GB，测试文件约 8 GB。正式运行保留原视频 FPS，实际 FPS 未测。
+- 官方抽帧为每 8 帧，零基从第 4 帧开始，224×224 直接缩放，CLIP 归一化，批大小 256。作者评估以 `class_names=verbalizer(classes)`、随机种子 7、512 时间步块和 `cls_bin_logits.sigmoid()` 聚合全测试集。
+- 云端命令顺序为 `bash cloud/install.sh "$REPRO_ENV"`、激活 conda、`python cloud/stage_ucf.py --data-root "$UCF_DATA" --source <官方ZIP或目录>`、`bash cloud/run_ucf.sh "$UCF_DATA" "$RUN"`。完整参数、上传下载及开关机流程见独立目录的 `CLOUD_SETUP.md`。
 
 ### 5. 实验结果
 
-- 随机矩阵乘法与 GELU 在 `xpu:0` 输出有限的 256×256 张量。
-- CLIP 特征 8×512，LaGoVAD 异常分数 1×8，全部有限且位于 `xpu:0`。分数 0.0027238–0.0030915。
-- 单次计时，模型加载 2.968 秒、CLIP 0.708 秒、LaGoVAD 2.076 秒。PyTorch XPU 峰值分配约 723 MiB，峰值保留 746 MiB。
-- 没有训练、没有测量新的 AUC。论文表 2 的 UCF-Crime 81.12% 官方 CUDA 复现仍停在本机缺 NVIDIA CUDA 的预检阶段。原 Avenue、ShanghaiTech 实测见 [实验日志](EXPERIMENT_LOG.md)。
+本次未运行新实验。Bash 和 Python 语法、固定提取器接入、290 条合成文件的归档筛选与特征校验、权重哈希全部通过。本地检查 CLIP 文本和 LaGoVAD 载入通过，LaGoVAD 加载 88 个键，CLIP 文本另载 196 个键，意外键 0。未运行模型前向。论文 **81.12% AUC** 仍是参考值，本次 AUC、AP 和百分点差均未测。之前的 8 帧 XPU 兼容性见 [XPU_TEST.md](XPU_TEST.md)。 [论文表 2](https://arxiv.org/html/2503.13160v3#S6.T2)
 
 ### 6. 问题与分析
 
-首次导入旧版 Lightning 时缺少 `pkg_resources`，在独立环境固定 Setuptools 80.9.0 后通过。测试中的模型参数、缓冲区及前向结果均在 XPU，日志无 CPU 自动回退警告。解码、预处理与权重反序列化明确在 CPU。VadCLIP 可选路径和长序列未测。
+- RTX 4090 支持 CUDA 12.4。Transformers 4.56 因 CLIP 的公开权重是 PyTorch `.bin` 而要求 Torch ≥2.6，故仅将 Torch 和匹配的 TorchVision 升至 2.6.0／0.21.0。运行包装还处理 CLIP 签名和单卡编号，模型权重和模型运算保持原样。云端依赖安装和数值影响尚未实测。
+- 官方公开整包入口可访问，官方分包入口本次文件清单未能核实。公开页未说明云端及再分发许可，正式获取和上传前按 `CLOUD_SETUP.md` 查条款，必要时向作者确认。测试视频按 30–50 GB 工作盘预算，整包和 290 条测试提取同时保留时按 140–160 GB 预算。
 
 ### 7. 下一步建议
 
-ChatGPT 可审查同样本 CPU／XPU 数值对照的容差和长序列测试方案。可以复用这套独立环境验证多个视频长度的数值与显存。若继续按论文作者 CUDA 环境复现，仍需要 NVIDIA CUDA 主机。
+拿到团队确认后，先落实视频使用条件与获取方式，再选实例。登录先验证 CUDA、显卡与磁盘，并按部署清单执行。ChatGPT 可复核依赖变更及官方采样、类别提示和 AUC 口径。
 
 ### 8. Git 信息
 
-- 当前分支 `main`，跟踪 `origin/main`。本次开始时基准提交 `49c1ac6`，工作区干净。
-- 交接报告与实验记录单独本地提交，最新提交用 `git log -1 --oneline` 查看。没有推送 GitHub。
+- 比赛项目起始于 `main` 的 `99878f6`，跟踪 `origin/main`。本次只本地提交报告。
+- 独立官方克隆为 detached HEAD，原作者 Git 历史保留。部署文件为本地配套。
+- 本次未推送 GitHub。
