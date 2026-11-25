@@ -38,3 +38,7 @@
 
 - 项目外独立克隆作者仓库，提供 `CLOUD_SETUP.md`、`REPRODUCTION_CHECKLIST.md` 和 `cloud/`。
 - 更新三份交接文档。比赛项目源码、PyCharm 环境和实验结果保留。
+
+## 2026-11-25 · 整理 Intel XPU 报告以同步 GitHub
+
+- 核对 `99878f6` 中的 `reports/XPU_TEST.md`。更新交接、实验日志和本变更日志，记录 CPU 历史环境与已验证的独立 XPU 环境。

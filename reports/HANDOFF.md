@@ -4,7 +4,7 @@
 
 ### 1. 本次任务
 
-为 RTX 4090 AutoDL 环境准备论文 UCF-Crime 复现。已在比赛项目外完整克隆作者仓库并固定 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`。部署准备完成，尚未租用实例或启动正式实验。
+核对并同步 Intel Arc 140T 的 XPU 兼容性结果。本轮更新交接与历史记录。上次已在比赛项目外完整克隆作者源码并固定到 e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b，AutoDL 部署准备已完成。
 
 ### 2. 修改的代码
 
@@ -14,7 +14,15 @@
 
 ### 3. 实验环境
 
-本地 Windows 11、Core Ultra 7 255H、Intel Arc 140T。使用独立 Python 3.11.18、PyTorch 2.8.0+xpu、Transformers 4.56.0 环境做非推理验证。云端目标是 Linux x86-64、单张 RTX 4090、兼容 CUDA 12.4 的 NVIDIA 驱动、Python 3.11.9、Torch 2.6.0+cu124、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3、Decord 0.6.0 和 FFmpeg 4.3 作者构建。云端尚未创建。
+本机为 Windows 11 家庭版中文版 25H2（26200.9974），Core Ultra 7 255H、Intel Arc 140T，显卡驱动 32.0.101.7026。
+
+| 用途 | 环境 | 设备实测 |
+|---|---|---|
+| 原比赛项目与历史 Avenue、ShanghaiTech 实验 | 项目 `.venv`，Python 3.14.7、PyTorch 2.15.0+cpu、Transformers 4.57.6 | 历史推理使用 CPU。该 PyTorch 构建的 `torch.version.xpu=None`，`torch.xpu.is_available()=False`。 |
+| Intel Arc 140T 兼容性测试 | 项目外 `xpu_test`，Python 3.11.18、PyTorch 2.8.0+xpu、TorchVision 0.23.0+xpu、Transformers 4.56.0、Lightning 2.3.3 | `torch.xpu.is_available()=True`，检测到 1 张 Intel Arc 140T。CLIP 与 LaGoVAD 均在 `xpu:0` 完成推理。 |
+| AutoDL 官方复现计划 | Linux x86-64、RTX 4090、CUDA 12.4、Python 3.11.9、PyTorch 2.6.0+cu124、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3、Decord 0.6.0、FFmpeg 4.3 | 尚未创建云端实例或测量结果。 |
+
+原项目 `.venv` 继续保留，独立 XPU 测试环境没有改动原依赖。运行命令、主要依赖和权重哈希见 [XPU_TEST.md](XPU_TEST.md)。
 
 ### 4. 实验设置
 
@@ -25,7 +33,9 @@
 
 ### 5. 实验结果
 
-本次未运行新实验。Bash 和 Python 语法、固定提取器接入、290 条合成文件的归档筛选与特征校验、权重哈希全部通过。本地检查 CLIP 文本和 LaGoVAD 载入通过，LaGoVAD 加载 88 个键，CLIP 文本另载 196 个键，意外键 0。未运行模型前向。论文 **81.12% AUC** 仍是参考值，本次 AUC、AP 和百分点差均未测。之前的 8 帧 XPU 兼容性见 [XPU_TEST.md](XPU_TEST.md)。 [论文表 2](https://arxiv.org/html/2503.13160v3#S6.T2)
+本次是文档同步，未运行新实验。Intel Arc 140T 的历史实测成功处理了 Avenue `01.avi` 的 8 张采样帧，输入为 224×224，CLIP 特征为 8×512，LaGoVAD 输出 1×8 的有限异常分数。CLIP 和 LaGoVAD 的单次前向耗时分别为 0.708 秒和 2.076 秒，PyTorch XPU 峰值内存分配约 723 MiB。测试日志无 CPU 回退警告。该测试未计算 AUC。 [XPU_TEST.md](XPU_TEST.md)
+
+此前 AutoDL 准备通过脚本语法、固定提取器接入、290 条合成文件、权重哈希和本地权重加载检查。论文 **81.12% AUC** 仍是参考值，正式 UCF-Crime AUC、AP 和与论文的差距均未测。 [论文表 2](https://arxiv.org/html/2503.13160v3#S6.T2)
 
 ### 6. 问题与分析
 
@@ -38,6 +48,6 @@
 
 ### 8. Git 信息
 
-- 比赛项目起始于 `main` 的 `99878f6`，跟踪 `origin/main`。本次只本地提交报告。
+- 分支 `main` 跟踪 `origin/main`。完整 XPU 报告来自 `99878f6`，本次同步只追加文档说明。
 - 独立官方克隆为 detached HEAD，原作者 Git 历史保留。部署文件为本地配套。
-- 本次未推送 GitHub。
+- GitHub 同步以远程 `main` 的实际提交为准，可用 Git 查看本地与远程分支状态。

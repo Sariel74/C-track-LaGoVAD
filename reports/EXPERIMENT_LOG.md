@@ -76,3 +76,8 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 - 本次未运行新实验。独立克隆作者提交 `e2b93f8`，核对发行权重和 OpenAI CLIP 哈希。对官方 ZIP 只查目录索引，匹配 290 个测试文件，无视频载荷下载。
 - 准备单卡 CUDA 12.4 环境、数据筛选、评估入口和存档脚本。本机验证 Bash/Python 语法、合成数据筛选和权重加载，未做模型前向。
 - 云端尚未创建。UCF-Crime ROC-AUC 和 AP 未测，81.12% 为论文参考。
+
+## 2026-11-25 · Intel XPU 报告同步核对
+
+- 本次未运行新实验。核对 `99878f6` 保存的完整 [XPU 测试报告](XPU_TEST.md)，沿用原测量。
+- 项目 CPU 环境的 `torch.xpu.is_available()` 为 `False`。独立 XPU 环境的该项为 `True`，实测识别一张 Intel Arc 140T 并完成 8 帧推理。环境与指标见 [交接报告](HANDOFF.md)。之前的 CPU 基线、XPU 实测和 AutoDL 准备记录均保留。
