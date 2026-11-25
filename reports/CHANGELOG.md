@@ -78,3 +78,8 @@
 ## 2026-11-26 · 增加 Avenue 真实视频诊断
 
 新增 `cloud/avenue_transfer.py` 与 `reports/REAL_VIDEO_EVALUATION.md`。脚本复用作者特征提取和模型，校验原帧标签对齐，缓存带输入和输出哈希的逐段结果，分别报告跨视频汇总和单视频 AUC。更新交接和实验日志，保留历史结果。
+
+
+## 2026-11-26 · 增加独立真实视频与缓存消融对照
+
+新增 `cloud/urfall_transfer.py`、`cloud/avenue_clip_control.py`，与云端实测脚本的 SHA-256 一致。记录 UR Fall 8 段的序列评分和 Avenue 同特征的纯 CLIP 对照，更新交接、实验日志并标明比赛历史数据的当前可核验状态。
