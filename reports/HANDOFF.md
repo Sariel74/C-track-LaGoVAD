@@ -4,36 +4,37 @@
 
 ### 1. 本次任务
 
-核对官方 UCF-Crime 复现与比赛 0–16 轮记录，落实 50 元内的云端诊断顺序。本轮只读核对并准备脚本，未运行新模型实验。
+根据团队提供的实际 AutoDL RTX 3090 配置整理迁移方案，将独立官方复现所需的部署文件纳入比赛仓库。云端启动后先进行无视频的 CUDA 和权重加载验证。
 
 ### 2. 修改的代码
 
-- 新增 [整体方案](CLOUD_DIAGNOSTIC_PLAN.md)、[官方核查](OFFICIAL_REPRO_STATUS.md)、[比赛基线](COMPETITION_BASELINE.md)、[预算](CLOUD_COST_ESTIMATE.md) 和 [候选实验](NEXT_EXPERIMENTS.md)。
-- 项目外的 `LaGoVAD-official-reproduction` 增加 `cloud/diagnostic_inputs.py`、`cloud/diagnostic_run.py` 与 `cloud/score_competition.py`。仅修改部署层 `cloud/official_entry.py` 和其 `CLOUD_SETUP.md`。官方跟踪源码及比赛代码未改。
-- 追加实验日志与变更日志。现有结果、比赛代码和权重保留。原 PyCharm 环境保留。
+- 新增根目录 [CLOUD_HANDOFF.md](../CLOUD_HANDOFF.md)、[部署指南](../docs/cloud/CLOUD_SETUP.md)、[复现清单](../docs/cloud/REPRODUCTION_CHECKLIST.md)。
+- `cloud/` 纳入 Conda 配置、安装、独立作者克隆、输入校验、设备与权重预检、官方评估包装及比赛开发集专用入口。官方源码从独立作者克隆读取，部署脚本由比赛仓库管理。
+- 扩充 `.gitignore`，覆盖额外的模型、数据、缓存和环境路径。模型代码、权重、原比赛源码和历史结果保留。
 
 ### 3. 实验环境
 
-- 历史 CPU 环境为 Windows 11、Python 3.14.7、PyTorch 2.15.0+cpu、Transformers 4.57.6，XPU 不可用。独立 XPU 实测为 Python 3.11.18、PyTorch 2.8.0+xpu、TorchVision 0.23.0+xpu、Transformers 4.56.0，识别 Intel Arc 140T，驱动 32.0.101.7026。先前 8 帧测试通过，峰值约 723 MiB。 [XPU_TEST.md](XPU_TEST.md)
-- 云端预定 Linux x86-64、RTX 4090 24 GB、Python 3.11.9、PyTorch 2.6.0+cu124、TorchVision 0.21.0+cu124、CUDA 12.4、Transformers 4.56.0、Lightning 2.3.3、Decord 0.6.0、FFmpeg 4.3。起机与安装尚未执行。
+- 实例配置来自用户：RTX 3090 24 GB，14 vCPU、90 GB RAM、30 GB 系统盘和 50 GB 免费数据盘，预装 Python 3.12／PyTorch 2.5.1／CUDA 12.4。
+- 作者固定提交实际配置：Python 3.11.9、Torch 2.4.0、TorchVision 0.19.0、CUDA 12.4、Transformers 4.56.0、Lightning 2.3.3、Decord 0.6.0、FFmpeg 4.3。
+- 迁移环境保留作者 Python、CUDA 和主要依赖，使用 Torch 2.6.0+cu124 与 TorchVision 0.21.0+cu124。Transformers 4.56.0 加载 CLIP `.bin` 需要 Torch ≥2.6。环境、数据、缓存优先放在 `/root/autodl-tmp`。
+- 本地 CPU 与 Intel Arc 140T 的历史环境和实测见 [实验日志](EXPERIMENT_LOG.md) 及 [XPU_TEST.md](XPU_TEST.md)。
 
 ### 4. 实验设置
 
-- 固定源 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`，保存作者 LaGoVAD `best.ckpt`、配置和 OpenAI ViT-B/16 哈希。先用固定 8 段 UCF，后续完整划分 290 段。按实际视频 FPS，每 8 帧从零基帧 4 起取样，224×224、作者归一化、batch 256、随机种子 7、512 时间步。UCF 使用作者类提示及 `cls_bin_logits.sigmoid()`。
-- 比赛 40 段拟采用作者图像协议及原模型的 `query_captions`，固定第 0 轮的英文映射、区间解码和评价。75 段保留。具体命令分别见独立目录 `CLOUD_SETUP.md` 第 5 节及 [比赛基线](COMPETITION_BASELINE.md)。
+作者源码固定到 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`，使用作者 `best.ckpt` 与 `config.yaml`、OpenAI CLIP ViT-B/16 JIT 文件及 HF 文本权重。UCF 流程保留零基帧号 4 起、每 8 帧采样、224×224、batch 256、种子 7、512 步分块和官方 AUC/AP。本轮只准备执行 `python cloud/preflight.py --load-models`，无需视频。后续 8 段预检、40 段比赛开发集和完整 290 段入口保留。
 
 ### 5. 实验结果
 
-本次没有新推理、AUC/AP/F1 或费用。核对官方 ZIP 的目录与测试名单，作者 290 条无漏项或多项，其中正常 150、异常 140。测试成员约 8 GB。已有比赛第 0 轮开发 F1 0.094，第 9 轮 0.221，第 14 轮 0.230。第 14–16 轮开发和历史测试输出分别逐字节相同。论文 81.12% 为参考值。 [实验日志](EXPERIMENT_LOG.md)
+未运行新模型推理或正式评估。核对 51 个源码对象、作者提交、权重与配置指纹。Python/Bash 语法、固定 8 段清单及模拟 RTX 3090 设备检查通过。云端 AUC、AP、实际显存和速度未测。
 
 ### 6. 问题与分析
 
-已实测 HTTP Range 能读目录与测试名单，视频载荷、源站向 AutoDL 的吞吐与许可仍待确认。比赛的 40／75 段原视频和标签未在本轮检查位置找到。历史折外分数的解码仍在同一 40 段选取，源数据重叠未排除。新脚本语法、固定名单与合成开发输入检查通过，云端 CUDA 执行未测。
+服务器的真实驱动、剩余空间、依赖解析和 CUDA 加载尚需 SSH 验证。50 GB 数据盘按约 8 GB 的测试视频集规划，103 GB UCF 整包不能放入该数据盘。UCF 云端使用条件与比赛原始数据仍待确认。 [官方核查](OFFICIAL_REPRO_STATUS.md) · [比赛基线](COMPETITION_BASELINE.md)
 
 ### 7. 下一步建议
 
-优先在权限和费用确认后做 8 段 UCF CUDA 预检，用实测更新完整 290 段预算。ChatGPT 可审查 40 段来源分组、帧对齐检查和冻结历史第 0 轮解码的公平性。 [候选实验](NEXT_EXPERIMENTS.md)
+在已租实例从 GitHub 获取比赛代码，用私有传输准备已校验的权重，执行无视频预检。ChatGPT 后续可审查驱动、实际环境、设备及权重加载日志，再决定是否做 8 段测试。
 
 ### 8. Git 信息
 
-比赛项目 `main` 跟踪 `origin/main`，起始 `290c2e2`。本轮提交只包含报告，本地最新提交可用 `git log -1 --oneline` 查询。未推送。独立复现的部署文件保存在项目外。
+比赛仓库为 `Sariel74/C-track-LaGoVAD`，分支 `main`，本轮起始于本地 `c25c4df` 与远程 `290c2e2`。同步结果以 GitHub 分支显示的提交为准。独立作者仓库保持固定的 detached HEAD。

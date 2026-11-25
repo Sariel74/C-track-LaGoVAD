@@ -68,3 +68,20 @@ id_ed25519
 /proxy.yml
 /proxy.json
 /proxy.env
+
+# Cloud working files and downloaded artifacts
+/ckpts/
+/datasets/
+/cache/
+/runs/
+/lagovad-runs/
+/envs/
+/.conda/
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.log
+credentials.json
+secrets.json

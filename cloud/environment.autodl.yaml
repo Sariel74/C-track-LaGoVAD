@@ -1,0 +1,8 @@
+name: lagovad-autodl
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11.9
+  - pip
+  - pytorch::ffmpeg=4.3=hf484d3e_0
