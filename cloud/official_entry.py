@@ -80,9 +80,11 @@ def model_compatibility(profile=False):
     from models.LaGoVAD import LaGoVADLightModel as ConfigModel
 
     current_video = None
+    feature_start = 0
 
     def profile_forward(original):
         def forward(self, *args, **kwargs):
+            nonlocal feature_start
             import torch
 
             feat = kwargs["batch"]["v_feat"]
@@ -97,9 +99,22 @@ def model_compatibility(profile=False):
                 scores = output[name]
                 if scores.device.type != "cuda" or not scores.isfinite().all().item():
                     raise RuntimeError(f"Invalid evaluation tensor: {name}, {scores.device}")
-            print(json.dumps({"stage": "ucf_forward_block", "video": current_video, "steps": feat.shape[1], "forward_s": seconds,
-                              "peak_cuda_allocated_bytes": torch.cuda.max_memory_allocated(),
-                              "peak_cuda_reserved_bytes": torch.cuda.max_memory_reserved()}), flush=True)
+            peak_allocated = torch.cuda.max_memory_allocated()
+            peak_reserved = torch.cuda.max_memory_reserved()
+            scores = output["cls_bin_logits"][0].detach().sigmoid().cpu().tolist()
+            if current_video is None or len(scores) != feat.shape[1]:
+                raise RuntimeError("Missing pilot video ID or unexpected score count")
+            print(json.dumps({
+                "stage": "ucf_forward_block",
+                "video": current_video,
+                "feature_start": feature_start,
+                "steps": len(scores),
+                "anomaly_scores": scores,
+                "forward_s": seconds,
+                "peak_cuda_allocated_bytes": peak_allocated,
+                "peak_cuda_reserved_bytes": peak_reserved,
+            }), flush=True)
+            feature_start += len(scores)
             return output
         return forward
 
@@ -109,9 +124,10 @@ def model_compatibility(profile=False):
             get_full_item = UCFCrimeDataset.get_full_item
 
             def remember_video(dataset, index):
-                nonlocal current_video
+                nonlocal current_video, feature_start
                 item = get_full_item(dataset, index)
                 current_video = Path(item["video_path"]).stem
+                feature_start = 0
                 return item
 
             stack.enter_context(patch.object(UCFCrimeDataset, "get_full_item", remember_video))
