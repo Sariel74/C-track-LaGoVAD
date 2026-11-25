@@ -29,3 +29,7 @@
 
 - 更新 `reports/HANDOFF.md`，记录 NVIDIA CUDA 检测、现存权重哈希、官方复现参数和停止位置。
 - 追加 `reports/EXPERIMENT_LOG.md`，区分论文参考成绩和本次未运行的实测项目。项目代码及权重未修改。
+
+## 2026-11-25 · 记录 Intel XPU 兼容性测试
+
+- 新增 `reports/XPU_TEST.md`，更新交接与实验日志。独立环境、测试脚本及适配副本存于项目外。

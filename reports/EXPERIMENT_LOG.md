@@ -64,3 +64,9 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 - 本次未运行新实验。Windows 只检测到 Intel Arc 140T，无 NVIDIA CUDA 设备。项目 `.venv` 为 Python 3.14.7、PyTorch 2.15.0+cpu、Transformers 4.57.6，`torch.cuda.is_available()` 返回 `False`，CUDA 设备数为 0。按约定在正式复现前停止。
 - 本机现存发行权重与配置已计算 SHA-256，见 [交接报告](HANDOFF.md)。未创建官方 checkout，未准备 290 段 UCF-Crime 视频，未提取特征，未执行评估。
 - 论文表 2 参考 ROC-AUC 为 81.12%。本次评估视频 0 个，AUC、AP 和与论文的差距均未测。
+
+## 2026-11-25 · Intel Arc 140T 的 LaGoVAD XPU 兼容性
+
+- Windows 11，驱动 32.0.101.7026，独立 Python 3.11.18、PyTorch 2.8.0+xpu 和 Transformers 4.56.0。XPU 识别到一台 Intel Arc 140T。随机 256×256 矩阵乘法与 GELU 通过。
+- 现有 Avenue 测试视频 01.avi 的 8 张采样帧跑通了官方 CLIP ViT-B/16 和 LaGoVAD 权重。8×512 特征与 1×8 异常分数均为有限值且位于 XPU。CLIP／LaGoVAD 单次前向分别为 0.708／2.076 秒，XPU 峰值分配约 723 MiB。
+- 运行命令、权重哈希与副本改动见 [XPU 兼容性报告](XPU_TEST.md)。本次未计算 AUC。
