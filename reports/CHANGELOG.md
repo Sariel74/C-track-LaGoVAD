@@ -73,3 +73,8 @@
 ## 2026-11-26 · 记录 RTX 3090 安装完成与 CUDA 推理
 
 更新 `CLOUD_HANDOFF.md`、`reports/AUTODL_SSH_STATUS.md`、`reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md` 和本文件。记录缓存续装、软件包校验、Decord 包装修正、模型权重加载与合成视频实测。未修改共享代码或模型结构。
+
+
+## 2026-11-26 · 增加 Avenue 真实视频诊断
+
+新增 `cloud/avenue_transfer.py` 与 `reports/REAL_VIDEO_EVALUATION.md`。脚本复用作者特征提取和模型，校验原帧标签对齐，缓存带输入和输出哈希的逐段结果，分别报告跨视频汇总和单视频 AUC。更新交接和实验日志，保留历史结果。
