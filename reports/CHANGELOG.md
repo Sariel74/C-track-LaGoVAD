@@ -56,3 +56,8 @@
 ## 2026-11-25 · 记录 AutoDL SSH 排查
 
 - 新增 `reports/AUTODL_SSH_STATUS.md` 并更新交接。无代码变更。
+
+## 2026-11-25 · 补齐 UCF 试跑分数日志
+
+- 小规模试跑按视频和特征偏移记录 `cls_bin_logits.sigmoid()`、耗时和峰值显存。
+- 更新 AutoDL SSH 排查和交接，记录用户已在终端完成认证、远端实测待回传。

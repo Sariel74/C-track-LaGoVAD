@@ -93,3 +93,7 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 ## 2026-11-25 · AutoDL SSH 排查
 
 本次未运行新实验。终端握手及主机密钥验证通过，等待交互认证。 [连接排查](AUTODL_SSH_STATUS.md)
+
+## 2026-11-25 · 确认 AutoDL 终端认证
+
+用户确认已通过终端完成 SSH 登录。现有会话尚无可复用的连接，远端环境结果待回传，本次未运行新实验。UCF 小规模运行包装已通过合成分数日志检查。 [连接排查](AUTODL_SSH_STATUS.md)
