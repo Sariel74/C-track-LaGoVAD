@@ -1,6 +1,6 @@
 # LaGoVAD AutoDL 交接
 
-实际实例配置由团队提供，尚待 SSH 验证。GPU 为 **RTX 3090 24 GB（Ampere，SM 8.6）**，14 vCPU、90 GB 内存、30 GB 系统盘和免费 50 GB 数据盘。镜像为 PyTorch 2.5.1、Python 3.12、CUDA 12.4。此配置替代历史诊断文档中的 RTX 4090 计划。
+实际实例硬件已通过 SSH 与 JupyterLab 终端核验。GPU 为 **RTX 3090 24 GB（Ampere，SM 8.6）**，14 vCPU、90 GB 内存、30 GB 系统盘和免费 50 GB 数据盘。镜像为 PyTorch 2.5.1、Python 3.12、CUDA 12.4。此配置替代历史诊断文档中的 RTX 4090 计划。
 
 ## 环境结论
 
@@ -26,12 +26,14 @@
 |---|---|
 | 比赛仓库及共享脚本 | `/root/autodl-tmp/C-track-LaGoVAD` |
 | 独立官方仓库 | `/root/autodl-tmp/LaGoVAD-official-reproduction` |
-| 官方权重、配置及 CLIP | 独立官方仓库 `ckpts/`，通过私有 SSH 传输或从发布方获取 |
+| 官方权重、配置及 CLIP | 独立官方仓库 `ckpts/`，本次经私有 JupyterLab 上传并校验 |
 | 独立环境、包缓存与 HF 缓存 | `/root/autodl-tmp/envs/lagovad-cu124`、`/root/autodl-tmp/cache/` |
 | 私有数据与结果 | `/root/autodl-tmp/datasets/`、`/root/autodl-tmp/lagovad-runs/` |
 
 50 GB 数据盘适合先做环境、权重、预检和仅测试视频工作集，实际容量以安装后 `df -h` 为准。UCF-Crime 290 段约 8 GB，整包约 103 GB，默认数据盘装不下整包。正式复制数据前确认来源及云端许可。视频、数据、模型、缓存、虚拟环境和登录材料留在 Git 之外。
 
-## 接续
+## 当前部署状态
 
-本轮本地验证脚本、固定提交和权重哈希。尚无服务器 SSH 会话，云端环境未安装，未上传任何文件到实例，未运行视频评估。下一步在现有实例上拉取代码，先运行无视频的设备与权重加载检查。通过后可按此前方案用 8 段样本估算实际显存、速度和费用。先保持 290 段正式评估关闭。 [部署步骤](docs/cloud/CLOUD_SETUP.md) · [复现清单](docs/cloud/REPRODUCTION_CHECKLIST.md)
+已经通过现有实例的 JupyterLab 上传并校验比赛和官方两个 Git bundle 及配套权重，随后在数据盘克隆为两个独立目录。基础 CUDA 运算通过。独立 Python 3.11.9 和 FFmpeg 4.3 已就绪，PyTorch 2.6 的官方下载过慢，已结束安装进程。无视频模型加载待补齐依赖后执行，UCF 视频尚未下载。 [连接排查和部署进度](reports/AUTODL_SSH_STATUS.md)
+
+预检日志位于 `/root/autodl-tmp/preflight-3090.log`、`/root/autodl-tmp/preflight-3090-resume.log` 和 `/root/autodl-tmp/preflight-3090-ffmpeg.log`。完成无视频验证后，先用合法可用的少量视频查实际显存、速度和帧对齐。 [部署步骤](docs/cloud/CLOUD_SETUP.md) · [复现清单](docs/cloud/REPRODUCTION_CHECKLIST.md)

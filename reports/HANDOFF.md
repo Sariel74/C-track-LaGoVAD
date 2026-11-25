@@ -1,43 +1,43 @@
 # C-track-LaGoVAD 最新交接
 
-更新于 2026-11-25，Asia/Shanghai。
+更新于 2026-11-26，Asia/Shanghai。
 
 ### 1. 本次任务
 
-根据团队提供的实际 AutoDL RTX 3090 配置整理迁移方案，将独立官方复现所需的部署文件纳入比赛仓库。云端启动后先进行无视频的 CUDA 和权重加载验证。
+从已有的 AutoDL RTX 3090 实例继续 LaGoVAD 部署。交互 SSH 曾成功，SCP 在密码提示后断开。通过同一实例的 JupyterLab 上传并验证部署包，使用网页 Linux 终端检查 CUDA 并建立独立 Python 环境。模型依赖下载过慢，已停止本次安装。
 
 ### 2. 修改的代码
 
-- 新增根目录 [CLOUD_HANDOFF.md](../CLOUD_HANDOFF.md)、[部署指南](../docs/cloud/CLOUD_SETUP.md)、[复现清单](../docs/cloud/REPRODUCTION_CHECKLIST.md)。
-- `cloud/` 纳入 Conda 配置、安装、独立作者克隆、输入校验、设备与权重预检、官方评估包装及比赛开发集专用入口。官方源码从独立作者克隆读取，部署脚本由比赛仓库管理。
-- 扩充 `.gitignore`，覆盖额外的模型、数据、缓存和环境路径。模型代码、权重、原比赛源码和历史结果保留。
+更新 [云端交接](../CLOUD_HANDOFF.md)、[连接排查和部署进度](AUTODL_SSH_STATUS.md)、本文件和两份项目日志。部署使用已提交的比赛仓库脚本。作者源码、原始权重和比赛代码无修改。
 
 ### 3. 实验环境
 
-- 实例配置来自用户：RTX 3090 24 GB，14 vCPU、90 GB RAM、30 GB 系统盘和 50 GB 免费数据盘，预装 Python 3.12／PyTorch 2.5.1／CUDA 12.4。
-- 作者固定提交实际配置：Python 3.11.9、Torch 2.4.0、TorchVision 0.19.0、CUDA 12.4、Transformers 4.56.0、Lightning 2.3.3、Decord 0.6.0、FFmpeg 4.3。
-- 迁移环境保留作者 Python、CUDA 和主要依赖，使用 Torch 2.6.0+cu124 与 TorchVision 0.21.0+cu124。Transformers 4.56.0 加载 CLIP `.bin` 需要 Torch ≥2.6。环境、数据、缓存优先放在 `/root/autodl-tmp`。
-- 本地 CPU 与 Intel Arc 140T 的历史环境和实测见 [实验日志](EXPERIMENT_LOG.md) 及 [XPU_TEST.md](XPU_TEST.md)。
+- AutoDL 实测 RTX 3090 24,576 MiB（SM 8.6）、驱动 595.91.07、14 vCPU、90 GiB 容器内存上限、50 G 数据盘、Conda 24.4.0。
+- 基础镜像为 Python 3.12.3、PyTorch 2.5.1+cu124、CUDA 12.4。实测 CUDA 矩阵乘法通过。驱动支持的 CUDA 版本见历史环境核验。
+- 独立环境已安装 Python 3.11.9 和 FFmpeg／FFprobe 4.3。其余固定依赖仍待完成，包括 PyTorch 2.6.0+cu124、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3 和 Decord 0.6.0。PyTorch 升级用于兼容 Transformers 的 CLIP `.bin` 加载要求。
+- 本地 CPU 与 Intel Arc 140T XPU 历史见 [实验日志](EXPERIMENT_LOG.md) 和 [XPU 报告](XPU_TEST.md)。
 
 ### 4. 实验设置
 
-作者源码固定到 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`，使用作者 `best.ckpt` 与 `config.yaml`、OpenAI CLIP ViT-B/16 JIT 文件及 HF 文本权重。UCF 流程保留零基帧号 4 起、每 8 帧采样、224×224、batch 256、种子 7、512 步分块和官方 AUC/AP。本轮只准备执行 `python cloud/preflight.py --load-models`，无需视频。后续 8 段预检、40 段比赛开发集和完整 290 段入口保留。
+云端两个独立目录分别包含比赛提交 `8273cec` 与作者提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`。使用作者 `best.ckpt`、`config.yaml`、OpenAI CLIP ViT-B/16 JIT 与 Hugging Face 文本编码文件。执行 `python -u cloud/preflight.py --load-models` 前先装独立环境。此预检输入视频数为 0，不使用查询或标注。官方视频协议仍为零基第 4 帧起每 8 帧采样、224×224、batch 256、种子 7 和 512 步分块。
 
 ### 5. 实验结果
 
-未运行新模型推理或正式评估。核对 51 个源码对象、作者提交、权重与配置指纹。Python/Bash 语法、固定 8 段清单及模拟 RTX 3090 设备检查通过。云端 AUC、AP、实际显存和速度未测。
+1,185,424,896 字节的部署包通过 SHA-256 校验，11 个权重和配置文件逐个校验通过。基础镜像在 `cuda:0` 的 8×8 矩阵乘法通过。PyTorch 官方 cu124 索引返回 HTTP 200，46,640 字节小请求的传输速率为 20,406 B/s。这项检查仅验证可达性，无法估算大文件速度。作者指定版本的 FFprobe 4.3 从合成 MPEG-4 样本读到 48 帧、24 FPS、320×180。未加载 LaGoVAD，未跑模型推理。无 ROC-AUC、AP 或 IoU-mF1。 [部署进度](AUTODL_SSH_STATUS.md)
 
 ### 6. 问题与分析
 
-服务器的真实驱动、剩余空间、依赖解析和 CUDA 加载尚需 SSH 验证。50 GB 数据盘按约 8 GB 的测试视频集规划，103 GB UCF 整包不能放入该数据盘。UCF 云端使用条件与比赛原始数据仍待确认。 [官方核查](OFFICIAL_REPRO_STATUS.md) · [比赛基线](COMPETITION_BASELINE.md)
+默认 SCP 和传统 SCP 探针都在密码提示后关闭。日志无认证成功或传输开始的证据，断开位置无法单独归因于密码或 SFTP。JupyterLab 已完成私有上传。首选软件源下载 cuDNN 约 40 KB/s，已停止。替代节点的 8 MiB 试读约 1.0–1.3 MB/s。OpenH264 切到作者固定构建后，FFmpeg 与 FFprobe 可启动，OpenH264 编码仍报库版本不匹配。UCF 云端索引试读返回 HTTP 206，素材的云端使用条件仍待核实。完整数据集与正式评估保持未启动。
 
 ### 7. 下一步建议
 
-在已租实例从 GitHub 获取比赛代码，用私有传输准备已校验的权重，执行无视频预检。ChatGPT 后续可审查驱动、实际环境、设备及权重加载日志，再决定是否做 8 段测试。
+先用速度更稳定的软件源或预先校验过的 Linux Python 3.11 CUDA 12.4 离线安装包补齐环境，再跑无视频模型加载和合成视频推理，验证抽帧、官方 CLIP、LaGoVAD 与时间轴输出。取得可用于私有云的测试素材后，再按已固定的 8 段清单测试耗时、显存和异常分数。
 
 ### 8. Git 信息
 
-比赛仓库为 `Sariel74/C-track-LaGoVAD`，分支 `main`，本轮起始于本地 `c25c4df` 与远程 `290c2e2`。同步结果以 GitHub 分支显示的提交为准。独立作者仓库保持固定的 detached HEAD。
+本轮在 `Sariel74/C-track-LaGoVAD` 的 `main`（起点 `8273cec`）整理交接。独立作者克隆保持 detached HEAD。云端归档、原始日志、权重、数据集、缓存和凭据保留在 Git 之外。
+
+## 历史记录
 
 ### AutoDL SSH 当前状态
 

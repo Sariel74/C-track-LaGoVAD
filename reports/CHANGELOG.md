@@ -65,3 +65,7 @@
 ## 2026-11-25 · 记录 AutoDL 实测环境
 
 - 更新云端 SSH 状态及三份交接文档。无模型或脚本改动。
+
+## 2026-11-26 · 记录 JupyterLab 传输和云端预检
+
+更新 `CLOUD_HANDOFF.md`、`reports/AUTODL_SSH_STATUS.md`、`reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md` 和本文件。补录上传失败位置、成功传输、权重校验、CUDA 实测与独立环境安装恢复命令。代码和模型无修改。

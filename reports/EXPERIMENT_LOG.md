@@ -101,3 +101,7 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 ## 2026-11-25 · 核验 AutoDL 基础镜像
 
 已确认 SSH、RTX 3090 与 PyTorch CUDA 12.4 可用。仅核验环境，未跑模型实验。详见 [连接排查](AUTODL_SSH_STATUS.md)。
+
+## 2026-11-26 · AutoDL JupyterLab 传输与 CUDA 实测
+
+SCP 在密码提示后断开，通过已租实例的 JupyterLab 完成私有上传。整包及 11 个模型与配置文件 SHA-256 校验通过，两个云端仓库独立保存。RTX 3090 的基础镜像矩阵乘法通过。独立 Python 3.11.9 与 FFmpeg 4.3 启动通过，合成 MPEG-4 样本读取 48 帧。cuDNN 下载缓慢，已停止安装。模型加载和 UCF 推理未运行，无 AUC 或 AP。 [部署进度](AUTODL_SSH_STATUS.md)
