@@ -81,3 +81,7 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 
 - 本次未运行新实验。核对 `99878f6` 保存的完整 [XPU 测试报告](XPU_TEST.md)，沿用原测量。
 - 项目 CPU 环境的 `torch.xpu.is_available()` 为 `False`。独立 XPU 环境的该项为 `True`，实测识别一张 Intel Arc 140T 并完成 8 帧推理。环境与指标见 [交接报告](HANDOFF.md)。之前的 CPU 基线、XPU 实测和 AutoDL 准备记录均保留。
+
+## 2026-11-25 · 云端诊断与 C 题基线审查
+
+本次未运行新实验。复核 0–16 轮，发现改进最清楚的是第 9 轮的区间去碎片，复查第 15–16 轮未提供新增结果。按字节范围读 UCF 官方 ZIP 的目录与测试清单，290 项与 LaGoVAD 标注完全匹配，未下载视频内容。固定 8 段预检和 40 段独立入口已准备。费用实际为 0 元。 [整体诊断方案](CLOUD_DIAGNOSTIC_PLAN.md)
