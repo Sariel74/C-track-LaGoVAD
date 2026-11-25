@@ -38,3 +38,7 @@
 ### 8. Git 信息
 
 比赛仓库为 `Sariel74/C-track-LaGoVAD`，分支 `main`，本轮起始于本地 `c25c4df` 与远程 `290c2e2`。同步结果以 GitHub 分支显示的提交为准。独立作者仓库保持固定的 detached HEAD。
+
+### AutoDL SSH 当前状态
+
+终端握手通过，正在等待交互认证。VS Code 已有连接在服务器组件下载时重置。当前没有云端环境实测或视频结果。 [连接排查](AUTODL_SSH_STATUS.md)

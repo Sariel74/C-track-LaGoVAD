@@ -89,3 +89,7 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 ## 2026-11-25 · AutoDL RTX 3090 迁移准备
 
 本次未运行新实验。按实际 3090／CUDA 12.4 实例规格更新共享部署脚本。核对权重哈希、作者固定提交、8 段清单与模拟设备检查。云端尚待执行环境安装及无视频预检。 [云端交接](../CLOUD_HANDOFF.md)
+
+## 2026-11-25 · AutoDL SSH 排查
+
+本次未运行新实验。终端握手及主机密钥验证通过，等待交互认证。 [连接排查](AUTODL_SSH_STATUS.md)

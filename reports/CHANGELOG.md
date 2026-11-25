@@ -52,3 +52,7 @@
 
 - 新增 `CLOUD_HANDOFF.md`、`docs/cloud/` 和 `cloud/`。部署入口支持独立作者克隆、锁定 CUDA 环境及无视频验证。
 - 更新两份项目日志和交接，扩充本地数据与环境忽略项。未变更模型源码。
+
+## 2026-11-25 · 记录 AutoDL SSH 排查
+
+- 新增 `reports/AUTODL_SSH_STATUS.md` 并更新交接。无代码变更。
