@@ -24,3 +24,8 @@
 
 - 创建私有仓库 Sariel74/C-track-LaGoVAD，并用 origin 跟踪远程 main。
 - 验证首次 Push 和远程提交。更新三个交接文件，保留现有实验记录及源码。
+
+## 2026-11-25 · 记录 UCF-Crime 原论文复现预检
+
+- 更新 `reports/HANDOFF.md`，记录 NVIDIA CUDA 检测、现存权重哈希、官方复现参数和停止位置。
+- 追加 `reports/EXPERIMENT_LOG.md`，区分论文参考成绩和本次未运行的实测项目。项目代码及权重未修改。

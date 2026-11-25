@@ -4,71 +4,74 @@
 
 ### 1. 本次任务
 
-在用户授权后，在 Sariel74 账号下创建私有仓库 C-track-LaGoVAD，配置本地远程 `origin`，将本地 `main` 首次推送至 GitHub，并核对远程分支指向已审核的提交。此次未运行新实验。最近完成的研究仍为原版推理诊断及 ShanghaiTech、Avenue 两组固定查询对照。
+对 LaGoVAD 论文表 2 的 UCF-Crime 复现做了开跑预检。Windows 只检测到 Intel Arc 140T，CUDA 可用性为 False。按用户指定的停止条件，正式复现未启动。
 
 ### 2. 修改的代码
 
-| 文件 | 变化 |
-|---|---|
-| `reports/HANDOFF.md` | 更新最新任务和 GitHub 同步状态 |
-| `reports/EXPERIMENT_LOG.md` | 追加本次同步记录，注明没有新增实验 |
-| `reports/CHANGELOG.md` | 记录首次建立私有远程及分支跟踪 |
+- `reports/HANDOFF.md` 更新预检、论文对照及续跑信息。
+- `reports/EXPERIMENT_LOG.md` 追加此次预检，保留历次实测结果。
+- `reports/CHANGELOG.md` 追加此次实验记录变更。
 
-远程地址保存在本地 Git 配置中。模型和实验代码未在本次调整，历史结果保留原位置。
+模型、权重、比赛适配代码和既有实验结果均保持原状。独立预检日志 `LaGoVAD_UCF_preflight_20261125.txt` 保存在 Codex 本机输出目录。
 
 ### 3. 实验环境
 
-Windows 本地 PyCharm，使用项目 `.venv`。2026-11-24 实测 Python 3.14.7、PyTorch 2.15.0+cpu，`torch.version.cuda=None`，CUDA 和 XPU 对当前 PyTorch 均不可用。设备检测为 Intel Arc 140T，实验使用 CPU float32。
+| 项目 | 本机预检实测 | 正式复现目标 |
+|---|---|---|
+| 系统与 GPU | Windows，Intel Arc 140T（16 GB），显示驱动 32.0.101.7026 | Linux x86-64，支持 CUDA 12.4 的 NVIDIA GPU 和驱动 |
+| Python | 3.14.7 | 3.11.9 |
+| PyTorch | 2.15.0+cpu | 2.4.0 |
+| CUDA | `torch.version.cuda=None`，`torch.cuda.is_available()=False`，设备数为 0 | 12.4，PyTorch 检测到至少一张可用 GPU |
+| Transformers | 4.57.6 | 4.56.0 |
 
-主要依赖为 Transformers 4.57.6、Lightning 2.6.6、PyAV 19.0.2、NumPy 2.5.5、SciPy 1.18.1、Matplotlib 3.11.2、TorchMetrics 1.9.0、Pillow 13.0.0、einops 0.8.2。作者 CUDA 环境尚未做数值复跑。
+Windows CIM 与即插即用设备列表只返回 Intel。这次也未找到 `nvidia-smi`、`nvcc`、NVIDIA 显示驱动服务 `nvlddmkm` 或 `CUDA_PATH`。正式环境尚未创建。目标版本来自上次交付的复现指引，并由固定提交的作者环境文件定义。
 
 ### 4. 实验设置
 
-本节回顾上次已完成实验。LaGoVAD 使用作者发布的 `upstream/ckpts/best.ckpt` 与同包配置，CLIP 采用 OpenAI ViT-B/16，文件在 `clip16/`。两套权重的 SHA-256 已与前次诊断复核。模型保持 eval，使用原版单文本 `query_captions` 分支和一次 `sigmoid(cap_bin_logits)`，每 8 个原始帧采样一个特征，224×224 输入，批大小 16，CPU 线程 8。每个采样分数回填最多 8 帧。
+比赛项目内缺少 `reports/NEXT_STEP.md`。预检依据上次审查文件包随附的 `NEXT_STEP.md`。正式参数以下列计划为准。
 
-- 原始 Avenue 基线和实验 B 使用 21 段官方测试 AVI，15,324 帧，其中 3,712 帧为异常。实测 25 FPS，640×360，采样周期 0.32 秒。16 段训练视频仅用来验证数据或提供正常参照。
-- 实验 A 使用与独立公开标注副本逐字节匹配的 ShanghaiTech 107 段测试划分，40,791 帧，其中 17,326 帧为异常。输入为 856×480 JPEG 帧序列，按帧索引采样和计分，未从帧文件验证 FPS。各序列只下载每 8 帧的采样图和完整标签。
-- 两数据集的固定通用查询为 “Unusual activity on a campus walkway, such as running, walking in the wrong direction, or throwing an object.”
-- Avenue 实验 B 的其余查询为 “A person loses their balance and falls to the ground.”、“Two people are physically fighting each other.”、“A person is walking in the wrong direction along the campus walkway.”、“A person is running across the campus walkway.” 和 “A person throws a bag into the air.” 每条查询单独推理。
-- AUC 采用连续分数。原始 Avenue 基线的区间阈值固定为 0.50，时间 IoU-mF1 在 0.1、0.2、0.3、0.4、0.5 求均值。A/B 未调阈值，也未按测试结果选择文本。
+- 在比赛项目外的 `official_reproduction/` 中检出完整作者仓库，固定提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`。在该目录用作者 `environment.yaml` 建环境。
+- 使用作者发行的 `ckpts/best.ckpt` 与 `ckpts/config.yaml`。这次只计算比赛项目现存副本的 SHA-256，未加载权重。正式运行时重新记录实际所用文件的哈希。
+  - `upstream/ckpts/best.ckpt`：`1b650e0886562fba04280ce2d198b939a6f477693e3ce7d5d6e2bc88b7948708`
+  - `upstream/ckpts/config.yaml`：`e2267215dff074e8485b22648939c30acb20b4ceb0c3a81aab1385127f728b39`
+- 测试划分以作者 `data/other_datasets/ucf_test_anno.json` 的 290 条记录为准。按标注路径一一核对原始视频与特征并保存正式清单。实际评估视频 0 个，视频 FPS 和分辨率未测。
+- 使用 `tools/extract_feat_clip.py` 和 OpenAI CLIP ViT-B/16，每 8 个原始帧取一帧，直接缩放至 224×224，保留作者预处理。协议按帧采样，不对原视频指定统一 FPS。
+- 使用 `src/full_length_eval.py`，保留 `class_names=verbalizer(classes)`、512 时间步分块、对 `cls_bin_logits` 施加一次 sigmoid，以及官方特征时间轴上的 AUC/AP。
 
-从项目根目录运行可移植的 Avenue 命令。每次用新输出目录。
+本次只执行环境和哈希检查。下列为 CUDA 环境就绪后的正式命令，尚未执行。提取器中的输入、输出路径和 GPU 编号按复现指引指向独立目录。
 
-~~~powershell
-& .\.venv\Scripts\python.exe .\avenue_baseline.py --threads 8 --batch-size 16 --output .\local_results\avenue_rerun_01
-& .\.venv\Scripts\python.exe .\avenue_demo.py
+~~~bash
+git clone https://github.com/Kamino666/LaGoVAD-PreVAD.git official_reproduction
+cd official_reproduction
+git checkout --detach e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b
+conda env create -f environment.yaml --name lagovad
+conda activate lagovad
+export PYTHONPATH="$PWD:$PYTHONPATH"
+python tools/extract_feat_clip.py
+python src/full_length_eval.py --config ckpts/config.yaml --ckpt ckpts/best.ckpt --dataset ucf --data_root "$PWD/data"
 ~~~
 
-A/B 历史运行命令及当前可复现性限制见 [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md)。
+来源见 [作者环境](https://github.com/Kamino666/LaGoVAD-PreVAD/blob/e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b/environment.yaml)、[作者特征提取器](https://github.com/Kamino666/LaGoVAD-PreVAD/blob/e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b/tools/extract_feat_clip.py) 和 [作者评估脚本](https://github.com/Kamino666/LaGoVAD-PreVAD/blob/e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b/src/full_length_eval.py)。
 
 ### 5. 实验结果
 
-下表为实测指标，本次交接任务没有新增测量。
+| 指标 | 论文参考 | 本次实测 | 差距 |
+|---|---:|---|---|
+| UCF-Crime ROC-AUC | 81.12% | 未运行，暂无数值 | 无法计算 |
+| UCF-Crime AP | 表 2 未报告 | 未运行，暂无数值 | 不适用 |
 
-| 实验 | 实测结果 | 条件 |
-|---|---|---|
-| Avenue 原版 | 全帧 ROC-AUC 0.507119，AP 0.295511，IoU-mF1 0，区间 Precision、Recall、F1 均为 0 | 最高分 0.050709，阈值 0.50，零预测区间 |
-| 官方 JPEG 对照 | 全帧 ROC-AUC 0.509085 | 同一权重、同一查询、CPU |
-| A · ShanghaiTech | 全帧 ROC-AUC 0.470248，106 段可计算视频平均 AUC 0.498786 | 107 段，按测试相机场景重采样的描述性 95% 区间为 0.375350–0.552103 |
-| B · Avenue | 通用查询全帧 ROC-AUC 0.507119，六条查询范围 0.506991–0.512275 | 19 段可计算逐视频 AUC；其余两段仍计入全帧 AUC |
-
-A/B 逐帧结果、每段 AUC 和图留在本地 `local_results/experiment_A_shanghaitech_20261124_205353_478859/` 和 `local_results/experiment_B_avenue_queries_20261124_204418_326083/`。此处未报告模型在竞赛正式数据上的表现。原项目导入的竞赛候选实验见 `RESULTS.md`，评价口径与上述不同。
+81.12% 是论文 Protocol 1 中 PreVAD 预训练的 LaGoVAD 在 UCF-Crime 上的结果。此次没有估计值，也没有生成评估运行日志、实际测试视频清单或预测结果。早先的 Avenue、ShanghaiTech 实测记录见 [实验日志](EXPERIMENT_LOG.md)。[论文表 2](https://arxiv.org/html/2503.13160v3#S6.T2)
 
 ### 6. 问题与分析
 
-- 权重张量、实际文本分支、分数激活、标签方向和帧对齐均已核对。当前两套校园数据的通用异常分排序接近随机。JPEG/直接 RGB 的差异实测只使 Avenue 的 AUC 从 0.507119 变为 0.509085。
-- Avenue 的六条查询主要改变分值大小。其余五条与通用曲线的逐视频时间排序中位 Spearman 均超过 0.998，每条有 20–21 段视频的峰值同帧。现有掩码没有逐动作语义标注。
-- 原 Avenue 输出目录在排查时曾出现 9 段逐帧 CSV 和 21 段旧指标并存。历史文件保留。后续须每轮使用独立输出目录并核对完成标记。
-- A/B 运行器及下载辅助脚本当时写在临时目录。其设置、历史命令和本机结果已记录，暂未整理成可随 GitHub 分发的一键复跑入口。
-- 未执行同环境 CUDA 对照。此次结论限于已测权重、数据和查询协议。
+本机缺少可用的 NVIDIA CUDA 设备，所以任务停在硬件预检。没有创建独立 checkout、下载数据、运行特征提取或启动评估。未训练，未使用比赛适配推理或切换 CPU/Intel 协议。此次预检无法判断正式复现的数值是否会接近论文。
 
 ### 7. 下一步建议
 
-ChatGPT 优先审查如何用独立视频构造带动作起止时间的匹配/不匹配文本对，提前锁定分数与评价协议。在验证集上对照原版异常头、官方文本匹配分和简单 CLIP 基线，测试集只做一次固定评估。Codex 可在方案确定后整理可复跑的 A/B 入口，再决定是否投入模型改造。
+在 Linux x86-64 的 NVIDIA CUDA 主机上，从 `nvidia-smi` 和作者环境中的 `torch.cuda.is_available()` 验证 GPU 后，执行第 4 节。运行前核对 290 条文件与标注，结束后保存环境版本、权重及配置哈希、文件清单、标准输出和 AUC/AP，并用实测 AUC 减去 81.12% 报告百分点差值。ChatGPT 审查重点为测试视频与标注匹配、采样与文中 Protocol 1 的对应关系。
 
 ### 8. Git 信息
 
-- 当前分支 `main`，跟踪 `origin/main`。
-- 远程为 [Sariel74/C-track-LaGoVAD](https://github.com/Sariel74/C-track-LaGoVAD)，已通过 GitHub 确认是私有仓库。
-- 首次 Push 已成功，远程 `main` 当时与本地 `8042493 Establish project handoff and track Avenue tools` 一致。本次追加的交接文件另作同步记录提交。
-- 用 `git log -1 --oneline` 查询最新提交，用 `git status --short --branch` 查看未提交改动及与远程同步状态。GitHub 上可直接阅读 `reports/`。
+- 当前分支 `main`，跟踪 `origin/main`。开始时工作区干净，基准提交 `0095960`。
+- 本任务仅提交这三份交接文档。最新提交可用 `git log -1 --oneline` 查询。
+- 此次文档提交保存在本地。没有推送 GitHub。

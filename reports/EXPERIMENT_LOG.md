@@ -58,3 +58,9 @@ $runner = Join-Path $env:TEMP 'codex-lagovad-two-experiments-20261124\run_fixed_
 ## 2026-11-25 · 首次同步至私有 GitHub
 
 本次未运行新实验。按用户授权创建 Sariel74/C-track-LaGoVAD，配置远程 origin。首次 Push 后核验远程 main 对应本地提交 8042493。数据、权重、视频、缓存和本地的实验明细在项目忽略范围内。
+
+## 2026-11-25 · LaGoVAD 论文 UCF-Crime 复现预检
+
+- 本次未运行新实验。Windows 只检测到 Intel Arc 140T，无 NVIDIA CUDA 设备。项目 `.venv` 为 Python 3.14.7、PyTorch 2.15.0+cpu、Transformers 4.57.6，`torch.cuda.is_available()` 返回 `False`，CUDA 设备数为 0。按约定在正式复现前停止。
+- 本机现存发行权重与配置已计算 SHA-256，见 [交接报告](HANDOFF.md)。未创建官方 checkout，未准备 290 段 UCF-Crime 视频，未提取特征，未执行评估。
+- 论文表 2 参考 ROC-AUC 为 81.12%。本次评估视频 0 个，AUC、AP 和与论文的差距均未测。
