@@ -1,0 +1,250 @@
+{
+  "selection": "three shortest videos with annotated <=1 s events, three shortest official-normal videos",
+  "provenance": "https://www.cse.cuhk.edu.hk/leojia/projects/detectabnormal/dataset.html",
+  "videos": [
+    {
+      "id": "avenue-test-11",
+      "source_id": "avenue-test-11",
+      "camera": "avenue",
+      "split": "holdout",
+      "file": "Avenue Dataset/testing_videos/11.avi",
+      "frame_count": 472,
+      "fps": 25.0,
+      "sha256": "e89cc62e97d9bc67139f951dedcd0d7bc7ddae1698666dd6f02db205bda770f8",
+      "annotation_sha256": "776f3584740280d48a3885aee3f191347d907e4006a682c22999b7ebf1eab0b5",
+      "queries": [
+        {
+          "category": "generic",
+          "text": {
+            "en": "An unusual action occurs in the scene.",
+            "zh": "画面中发生了异常行为。",
+            "alt_en": "Someone behaves unusually in the video.",
+            "alt_zh": "视频里有人做出了不寻常的举动。"
+          },
+          "intervals": [
+            [
+              12,
+              34
+            ],
+            [
+              47,
+              96
+            ],
+            [
+              112,
+              125
+            ],
+            [
+              143,
+              164
+            ],
+            [
+              307,
+              346
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avenue-test-14",
+      "source_id": "avenue-test-14",
+      "camera": "avenue",
+      "split": "holdout",
+      "file": "Avenue Dataset/testing_videos/14.avi",
+      "frame_count": 507,
+      "fps": 25.0,
+      "sha256": "f3805f7520951fa673c3712eb3dd389ae800a347872f954c5a4b1008e84a8ec0",
+      "annotation_sha256": "ef60a3661983d63f6f1ffa51888121edc2bfddcc67b6d1d47fed15ea815c0a2d",
+      "queries": [
+        {
+          "category": "generic",
+          "text": {
+            "en": "An unusual action occurs in the scene.",
+            "zh": "画面中发生了异常行为。",
+            "alt_en": "Someone behaves unusually in the video.",
+            "alt_zh": "视频里有人做出了不寻常的举动。"
+          },
+          "intervals": [
+            [
+              398,
+              410
+            ],
+            [
+              416,
+              455
+            ],
+            [
+              484,
+              507
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avenue-test-13",
+      "source_id": "avenue-test-13",
+      "camera": "avenue",
+      "split": "holdout",
+      "file": "Avenue Dataset/testing_videos/13.avi",
+      "frame_count": 549,
+      "fps": 25.0,
+      "sha256": "8061de0a1e91dbcce63959c49111fbb71e3e5f5796cba65de74e7f4b2a511603",
+      "annotation_sha256": "6e0fe7d0ed9b57e5842fe2e50d18152851b7924faa6fad32c47190247ec8ec65",
+      "queries": [
+        {
+          "category": "generic",
+          "text": {
+            "en": "An unusual action occurs in the scene.",
+            "zh": "画面中发生了异常行为。",
+            "alt_en": "Someone behaves unusually in the video.",
+            "alt_zh": "视频里有人做出了不寻常的举动。"
+          },
+          "intervals": [
+            [
+              258,
+              286
+            ],
+            [
+              457,
+              466
+            ],
+            [
+              472,
+              510
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avenue-train-12",
+      "source_id": "avenue-train-12",
+      "camera": "avenue",
+      "split": "holdout",
+      "file": "Avenue Dataset/training_videos/12.avi",
+      "frame_count": 145,
+      "fps": 25.0,
+      "sha256": "3e6d3abcecc531c99511085df14b1d50faf17ed2bcc153ad2e60a5819e9f73d4",
+      "annotation_sha256": null,
+      "queries": [
+        {
+          "category": "generic",
+          "text": {
+            "en": "An unusual action occurs in the scene.",
+            "zh": "画面中发生了异常行为。",
+            "alt_en": "Someone behaves unusually in the video.",
+            "alt_zh": "视频里有人做出了不寻常的举动。"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "avenue-train-16",
+      "source_id": "avenue-train-16",
+      "camera": "avenue",
+      "split": "holdout",
+      "file": "Avenue Dataset/training_videos/16.avi",
+      "frame_count": 244,
+      "fps": 25.0,
+      "sha256": "b93119bafa84be397e40c159a39e1bfb3f2fccaeb93c5f00c61b7b2319e03f6b",
+      "annotation_sha256": null,
+      "queries": [
+        {
+          "category": "generic",
+          "text": {
+            "en": "An unusual action occurs in the scene.",
+            "zh": "画面中发生了异常行为。",
+            "alt_en": "Someone behaves unusually in the video.",
+            "alt_zh": "视频里有人做出了不寻常的举动。"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "avenue-train-15",
+      "source_id": "avenue-train-15",
+      "camera": "avenue",
+      "split": "holdout",
+      "file": "Avenue Dataset/training_videos/15.avi",
+      "frame_count": 353,
+      "fps": 25.0,
+      "sha256": "99b904a89c9fe060eb3e2abddee0e63fe5938172441a28adcacd80153707c178",
+      "annotation_sha256": null,
+      "queries": [
+        {
+          "category": "generic",
+          "text": {
+            "en": "An unusual action occurs in the scene.",
+            "zh": "画面中发生了异常行为。",
+            "alt_en": "Someone behaves unusually in the video.",
+            "alt_zh": "视频里有人做出了不寻常的举动。"
+          },
+          "intervals": []
+        }
+      ]
+    }
+  ],
+  "avenue_inventory": {
+    "count": 37,
+    "abnormal": 21,
+    "normal": 16,
+    "intervals": {
+      "<=1s": 34,
+      ">2s": 16,
+      "1-2s": 24
+    },
+    "categories": {
+      "generic": 74
+    }
+  },
+  "shanghai": {
+    "count": 107,
+    "abnormal": 107,
+    "normal": 0,
+    "scenes": 12,
+    "only_cached_stride_8": true
+  },
+  "prior": {
+    "phase2-complex-manifest": {
+      "count": 13,
+      "abnormal": 10,
+      "normal": 3,
+      "intervals": {
+        ">2s": 9,
+        "1-2s": 1
+      },
+      "categories": {
+        "skateboard": 4,
+        "car": 4,
+        "scooter": 2
+      }
+    },
+    "phase2-temporal-holdout-v2-manifest": {
+      "count": 8,
+      "abnormal": 4,
+      "normal": 4,
+      "intervals": {
+        ">2s": 2,
+        "1-2s": 2
+      },
+      "categories": {
+        "fall": 4
+      }
+    },
+    "phase3-final-manifest": {
+      "count": 5,
+      "abnormal": 4,
+      "normal": 1,
+      "intervals": {
+        "1-2s": 4
+      },
+      "categories": {
+        "fall": 4
+      }
+    }
+  }
+}

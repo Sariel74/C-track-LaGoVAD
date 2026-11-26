@@ -1,0 +1,92 @@
+{
+  "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/",
+  "license": "CC-BY-NC-SA-4.0",
+  "videos": [
+    {
+      "id": "adl-05",
+      "file": "adl-05-cam0.mp4",
+      "source_id": "adl-05",
+      "split": "fit",
+      "frame_count": 180,
+      "fps": 30.0,
+      "sha256": "01265dfff0a718f9b4adfa1a6aeed224d3cd5aa8141c050687703c27c59f607b",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/adl-05-cam0.mp4",
+      "annotation_sha256": "e19b2d8379538c16892241aa4cdc9e26a53b296473229c568331c23d7b3cdad1",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "adl-07",
+      "file": "adl-07-cam0.mp4",
+      "source_id": "adl-07",
+      "split": "fit",
+      "frame_count": 180,
+      "fps": 30.0,
+      "sha256": "0b346e78321c0cdfd281a19f3f4fd9cb6d61ed27f4caa1a955ac182c5b66a954",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/adl-07-cam0.mp4",
+      "annotation_sha256": "e19b2d8379538c16892241aa4cdc9e26a53b296473229c568331c23d7b3cdad1",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "id": "adl-06",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 230,
+      "label_rows": 216
+    },
+    {
+      "id": "adl-08",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 180,
+      "label_rows": 171
+    }
+  ],
+  "excluded_holdout": [
+    {
+      "id": "adl-15",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 275,
+      "label_rows": 263
+    },
+    {
+      "id": "adl-16",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 240,
+      "label_rows": 224
+    },
+    {
+      "id": "adl-17",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 230,
+      "label_rows": 178
+    },
+    {
+      "id": "adl-18",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 265,
+      "label_rows": 237
+    }
+  ]
+}

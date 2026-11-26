@@ -6,3 +6,7 @@
 /reports/evidence/phase2-complex-manifest.json -text
 /reports/evidence/phase3-final-manifest.json -text
 /phase3/extract_features.py -text
+
+/phase4/*.py text eol=lf
+/phase4/evidence/*.json text eol=lf
+/phase4/evidence/*.jsonl text eol=lf
