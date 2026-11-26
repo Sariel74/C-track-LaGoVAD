@@ -1,0 +1,45 @@
+{
+  "raw": {
+    "model": "frozen",
+    "mode": "raw",
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身"
+    ],
+    "frames": 75,
+    "fps": 30.0,
+    "device": "cpu",
+    "elapsed_seconds": 9.492908599902876,
+    "model_seconds": {
+      "clip": 0.707334499922581,
+      "lagovad": 0.04433100007008761,
+      "xclip": 1.5544042999390513,
+      "siglip2": 0.7644942000042647
+    },
+    "peak_gpu_mib": null,
+    "matched": false,
+    "intervals": []
+  },
+  "dual": {
+    "model": "frozen",
+    "mode": "dual",
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身",
+      "Someone fell down and didn't get up right away."
+    ],
+    "frames": 75,
+    "fps": 30.0,
+    "device": "cpu",
+    "elapsed_seconds": 10.760235799942166,
+    "model_seconds": {
+      "clip": 0.7803179000038654,
+      "lagovad": 0.11278570001013577,
+      "xclip": 2.2741083999862894,
+      "siglip2": 0.8929663000162691
+    },
+    "peak_gpu_mib": null,
+    "matched": false,
+    "intervals": []
+  }
+}

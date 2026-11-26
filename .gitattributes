@@ -10,3 +10,5 @@
 /phase4/*.py text eol=lf
 /phase4/evidence/*.json text eol=lf
 /phase4/evidence/*.jsonl text eol=lf
+
+/phase5/evidence/*.jsonl text eol=lf
