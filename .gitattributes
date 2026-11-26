@@ -2,3 +2,7 @@
 /models/phase2/complex-control.json -text
 /reports/evidence/phase2-temporal-holdout-v1-manifest.json -text
 /reports/evidence/phase2-temporal-holdout-v2-manifest.json -text
+
+/reports/evidence/phase2-complex-manifest.json -text
+/reports/evidence/phase3-final-manifest.json -text
+/phase3/extract_features.py -text

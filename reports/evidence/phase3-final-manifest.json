@@ -1,0 +1,167 @@
+{
+  "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/",
+  "license": "CC-BY-NC-SA-4.0",
+  "videos": [
+    {
+      "id": "fall-23",
+      "file": "fall-23-cam0.mp4",
+      "source_id": "fall-23",
+      "split": "holdout",
+      "frame_count": 75,
+      "fps": 30.0,
+      "sha256": "b1b651197df7da6d86124dc8bc8f24781fe67f77fb4ae4087307e5bbe882c03a",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/fall-23-cam0.mp4",
+      "annotation_sha256": "4ed29af7040098ba0150d1030eeadd97bbfde5c3a4fb9b07df786d673e22a65c",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": [
+            [
+              26,
+              75
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fall-24",
+      "file": "fall-24-cam0.mp4",
+      "source_id": "fall-24",
+      "split": "holdout",
+      "frame_count": 60,
+      "fps": 30.0,
+      "sha256": "a5e5738d50b8b58b8be9cd6e0410597b0b03a7d525c5cf3bda89cb1f74943a74",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/fall-24-cam0.mp4",
+      "annotation_sha256": "4ed29af7040098ba0150d1030eeadd97bbfde5c3a4fb9b07df786d673e22a65c",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": [
+            [
+              11,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fall-25",
+      "file": "fall-25-cam0.mp4",
+      "source_id": "fall-25",
+      "split": "holdout",
+      "frame_count": 85,
+      "fps": 30.0,
+      "sha256": "577514392376ef99da3923e39687eb0d4ec457e4bd88b13fc95326a719ec6aca",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/fall-25-cam0.mp4",
+      "annotation_sha256": "4ed29af7040098ba0150d1030eeadd97bbfde5c3a4fb9b07df786d673e22a65c",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": [
+            [
+              44,
+              85
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fall-26",
+      "file": "fall-26-cam0.mp4",
+      "source_id": "fall-26",
+      "split": "holdout",
+      "frame_count": 61,
+      "fps": 30.0,
+      "sha256": "10c4bbfc0386e6e69b3fe468c4f60f32289a0ef9b2a636b847efbd23b6bef702",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/fall-26-cam0.mp4",
+      "annotation_sha256": "4ed29af7040098ba0150d1030eeadd97bbfde5c3a4fb9b07df786d673e22a65c",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": [
+            [
+              12,
+              61
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adl-31",
+      "file": "adl-31-cam0.mp4",
+      "source_id": "adl-31",
+      "split": "holdout",
+      "frame_count": 250,
+      "fps": 30.0,
+      "sha256": "fb886e065a182ac65673ae5d3e70665eaeca7efc54d66e65de5336994c9fdec9",
+      "source_url": "https://fenix.ur.edu.pl/mkepski/ds/data/adl-31-cam0.mp4",
+      "annotation_sha256": "e19b2d8379538c16892241aa4cdc9e26a53b296473229c568331c23d7b3cdad1",
+      "queries": [
+        {
+          "category": "fall",
+          "text": {
+            "en": "A person falls onto the floor and remains down.",
+            "zh": "检测有人跌倒在地并且没有立刻起身",
+            "alt_en": "Someone drops to the ground in a fall and lies there.",
+            "alt_zh": "有没有人失去平衡倒在地上没有马上起身"
+          },
+          "intervals": []
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "id": "adl-36",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 340,
+      "label_rows": 323
+    },
+    {
+      "id": "adl-37",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 350,
+      "label_rows": 328
+    },
+    {
+      "id": "adl-38",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 345,
+      "label_rows": 327
+    },
+    {
+      "id": "adl-39",
+      "reason": "RGB preview and depth-label frame numbers do not agree",
+      "frames": 270,
+      "label_rows": 252
+    }
+  ]
+}
