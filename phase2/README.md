@@ -24,3 +24,17 @@ python phase2/infer_query.py "$VIDEO" "$LOCKED" "$XCLIP" "$SIGLIP" "$OUTPUT" \
 ~~~
 
 数据来源和许可见 [数据核查](../reports/DATASET_RESEARCH.md)。 [已测模型](../reports/MODEL_COMPARISON.md)
+
+## 可训练时序残差
+
+`$STREET_CACHE`、`$INDOOR_CACHE` 使用 `extract_scores.py` 生成，复用同一组主干。两组均可统一以 `--device cpu` 生成。已配置 CUDA 环境时可以生成一对新 GPU 缓存，原 GPU 未启动。不同设备的运行性能应分别报告。
+
+~~~bash
+python phase2/temporal_head.py models/phase2/complex-control.json "$STREET_MANIFEST" "$STREET_CACHE" "$RUN" \
+  --external-manifest "$INDOOR_MANIFEST" --external-cache "$INDOOR_CACHE" --bounded
+python phase2/infer_query.py "$VIDEO" models/phase2/complex-control.json "$XCLIP" "$SIGLIP" "$OUTPUT" \
+  --device cpu --query "A person falls onto the floor and remains down." \
+  --head-config models/phase2/temporal-bounded-research.json
+~~~
+
+运行前确认锁定文件匹配缓存环境。日常推理沿用原命令，省略 `--head-config`。 [实测和部署选择](../reports/TEMPORAL_HEAD_EXPERIMENT.md)

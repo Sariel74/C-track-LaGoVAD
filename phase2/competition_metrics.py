@@ -67,10 +67,14 @@ def frame_metrics(scores, target):
     tp = np.cumsum(target[order], dtype=np.int64)[ends]
     fp = ends + 1 - tp
     if tp[-1] == 0 or fp[-1] == 0:
-        return {"roc_auc": None, "ap": None, "positive_frames": int(tp[-1]), "frames": len(scores)}
+        return {"roc_auc": None, "ap": None, "pr_auc": None, "positive_frames": int(tp[-1]), "frames": len(scores)}
     auc = np.dot(np.diff(fp, prepend=0), tp + np.r_[0, tp[:-1]]) / (2.0 * tp[-1] * fp[-1])
-    ap = np.dot(np.diff(tp, prepend=0), tp / (ends + 1)) / tp[-1]
-    return {"roc_auc": float(auc), "ap": float(ap), "positive_frames": int(tp[-1]), "frames": len(scores)}
+    precision = tp / (ends + 1)
+    prev = np.r_[1.0, precision[:-1]]
+    increment = np.diff(tp, prepend=0) / tp[-1]
+    ap = np.dot(increment, precision)
+    pr_auc = np.dot(increment, (precision + prev) / 2)
+    return {"roc_auc": float(auc), "ap": float(ap), "pr_auc": float(pr_auc), "positive_frames": int(tp[-1]), "frames": len(scores)}
 
 
 def interval_metrics(rows, predicted):

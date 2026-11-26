@@ -46,3 +46,5 @@ python phase2/translate_ablation.py models/phase2/complex-control.json \
 ~~~
 
 [街景原始统计](evidence/phase2-translate-complex.json) [室内原始统计](evidence/phase2-translate-urfd.json)
+
+归档复核重新读取两组数据的 12 套逐帧分数和区间，IoU 五阈值混淆计数逐项相同，误报计数完全相同，AUC 与 AP 的误差均低于 0.000002。英文参考是既有预写查询，保留为相邻语义参照。 [重新计算](evidence/phase2-translation-recheck.json)

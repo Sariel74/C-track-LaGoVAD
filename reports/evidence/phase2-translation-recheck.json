@@ -1,0 +1,102 @@
+{
+  "translate-complex": {
+    "zh/raw_chinese": {
+      "roc_auc": 0.7635035691085672,
+      "ap": 0.193166867106372,
+      "mf1": 0.0,
+      "score": 0.3817517845542836,
+      "false_alarm_queries": 0,
+      "negative_queries": 11
+    },
+    "zh/translation": {
+      "roc_auc": 0.5166150601466595,
+      "ap": 0.13422014907552554,
+      "mf1": 0.21333333333333332,
+      "score": 0.3649741967399964,
+      "false_alarm_queries": 4,
+      "negative_queries": 11
+    },
+    "zh/reference_english": {
+      "roc_auc": 0.8287743122794345,
+      "ap": 0.3302702898157208,
+      "mf1": 0.2666666666666667,
+      "score": 0.5477204894730506,
+      "false_alarm_queries": 3,
+      "negative_queries": 11
+    },
+    "alt_zh/raw_chinese": {
+      "roc_auc": 0.8234986138965347,
+      "ap": 0.24461117449157616,
+      "mf1": 0.0,
+      "score": 0.41174930694826734,
+      "false_alarm_queries": 0,
+      "negative_queries": 11
+    },
+    "alt_zh/translation": {
+      "roc_auc": 0.892555410241018,
+      "ap": 0.4668441473096832,
+      "mf1": 0.0,
+      "score": 0.446277705120509,
+      "false_alarm_queries": 0,
+      "negative_queries": 11
+    },
+    "alt_zh/reference_english": {
+      "roc_auc": 0.5755309287817697,
+      "ap": 0.21654431659849255,
+      "mf1": 0.3428571428571428,
+      "score": 0.4591940358194563,
+      "false_alarm_queries": 6,
+      "negative_queries": 11
+    }
+  },
+  "translate-urfd": {
+    "zh/raw_chinese": {
+      "roc_auc": 0.7535988729508196,
+      "ap": 0.7196217003185276,
+      "mf1": 0.0,
+      "score": 0.3767994364754098,
+      "false_alarm_queries": 0,
+      "negative_queries": 3
+    },
+    "zh/translation": {
+      "roc_auc": 0.9205302254098361,
+      "ap": 0.8633640399170129,
+      "mf1": 0.8571428571428571,
+      "score": 0.8888365412763466,
+      "false_alarm_queries": 0,
+      "negative_queries": 3
+    },
+    "zh/reference_english": {
+      "roc_auc": 0.9454747267759562,
+      "ap": 0.8911574938718057,
+      "mf1": 0.888888888888889,
+      "score": 0.9171818078324225,
+      "false_alarm_queries": 1,
+      "negative_queries": 3
+    },
+    "alt_zh/raw_chinese": {
+      "roc_auc": 0.7300973360655738,
+      "ap": 0.521054944695648,
+      "mf1": 0.0,
+      "score": 0.3650486680327869,
+      "false_alarm_queries": 0,
+      "negative_queries": 3
+    },
+    "alt_zh/translation": {
+      "roc_auc": 0.9019552595628415,
+      "ap": 0.8450491494711303,
+      "mf1": 0.6666666666666666,
+      "score": 0.784310963114754,
+      "false_alarm_queries": 0,
+      "negative_queries": 3
+    },
+    "alt_zh/reference_english": {
+      "roc_auc": 0.9230020491803279,
+      "ap": 0.8805192963192491,
+      "mf1": 0.6857142857142856,
+      "score": 0.8043581674473068,
+      "false_alarm_queries": 0,
+      "negative_queries": 3
+    }
+  }
+}

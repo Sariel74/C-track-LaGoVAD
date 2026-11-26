@@ -49,11 +49,12 @@ def main():
     parser.add_argument("--holdout-start",type=int,default=11)
     parser.add_argument("--adl-controls",action="store_true",help="Choose up to four frame-aligned ADL clips from 19–26")
     parser.add_argument("--download",action="store_true")
+    parser.add_argument("--group",choices=("adl","fall"))
     args=parser.parse_args()
     args.root.mkdir(parents=True,exist_ok=True)
     rows, skipped = [], []
     for group, file in (("adl","urfall-cam0-adls.csv"),("fall","urfall-cam0-falls.csv")):
-        if args.adl_controls and group != "adl":
+        if (args.group and group != args.group) or (args.adl_controls and group != "adl"):
             continue
         if args.download:
             fetch(args.root/file, 2_000_000)

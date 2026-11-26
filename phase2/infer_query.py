@@ -22,6 +22,7 @@ def main():
     parser.add_argument("siglip", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--query", required=True)
+    parser.add_argument("--head-config", type=Path, help="Optional temporal-head locked.json")
     parser.add_argument("--device", choices=("cpu","cuda","xpu"), required=True)
     parser.add_argument("--threads", type=int, default=8)
     args = parser.parse_args()
@@ -55,6 +56,19 @@ def main():
     chosen = policy["dev_selected"]
     options = policy["policies"][chosen]
     result = curve(record,source,policy["adapters"])
+    head_sha = None
+    if args.head_config:
+        from temporal_head import Head
+
+        raw = args.head_config.read_bytes()
+        head_policy = json.loads(raw)
+        if head_policy["baseline_lock_sha256"] != sha256(args.locked.read_bytes()).hexdigest():
+            raise ValueError("Temporal head and frozen scoring policy differ")
+        head_sha = sha256(raw).hexdigest()
+        if head_policy["selected"] != "frozen":
+            chosen = head_policy["selected"]
+            options = head_policy["policies"][chosen]
+            result = Head(policy,head_policy["heads"][chosen]).predict(record)
     spans = decoder(result,options["threshold"],*PROTOCOLS[options["decoder"]])
     args.output.mkdir(parents=True,exist_ok=False)
     with (args.output/"scores.csv").open("w",newline="",encoding="utf-8") as stream:
@@ -63,7 +77,7 @@ def main():
         writer.writerows(zip(range(len(rgb)),times,result))
     summary = dict(query=args.query, frames=len(rgb), fps=rate, selected=chosen, score_source=source,
                    threshold=options["threshold"], intervals_0based_half_open=spans, device=args.device,
-                   policy_sha256=sha256(args.locked.read_bytes()).hexdigest(), model_seconds=timings)
+                   policy_sha256=sha256(args.locked.read_bytes()).hexdigest(), temporal_head_sha256=head_sha, model_seconds=timings)
     text = json.dumps(summary, ensure_ascii=False, indent=2, allow_nan=False)+"\n"
     (args.output/"intervals.json").write_text(text,encoding="utf-8")
     print(text,end="")
