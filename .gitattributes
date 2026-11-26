@@ -12,3 +12,5 @@
 /phase4/evidence/*.jsonl text eol=lf
 
 /phase5/evidence/*.jsonl text eol=lf
+
+/phase6/evidence/*.jsonl text eol=lf

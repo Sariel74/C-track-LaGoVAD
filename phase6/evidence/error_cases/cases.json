@@ -1,0 +1,5053 @@
+[
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        200
+      ],
+      [
+        368,
+        472
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        549
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        507
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        16,
+        40
+      ],
+      [
+        88,
+        96
+      ],
+      [
+        104,
+        128
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "avenue-train-15",
+    "source": "avenue-train-15",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 353,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        353
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "avenue-train-16",
+    "source": "avenue-train-16",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 244,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        244
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "frozen",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "frozen",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "frozen",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        472
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        549
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        507
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        145
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "avenue-train-15",
+    "source": "avenue-train-15",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 353,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        353
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "avenue-train-16",
+    "source": "avenue-train-16",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 244,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        244
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [
+      [
+        8,
+        40
+      ],
+      [
+        48,
+        96
+      ],
+      [
+        104,
+        128
+      ],
+      [
+        136,
+        152
+      ],
+      [
+        176,
+        216
+      ],
+      [
+        264,
+        472
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        416
+      ],
+      [
+        432,
+        440
+      ],
+      [
+        472,
+        488
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [
+      [
+        8,
+        248
+      ],
+      [
+        256,
+        440
+      ],
+      [
+        448,
+        507
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        145
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "avenue-train-15",
+    "source": "avenue-train-15",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 353,
+    "gt": [],
+    "predicted": [
+      [
+        208,
+        280
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "avenue-train-16",
+    "source": "avenue-train-16",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 244,
+    "gt": [],
+    "predicted": [
+      [
+        192,
+        200
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "qd",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "qd",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "qd",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "uni",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "uni",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "uni",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "uni",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        7,
+        105
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        264
+      ],
+      [
+        272,
+        304
+      ],
+      [
+        320,
+        472
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        549
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        507
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        145
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "avenue-train-15",
+    "source": "avenue-train-15",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 353,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        353
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "avenue-train-16",
+    "source": "avenue-train-16",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 244,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        244
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        472
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        549
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        507
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        145
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "avenue-train-15",
+    "source": "avenue-train-15",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 353,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        353
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "avenue-train-16",
+    "source": "avenue-train-16",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 244,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        244
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [
+      [
+        8,
+        40
+      ],
+      [
+        48,
+        128
+      ],
+      [
+        176,
+        216
+      ],
+      [
+        272,
+        472
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [
+      [
+        56,
+        208
+      ],
+      [
+        224,
+        352
+      ],
+      [
+        376,
+        384
+      ],
+      [
+        432,
+        464
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [
+      [
+        16,
+        24
+      ],
+      [
+        32,
+        216
+      ],
+      [
+        224,
+        232
+      ],
+      [
+        264,
+        440
+      ],
+      [
+        456,
+        507
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "avenue-train-12",
+    "source": "avenue-train-12",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 145,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        72
+      ],
+      [
+        88,
+        104
+      ],
+      [
+        112,
+        145
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "avenue-train-15",
+    "source": "avenue-train-15",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 353,
+    "gt": [],
+    "predicted": [
+      [
+        208,
+        280
+      ]
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "qd",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "qd",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "qd",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "uni",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "uni",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "uni",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "avenue-test-11",
+    "source": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "avenue-test-13",
+    "source": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "avenue",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "avenue-test-14",
+    "source": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        250
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "frozen",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        120
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "frozen",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        250
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        250
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "qd",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "qd",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "qd",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "qd",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "uni",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "uni",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "uni",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "uni",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        112
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        112
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        250
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        250
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "adl-31",
+    "source": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        250
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "qd",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "qd",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "qd",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "qd",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "uni",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "uni",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "uni",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "uni",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "fall-23",
+    "source": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "fall-24",
+    "source": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "fall-25",
+    "source": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "indoor",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "fall-26",
+    "source": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        176,
+        256
+      ],
+      [
+        264,
+        344
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        320
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        32,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "lagovad",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "frozen",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        104,
+        208
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "frozen",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "frozen",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "frozen",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "frozen",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "frozen",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "dual_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "three_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "qd",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "qd",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "qd",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "qd",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        6,
+        146
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        2,
+        131
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        2,
+        137
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        79,
+        426
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "uni",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        40
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "proposal_gate",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        46
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ],
+      [
+        392,
+        400
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "en",
+    "model": "local_refinement",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "lagovad",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "frozen",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "dual_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4287-context",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        210
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "three_branch",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        660
+      ]
+    ]
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "qd",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "qd",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "qd",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "qd",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "uni",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "uni",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "uni",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "uni",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "proposal_gate",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "4218",
+    "source": "complexvad-4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "4256",
+    "source": "complexvad-4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "4287",
+    "source": "complexvad-4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": []
+  },
+  {
+    "dataset": "street",
+    "lang": "zh",
+    "model": "local_refinement",
+    "video": "4289",
+    "source": "complexvad-4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": []
+  }
+]
