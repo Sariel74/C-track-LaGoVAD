@@ -1,0 +1,61 @@
+{
+  "qd": {
+    "source": "https://zenodo.org/records/13960580/files/clip_qd_detr_qvhighlight.ckpt",
+    "revision": "9b04316efe436d0cd4082e565e22b75f5f8bdb98",
+    "sha256": "42798d352dde089a835cb4995eb9c8084a2e97337166abbbb09c12856aec2c55",
+    "bytes": 84008832,
+    "config_sha256": null,
+    "clip_seconds": 2.0,
+    "path": "external/qd.ckpt"
+  },
+  "uni": {
+    "source": "https://drive.google.com/file/d/1gy8wKqA9gcYbk3tHewXX5qZ9SQAFhk6J/view",
+    "revision": "32659ac7aeba21742a63274f30eba785fc57e247",
+    "sha256": "02f1de1dc05c229e53addea931ba567ebb8387820854a4102c78d27a08c249d3",
+    "bytes": 151708747,
+    "config_sha256": "d457a5a4a997630b669e5a8d081706ad1c963c839b936034a923be9dbaa25940",
+    "clip_seconds": 2.0,
+    "path": "external/uni.ckpt",
+    "config_source": "https://drive.google.com/file/d/1YKxqRTi19OO1CYgLe7NS71agpjQz40cW/view"
+  },
+  "clip_b32": {
+    "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "bytes": 353976522,
+    "source": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+    "path": "external/ViT-B-32.pt",
+    "source_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+  },
+  "phase5_lock": {
+    "sha256": "ffd92fd3bb7f463e32716a8439cbb9f85d0a322753cfcb57550599360ef31f5e",
+    "bytes": 16620
+  },
+  "clip_b16": {
+    "sha256": "ec89c7b09c749a60aae3c9cd910516f24b58214a7df060b48962d14c469cfbf0",
+    "bytes": 598641023,
+    "source": "https://huggingface.co/openai/clip-vit-base-patch16",
+    "path": "clip16/pytorch_model.bin"
+  },
+  "lagovad": {
+    "sha256": "1b650e0886562fba04280ce2d198b939a6f477693e3ce7d5d6e2bc88b7948708",
+    "bytes": 228192752,
+    "source": "https://drive.google.com/file/d/161T7EkR64Px1cveP7_dG1xupT8IEICbM/view",
+    "path": "upstream/ckpts/best.ckpt",
+    "config_path": "upstream/ckpts/config.yaml",
+    "config_sha256": "e2267215dff074e8485b22648939c30acb20b4ceb0c3a81aab1385127f728b39"
+  },
+  "translator": {
+    "sha256": "9d8ceb91d103ef89400c9d9d62328b4858743cf8924878aee3b8afc594242ce0",
+    "source": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/tree/cf109095479db38d6df799875e34039d4938aaa6",
+    "path": "external/marian-zh-en/pytorch_model.bin"
+  },
+  "xclip": {
+    "sha256": "abf286e8cdd0612761c3e42d3a55eca998382dfa67a04a0f3fdcdfa4f150cdbb",
+    "source": "https://huggingface.co/microsoft/xclip-base-patch32/tree/a2e27a78a2b5d802e894b8a1ef14f3a8ce490963",
+    "path": "external/xclip/model.safetensors"
+  },
+  "siglip2": {
+    "sha256": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b",
+    "source": "https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+    "path": "external/siglip2/model.safetensors"
+  }
+}
