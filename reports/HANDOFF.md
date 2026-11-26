@@ -4,6 +4,42 @@
 
 ### 1. 本次任务
 
+恢复 LaGoVAD 官方 UCF-Crime 复现。完成发布 ZIP、290 段测试清单、标注、Range、AutoDL 磁盘及费用核验。第一阶段停在真实视频下载前。
+
+### 2. 修改的代码
+
+新增 [UCF 官方复现接续](UCF_OFFICIAL_RESUME.md)，更新实验日志、本文件和变更记录。沿用既有 `cloud/official_entry.py`、`cloud/run_ucf.sh` 和 11 文件校验表。源码、权重和环境保持原样。
+
+### 3. 实验环境
+
+AutoDL RTX 3090 24,576 MiB，Python 3.11.9、PyTorch 2.6.0+cu124、CUDA 12.4、Transformers 4.56.0、Lightning 2.3.3、TorchMetrics 1.4.0.post0、Decord 0.6.0 和 FFmpeg 4.3。数据盘剩余 38,075,625,472 字节，足够选择提取的测试视频工作集。沿用此前已验证的模型加载环境。
+
+### 4. 实验设置
+
+作者提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`、原权重和配置。作者 290 段测试集含 150 正常、140 异常。采样和评估锁定为作者每 8 帧从零基第 4 帧抽样、224×224、batch 256、种子 7、512 步分块、UCF verbalizer、`cls_bin_logits.sigmoid()` 与特征步 ROC-AUC 和 AP。命令和来源见 [接续报告](UCF_OFFICIAL_RESUME.md)。
+
+### 5. 实验结果
+
+三方名单和 156 个异常区间已核验。AutoDL 对 ZIP 实测 HTTP 206。本地用 Range 抽取 ZIP 内部名单并通过 CRC。选中 290 段的解压量 7.99 GB。UCF 真实推理、ROC-AUC、AP、论文差距和 VadCLIP 对照均待完成。
+
+### 6. 问题与分析
+
+发布说明和官方下载页未明确原视频可用于第三方私有云。按用户约束暂停视频下载。真实视频成员的传输和解码仍待预检。源站及命令的完整错误、修复与证据见 [接续报告](UCF_OFFICIAL_RESUME.md)。
+
+### 7. 下一步建议
+
+取得发布方许可或提供适用条款后，先读取最小的官方正常测试视频，核对 CRC、视频哈希、抽帧与 GPU 分数。成功后执行 10–20 段、完整 290 段，最后用同批视频进行 VadCLIP 对照。
+
+### 8. Git 信息
+
+私有仓库 `Sariel74/C-track-LaGoVAD`，基于 `29ab8372a35a8dd8e859b09b2d07fd9556a5af34` 的 `exp/real-video-20261126` 分支。当前阶段只提交脱敏 Markdown。报告提交 SHA 与同步状态以推送回执为准。
+
+## 历史记录
+
+### 上一轮 · 真实视频迁移诊断
+
+### 1. 本次任务
+
 在已部署的 AutoDL RTX 3090 上完成四段真实视频预检，并跑完 CUHK Avenue 的 21 段官方测试划分，还完成 UR Fall 8 段正常与跌倒预检及 Avenue 纯 CLIP 缓存对照。核查 UCF-Crime 使用条件和比赛历史数据来源。没有重跑合成验证或重新安装环境。
 
 ### 2. 修改的代码

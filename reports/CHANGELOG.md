@@ -83,3 +83,8 @@
 ## 2026-11-26 · 增加独立真实视频与缓存消融对照
 
 新增 `cloud/urfall_transfer.py`、`cloud/avenue_clip_control.py`，与云端实测脚本的 SHA-256 一致。记录 UR Fall 8 段的序列评分和 Avenue 同特征的纯 CLIP 对照，更新交接、实验日志并标明比赛历史数据的当前可核验状态。
+
+
+## 2026-11-26 · 记录 UCF-Crime 正式复现前检查
+
+新增 `reports/UCF_OFFICIAL_RESUME.md`，更新 `reports/HANDOFF.md` 和 `reports/EXPERIMENT_LOG.md`。无代码、权重或环境变更。
