@@ -1,0 +1,4 @@
+# Preserve archived bytes used by score-cache and policy SHA-256 checks.
+/models/phase2/complex-control.json -text
+/reports/evidence/phase2-temporal-holdout-v1-manifest.json -text
+/reports/evidence/phase2-temporal-holdout-v2-manifest.json -text
