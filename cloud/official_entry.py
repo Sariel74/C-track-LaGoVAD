@@ -36,7 +36,7 @@ def extract(data_root):
 
 
 @contextmanager
-def model_compatibility(profile=False):
+def model_compatibility(profile=False, prediction_stream=None):
     from transformers import AutoTokenizer, CLIPConfig, CLIPTextModel
 
     clip_text = ROOT / 'ckpts' / 'clip16'
@@ -103,8 +103,8 @@ def model_compatibility(profile=False):
             peak_reserved = torch.cuda.max_memory_reserved()
             scores = output["cls_bin_logits"][0].detach().sigmoid().cpu().tolist()
             if current_video is None or len(scores) != feat.shape[1]:
-                raise RuntimeError("Missing pilot video ID or unexpected score count")
-            print(json.dumps({
+                raise RuntimeError("Missing video ID or unexpected score count")
+            record = {
                 "stage": "ucf_forward_block",
                 "video": current_video,
                 "feature_start": feature_start,
@@ -113,7 +113,8 @@ def model_compatibility(profile=False):
                 "forward_s": seconds,
                 "peak_cuda_allocated_bytes": peak_allocated,
                 "peak_cuda_reserved_bytes": peak_reserved,
-            }), flush=True)
+            }
+            print(json.dumps(record, allow_nan=False), file=prediction_stream, flush=True)
             feature_start += len(scores)
             return output
         return forward
@@ -140,11 +141,11 @@ def model_compatibility(profile=False):
         yield
 
 
-def evaluate(data_root, profile=False):
+def evaluate(data_root, profile=False, prediction_stream=None):
     entry = ROOT / "src" / "full_length_eval.py"
     sys.argv = [str(entry), "--config", "ckpts/config.yaml", "--ckpt", "ckpts/best.ckpt",
                 "--dataset", "ucf", "--data_root", str(data_root)]
-    with model_compatibility(profile):
+    with model_compatibility(profile, prediction_stream):
         runpy.run_path(str(entry), run_name="__main__")
 
 
@@ -164,13 +165,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=["extract", "evaluate"])
     parser.add_argument("data_root", type=Path)
+    parser.add_argument("--predictions", type=Path, help="Save evaluated UCF score blocks as JSON lines")
     args = parser.parse_args()
+    if args.predictions and args.stage != "evaluate":
+        parser.error("--predictions requires evaluate")
+    predictions = args.predictions.resolve() if args.predictions else None
+    data_root = args.data_root.resolve()
     os.chdir(ROOT)
     sys.path[:0] = [str(ROOT / "src"), str(ROOT)]
     import torch
     if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
         raise SystemExit("Expose exactly one CUDA GPU with CUDA_VISIBLE_DEVICES")
-    (extract if args.stage == "extract" else evaluate)(args.data_root.resolve())
+    if args.stage == "extract":
+        extract(data_root)
+    elif predictions:
+        with predictions.open("x", encoding="utf-8") as stream:
+            evaluate(data_root, profile=True, prediction_stream=stream)
+    else:
+        evaluate(data_root)
 
 
 if __name__ == "__main__":
