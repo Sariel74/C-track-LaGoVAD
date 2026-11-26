@@ -19,7 +19,7 @@
 
 完整 290 段身份、媒体 SHA-256、特征步数、采样时间戳、分块和正负方向全数通过审计。差异可能来自已记录的 PyTorch 2.4.0 到 2.6.0 的部署兼容性差异、CLIP/Decord 运行栈及作者发布权重与论文运行产物的细节。没有隔离实验支持把 0.29 个百分点归给某项。保留原分数和标签作为后续对照，未调整阈值、提示、模型结构和权重。
 
-云端主目录 `/root/autodl-tmp/lagovad-ucf-official-20261126.rpvrXQ/`。完整预测在 `official-results/predictions.jsonl`，配套 `alignment.jsonl`、`video-summary.csv`、两份输入清单、环境和分阶段日志。已复制到本机实验归档。GitHub 只同步报告、代码及小体积审计摘要。
+云端主目录 `/root/autodl-tmp/lagovad-ucf-official-20261126.rpvrXQ/`。完整预测在 `official-results/predictions.jsonl`，配套 `alignment.jsonl`、`video-summary.csv`、两份输入清单、环境和分阶段日志。已复制到本机实验归档。本机证据包的 SHA-256 为 `a7c8eb16dbe18ba1ca721cb12016da82a4e0e3994a5ed573096f0e6517f4cfc3`。共享仓库提供 [审计汇总](evidence/ucf-official-20261126-summary.json) 和 [290 段预测摘要及文件哈希](evidence/ucf-official-20261126-video-summary.csv)。
 
 - 分数 SHA-256 `5e7271614a3fd1480c6188ae25d24481479213f331e36a0b43782aa30e9eb8da`
 - 特征清单 SHA-256 `756759268324a3a990695aa5d8a71904d0ad957c0c94d80b23d034eb11673d1a`

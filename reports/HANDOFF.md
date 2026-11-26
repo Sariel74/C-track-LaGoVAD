@@ -4,37 +4,43 @@
 
 ### 1. 本次任务
 
-恢复 LaGoVAD 官方 UCF-Crime 复现。完成发布 ZIP、290 段测试清单、标注、Range、AutoDL 磁盘及费用核验。第一阶段停在真实视频下载前。
+完成作者 UCF-Crime 全部 290 段的正式评估，独立重算作者指标，完成 KTH 的跨数据集动作定位与文本对照。核查比赛归档可用性、后续候选论文与权重入口。
 
 ### 2. 修改的代码
 
-新增 [UCF 官方复现接续](UCF_OFFICIAL_RESUME.md)，更新实验日志、本文件和变更记录。沿用既有 `cloud/official_entry.py`、`cloud/run_ucf.sh` 和 11 文件校验表。源码、权重和环境保持原样。
+UCF 分段下载、作者入口及审计位于 `cloud/stage_ucf_ranges.py`、`cloud/official_entry.py`、`cloud/run_ucf.sh`、`cloud/ucf_alignment.py`、`cloud/ucf_audit.py`，源提交 `794d1bb`。新增两份实跑的 KTH 脚本和可复核摘要，更新交接文件。独立作者工作树未变更。 [正式复现](UCF_OFFICIAL_RESULTS.md) [C 题对照](C_TRACK_MODEL_RESEARCH.md)
 
 ### 3. 实验环境
 
-AutoDL RTX 3090 24,576 MiB，Python 3.11.9、PyTorch 2.6.0+cu124、CUDA 12.4、Transformers 4.56.0、Lightning 2.3.3、TorchMetrics 1.4.0.post0、Decord 0.6.0 和 FFmpeg 4.3。数据盘剩余 38,075,625,472 字节，足够选择提取的测试视频工作集。沿用此前已验证的模型加载环境。
+AutoDL RTX 3090 24,576 MiB，Python 3.11.9、Torch 2.6.0+cu124、CUDA 12.4、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3、TorchMetrics 1.4.0.post0、Decord 0.6.0、FFmpeg 4.3。保留之前 CPU、Intel XPU 和 RTX 部署记录。 [XPU 环境](XPU_TEST.md)
 
 ### 4. 实验设置
 
-作者提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`、原权重和配置。作者 290 段测试集含 150 正常、140 异常。采样和评估锁定为作者每 8 帧从零基第 4 帧抽样、224×224、batch 256、种子 7、512 步分块、UCF verbalizer、`cls_bin_logits.sigmoid()` 与特征步 ROC-AUC 和 AP。命令和来源见 [接续报告](UCF_OFFICIAL_RESUME.md)。
+作者固定提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`，11 份配置和权重核对 SHA-256。UCF 290 段，150 正常、140 异常、156 个异常区间。第 4 帧起每 8 帧，224×224，batch 256，种子 7，512 步分块，作者 UCF verbalizer 与 `cls_bin_logits.sigmoid()`，按作者特征步标签聚合。KTH d1 原片 25 FPS，人员分组 24 开发／27 留出，沿用同帧采样与特征，比较 walking/running 的两条查询及 jogging 难负例，开发集锁定阈值。 [设置、提示词与命令](C_TRACK_MODEL_RESEARCH.md)
 
 ### 5. 实验结果
 
-三方名单和 156 个异常区间已核验。AutoDL 对 ZIP 实测 HTTP 206。本地用 Range 抽取 ZIP 内部名单并通过 CRC。选中 290 段的解压量 7.99 GB。UCF 真实推理、ROC-AUC、AP、论文差距和 VadCLIP 对照均待完成。
+- UCF 独立重算 ROC-AUC 80.834335%、AP 26.410607%，与作者程序输出的 0.8083 和 0.2641 一致。比论文 AUC 低 0.285665 个百分点。全程 290 段与采样时间戳完全对齐，未解决的视频失败数为 0。模型同步前向累计 7.95 秒，Torch 峰值分配 353.77 MiB，整条流程设备峰值 4,032 MiB。
+- KTH 留出集 LaGoVAD 开放查询 ROC-AUC/AP 0.6056/0.3722，P/R/F1 0.3529/0.9167/0.5097，30/36 无目标查询误报。单帧 CLIP 为 0.4528/0.3733，区间 F1 0.5017，36/36 误报。竞争文本和三步均值未带来稳定提升。19.64 秒，Torch 峰值 1,062.94 MiB。
+- 当前无可验证的电信杯正式成绩。VadCLIP 同视频对照待发布权重。基础合成验证、UCF 正式结果和 KTH 查询任务各自保留原口径。
 
 ### 6. 问题与分析
 
-发布说明和官方下载页未明确原视频可用于第三方私有云。按用户约束暂停视频下载。真实视频成员的传输和解码仍待预检。源站及命令的完整错误、修复与证据见 [接续报告](UCF_OFFICIAL_RESUME.md)。
+UCF 首轮一个大成员超出单请求限额，96 MB 连续区间恢复后通过 ZIP CRC32 和完整解码。跨场景、查询目标和标签口径有差别。UCF 原版成功，仍须用同材料隔离解释早期比赛低分。旧 40+75 缺可核验原件，缺数据使正式比赛比较无法成立。已下载保存 UCF 完整分值和审计包；云端原视频及特征须在确认对照和归档后核对清理范围。
 
 ### 7. 下一步建议
 
-取得发布方许可或提供适用条款后，先读取最小的官方正常测试视频，核对 CRC、视频哈希、抽帧与 GPU 分数。成功后执行 10–20 段、完整 290 段，最后用同批视频进行 VadCLIP 对照。
+用同批 UCF 测试视频和固定标签在全新目录验证 VadCLIP 的官方权重与 16 帧分数映射。比赛应先用带无目标查询的实际标注开发集，比较多帧动作语义，并只在开发集选择拒绝门控。KTH 阈值专用于 KTH。 [候选与评分协议](C_TRACK_MODEL_RESEARCH.md)
 
 ### 8. Git 信息
 
-私有仓库 `Sariel74/C-track-LaGoVAD`，基于 `29ab8372a35a8dd8e859b09b2d07fd9556a5af34` 的 `exp/real-video-20261126` 分支。当前阶段只提交脱敏 Markdown。报告提交 SHA 与同步状态以推送回执为准。
+仓库 `Sariel74/C-track-LaGoVAD`，分支 `exp/real-video-20261126`。UCF 初版报告基于 `dbc929195b49d5eea6ac16123252b80ec87638d0`；本轮更新的提交 SHA 以该分支推送回执为准。同步范围为源码、脱敏摘要与报告。
 
 ## 历史记录
+
+### UCF 下载前核验
+
+原始接续记录保留数据来源、三方名单、时间标注、许可确认和 Range 技术验证。 [预检档案](UCF_OFFICIAL_RESUME.md)
 
 ### 上一轮 · 真实视频迁移诊断
 

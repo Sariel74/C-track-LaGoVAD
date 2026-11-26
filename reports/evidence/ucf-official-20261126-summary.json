@@ -1,0 +1,28 @@
+{
+  "videos": 290,
+  "compressed_bytes": 7840882678,
+  "video_bytes": 7988909023,
+  "decoded_frames": 1111808,
+  "feature_steps": 138953,
+  "positive_steps": 10523,
+  "blocks": 447,
+  "videos_over_512": 62,
+  "minimum_score": 0.0005973795196041465,
+  "maximum_score": 0.9909361004829407,
+  "roc_auc": 0.8083433508872986,
+  "ap": 0.26410606503486633,
+  "official_output": {
+    "AUC": "0.8083",
+    "AP": "0.2641"
+  },
+  "delta_percentage_points": -0.28566491127014615,
+  "max_torch_allocated_mib": 353.7705078125,
+  "max_torch_reserved_mib": 376.0,
+  "cuda_forward_seconds": 7.948443577392027,
+  "download_retry_events": 1,
+  "unresolved_videos": 0,
+  "predictions.jsonl_sha256": "5e7271614a3fd1480c6188ae25d24481479213f331e36a0b43782aa30e9eb8da",
+  "test-features.csv_sha256": "756759268324a3a990695aa5d8a71904d0ad957c0c94d80b23d034eb11673d1a",
+  "eval.log_sha256": "a6736660da400084bd955125c61218d22b59be705b70e808fa040d35c59c1cd5",
+  "metrics.txt_sha256": "db5c2ed79038c787b89fceb3d70be287503c6dced81da34ba7d90d139b8dab21"
+}

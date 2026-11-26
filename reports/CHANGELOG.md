@@ -88,3 +88,9 @@
 ## 2026-11-26 · 记录 UCF-Crime 正式复现前检查
 
 新增 `reports/UCF_OFFICIAL_RESUME.md`，更新 `reports/HANDOFF.md` 和 `reports/EXPERIMENT_LOG.md`。无代码、权重或环境变更。
+
+## 2026-11-26 · 归档 UCF 正式复现和 KTH 查询对照
+
+- 补录 UCF 下载、评估及逐段审计证据。此前 `794d1bb` 增加了可续的 ZIP64 Range 下载、原作者评估包装、PTS 对齐和独立指标复算；`dbc9291` 记录首份完整报告。
+- 新增 `cloud/kth_stage.py`、`cloud/kth_query_control.py` 和 `reports/C_TRACK_MODEL_RESEARCH.md`。把实测方法、人员划分、阈值和摘要交接给队友。
+- 更新 `reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md`、`reports/UCF_OFFICIAL_RESUME.md` 和 `reports/UCF_OFFICIAL_RESULTS.md`。更新采用的阶段标识，保留历史记录。

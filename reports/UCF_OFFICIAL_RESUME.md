@@ -1,6 +1,6 @@
 # UCF-Crime 官方复现接续记录
 
-2026-11-26，Asia/Shanghai。当前复现仅使用 LaGoVAD 作者的 UCF-Crime 划分、原模型和原评估。按规定停在第一段视频下载前，等待确认原始视频可在现有私有 AutoDL 实例处理。此轮没有下载 UCF 视频，没有运行推理或 VadCLIP，无可报告的 ROC-AUC、AP 或论文差距。
+2026-11-26，Asia/Shanghai。以下为正式下载前的历史核验。用户随后确认已有明确的数据使用授权，已在原私有实例完成 290 段。 [当前正式结果](UCF_OFFICIAL_RESULTS.md)
 
 ## 数据来源及标注
 

@@ -1,0 +1,1982 @@
+{
+  "source": "https://www.csc.kth.se/cvap/actions/",
+  "annotation_sha256": "4a1287ee0318ea6662c74fe66d4cfdadeb627996d1c34ac2fed38e628ab1eb4b",
+  "author": "e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b",
+  "prompts": {
+    "walking": "A person is walking at an ordinary pace.",
+    "jogging": "A person is jogging at a moderate pace.",
+    "running": "A person is running quickly."
+  },
+  "queries": [
+    "walking",
+    "running"
+  ],
+  "interval_iou": 0.5,
+  "dev_selected": "lagovad",
+  "methods": {
+    "clip": {
+      "dev": {
+        "roc_auc": 0.4352084994316101,
+        "ap": 0.4075290560722351,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 16,
+        "evaluated_frames": 11394,
+        "positive_frames": 3981,
+        "tp": 64,
+        "fp": 128,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "false_alarm_queries": 32,
+        "negative_queries": 32
+      },
+      "dev_threshold": 0.20528849959373474,
+      "holdout": {
+        "roc_auc": 0.4528346359729767,
+        "ap": 0.3733489215373993,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 18,
+        "evaluated_frames": 12246,
+        "positive_frames": 4235,
+        "tp": 72,
+        "fp": 143,
+        "fn": 0,
+        "precision": 0.33488372093023255,
+        "recall": 1.0,
+        "f1": 0.5017421602787456,
+        "false_alarm_queries": 36,
+        "negative_queries": 36
+      }
+    },
+    "lagovad": {
+      "dev": {
+        "roc_auc": 0.6126263737678528,
+        "ap": 0.37158042192459106,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 16,
+        "evaluated_frames": 11394,
+        "positive_frames": 3981,
+        "tp": 63,
+        "fp": 121,
+        "fn": 1,
+        "precision": 0.3423913043478261,
+        "recall": 0.984375,
+        "f1": 0.5080645161290323,
+        "false_alarm_queries": 29,
+        "negative_queries": 32
+      },
+      "dev_threshold": 0.07169122248888016,
+      "holdout": {
+        "roc_auc": 0.6055571436882019,
+        "ap": 0.3721717596054077,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 18,
+        "evaluated_frames": 12246,
+        "positive_frames": 4235,
+        "tp": 66,
+        "fp": 121,
+        "fn": 6,
+        "precision": 0.35294117647058826,
+        "recall": 0.9166666666666666,
+        "f1": 0.5096525096525096,
+        "false_alarm_queries": 30,
+        "negative_queries": 36
+      }
+    },
+    "clip_contrast": {
+      "dev": {
+        "roc_auc": 0.4663001298904419,
+        "ap": 0.3303395211696625,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 16,
+        "evaluated_frames": 11394,
+        "positive_frames": 3981,
+        "tp": 64,
+        "fp": 128,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "false_alarm_queries": 32,
+        "negative_queries": 32
+      },
+      "dev_threshold": -0.05247560143470764,
+      "holdout": {
+        "roc_auc": 0.4782279133796692,
+        "ap": 0.33402547240257263,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 18,
+        "evaluated_frames": 12246,
+        "positive_frames": 4235,
+        "tp": 72,
+        "fp": 147,
+        "fn": 0,
+        "precision": 0.3287671232876712,
+        "recall": 1.0,
+        "f1": 0.4948453608247423,
+        "false_alarm_queries": 36,
+        "negative_queries": 36
+      }
+    },
+    "clip_mean3": {
+      "dev": {
+        "roc_auc": 0.4352850317955017,
+        "ap": 0.41466134786605835,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 16,
+        "evaluated_frames": 11394,
+        "positive_frames": 3981,
+        "tp": 64,
+        "fp": 128,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "false_alarm_queries": 32,
+        "negative_queries": 32
+      },
+      "dev_threshold": 0.21533842384815213,
+      "holdout": {
+        "roc_auc": 0.45355677604675293,
+        "ap": 0.3564232587814331,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 18,
+        "evaluated_frames": 12246,
+        "positive_frames": 4235,
+        "tp": 72,
+        "fp": 142,
+        "fn": 0,
+        "precision": 0.3364485981308411,
+        "recall": 1.0,
+        "f1": 0.5034965034965035,
+        "false_alarm_queries": 36,
+        "negative_queries": 36
+      }
+    },
+    "clip_contrast_mean3": {
+      "dev": {
+        "roc_auc": 0.4785202145576477,
+        "ap": 0.33918434381484985,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 16,
+        "evaluated_frames": 11394,
+        "positive_frames": 3981,
+        "tp": 64,
+        "fp": 128,
+        "fn": 0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "false_alarm_queries": 32,
+        "negative_queries": 32
+      },
+      "dev_threshold": -0.04573658108711243,
+      "holdout": {
+        "roc_auc": 0.5006769895553589,
+        "ap": 0.3440680503845215,
+        "query_choice_accuracy": 0.5,
+        "query_choice_videos": 18,
+        "evaluated_frames": 12246,
+        "positive_frames": 4235,
+        "tp": 72,
+        "fp": 150,
+        "fn": 0,
+        "precision": 0.32432432432432434,
+        "recall": 1.0,
+        "f1": 0.4897959183673469,
+        "false_alarm_queries": 36,
+        "negative_queries": 36
+      }
+    }
+  },
+  "wall_seconds": 19.642511094920337,
+  "peak_mib": 1062.94140625,
+  "per_video": [
+    {
+      "clip": "person19_walking_d1",
+      "video": "person19_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 19,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          85
+        ],
+        [
+          125,
+          215
+        ],
+        [
+          285,
+          370
+        ],
+        [
+          435,
+          525
+        ]
+      ],
+      "bytes": 2295808,
+      "crc32": "5f84a1b5",
+      "sha256": "aea66bd0f427f2b3a322be98587c6355a024258fbebffbd52f29e4c3d4ac159e",
+      "frames": 525,
+      "sampled_frames": 66,
+      "known_frames": 353,
+      "decode_s": 0.037056090077385306,
+      "clip_s": 0.2355572849046439,
+      "scoring_s": 0.16035167989321053,
+      "peak_mib": 951.529296875
+    },
+    {
+      "clip": "person20_walking_d1",
+      "video": "person20_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 20,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          90
+        ],
+        [
+          150,
+          258
+        ],
+        [
+          350,
+          445
+        ],
+        [
+          540,
+          635
+        ]
+      ],
+      "bytes": 2560000,
+      "crc32": "ba8eb7fd",
+      "sha256": "0e43c76d6fdaf48b86047948a2c62be09f138c2b792d7820cb3e623373d439b8",
+      "frames": 635,
+      "sampled_frames": 79,
+      "known_frames": 391,
+      "decode_s": 0.04094037599861622,
+      "clip_s": 2.27032961207442,
+      "scoring_s": 0.026074168039485812,
+      "peak_mib": 1009.13916015625
+    },
+    {
+      "clip": "person21_walking_d1",
+      "video": "person21_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 21,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          82
+        ],
+        [
+          188,
+          270
+        ],
+        [
+          436,
+          514
+        ],
+        [
+          648,
+          740
+        ]
+      ],
+      "bytes": 3072000,
+      "crc32": "2ea6855e",
+      "sha256": "ba95cdecb1c02e92c00db730f0d9ea223a712891d6e8d59e98a992487a247206",
+      "frames": 740,
+      "sampled_frames": 92,
+      "known_frames": 337,
+      "decode_s": 0.05932544404640794,
+      "clip_s": 2.2288393198978156,
+      "scoring_s": 0.027421599021181464,
+      "peak_mib": 1062.94140625
+    },
+    {
+      "clip": "person23_walking_d1",
+      "video": "person23_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 23,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          80
+        ],
+        [
+          156,
+          250
+        ],
+        [
+          346,
+          440
+        ],
+        [
+          498,
+          590
+        ]
+      ],
+      "bytes": 2222080,
+      "crc32": "9b59b77f",
+      "sha256": "836cc9370c5e9b9b3dda9c5e8dcd8f54abda1513c65867f6d5d30e2236ba2fc6",
+      "frames": 590,
+      "sampled_frames": 74,
+      "known_frames": 363,
+      "decode_s": 0.041024288861081004,
+      "clip_s": 2.0414448040537536,
+      "scoring_s": 0.028126890072599053,
+      "peak_mib": 899.6611328125
+    },
+    {
+      "clip": "person24_walking_d1",
+      "video": "person24_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 24,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          80
+        ],
+        [
+          172,
+          248
+        ],
+        [
+          420,
+          500
+        ],
+        [
+          592,
+          664
+        ]
+      ],
+      "bytes": 2779136,
+      "crc32": "fbfda9c3",
+      "sha256": "3999393d90b919ac517734989a917f62718694aeb94a7bfc1442dc7ba3af7df4",
+      "frames": 664,
+      "sampled_frames": 83,
+      "known_frames": 311,
+      "decode_s": 0.040769077837467194,
+      "clip_s": 0.8504355580080301,
+      "scoring_s": 0.024790995055809617,
+      "peak_mib": 928.20361328125
+    },
+    {
+      "clip": "person25_walking_d1",
+      "video": "person25_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 25,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          100
+        ],
+        [
+          162,
+          256
+        ],
+        [
+          300,
+          400
+        ],
+        [
+          474,
+          572
+        ]
+      ],
+      "bytes": 2816000,
+      "crc32": "4abf5368",
+      "sha256": "37ed0cb4282dc97a7e2c2147bc0714b1b88d46bcc053b50e474cf47c831e711a",
+      "frames": 572,
+      "sampled_frames": 71,
+      "known_frames": 395,
+      "decode_s": 0.061467588879168034,
+      "clip_s": 0.06980047607794404,
+      "scoring_s": 0.029142584884539247,
+      "peak_mib": 890.14697265625
+    },
+    {
+      "clip": "person01_walking_d1",
+      "video": "person01_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 1,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          75
+        ],
+        [
+          152,
+          225
+        ],
+        [
+          325,
+          400
+        ],
+        [
+          480,
+          555
+        ]
+      ],
+      "bytes": 2390016,
+      "crc32": "1b48e33d",
+      "sha256": "68634c2edc2219b20b2a83fdba2262f5614ca7db753d464e42e304e37c5dbd04",
+      "frames": 555,
+      "sampled_frames": 69,
+      "known_frames": 301,
+      "decode_s": 0.03690602211281657,
+      "clip_s": 0.06680280016735196,
+      "scoring_s": 0.024600888835266232,
+      "peak_mib": 884.18310546875
+    },
+    {
+      "clip": "person04_walking_d1",
+      "video": "person04_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "dev",
+      "subject": 4,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          85
+        ],
+        [
+          108,
+          196
+        ],
+        [
+          268,
+          356
+        ],
+        [
+          382,
+          470
+        ]
+      ],
+      "bytes": 2181120,
+      "crc32": "8078b62f",
+      "sha256": "66b6f88da70270c7327087020910119c62ca0374cf436ead6c92b65bff8075df",
+      "frames": 470,
+      "sampled_frames": 59,
+      "known_frames": 352,
+      "decode_s": 0.038381801918148994,
+      "clip_s": 0.06233873195014894,
+      "scoring_s": 0.026687730103731155,
+      "peak_mib": 852.09033203125
+    },
+    {
+      "clip": "person22_walking_d1",
+      "video": "person22_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 22,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          102
+        ],
+        [
+          202,
+          310
+        ],
+        [
+          372,
+          468
+        ],
+        [
+          586,
+          700
+        ]
+      ],
+      "bytes": 2840576,
+      "crc32": "f59d8682",
+      "sha256": "558c6c360d1b2babd5bccb11bc11d378f31bd7b169654f834367c3a72d77fd74",
+      "frames": 700,
+      "sampled_frames": 87,
+      "known_frames": 423,
+      "decode_s": 0.049106942024081945,
+      "clip_s": 0.07858625007793307,
+      "scoring_s": 0.02931884117424488,
+      "peak_mib": 940.88916015625
+    },
+    {
+      "clip": "person02_walking_d1",
+      "video": "person02_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 2,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          72
+        ],
+        [
+          150,
+          228
+        ],
+        [
+          230,
+          295
+        ],
+        [
+          372,
+          450
+        ]
+      ],
+      "bytes": 2056192,
+      "crc32": "980a32be",
+      "sha256": "7b72486c2b424885a7d0839210023bc225c99c6a385fa63874d191ef60d853a7",
+      "frames": 450,
+      "sampled_frames": 56,
+      "known_frames": 296,
+      "decode_s": 0.025772450026124716,
+      "clip_s": 0.05389830702915788,
+      "scoring_s": 0.027378541883081198,
+      "peak_mib": 842.576171875
+    },
+    {
+      "clip": "person03_walking_d1",
+      "video": "person03_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 3,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          104
+        ],
+        [
+          228,
+          330
+        ],
+        [
+          425,
+          526
+        ],
+        [
+          550,
+          640
+        ]
+      ],
+      "bytes": 2676736,
+      "crc32": "bfa1107f",
+      "sha256": "e669033d24c5faf105dfa7af2aac9f12262519cc465e89246a81384661fd2f71",
+      "frames": 640,
+      "sampled_frames": 80,
+      "known_frames": 400,
+      "decode_s": 0.04378929012455046,
+      "clip_s": 0.07394888787530363,
+      "scoring_s": 0.02917096996679902,
+      "peak_mib": 918.689453125
+    },
+    {
+      "clip": "person05_walking_d1",
+      "video": "person05_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 5,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          75
+        ],
+        [
+          140,
+          215
+        ],
+        [
+          312,
+          382
+        ],
+        [
+          452,
+          535
+        ]
+      ],
+      "bytes": 2789376,
+      "crc32": "b385a20a",
+      "sha256": "ec21190d6d3d962375a93f7638922dd513ed961b368d805e00d253c917c4ebe0",
+      "frames": 535,
+      "sampled_frames": 67,
+      "known_frames": 306,
+      "decode_s": 0.05923369410447776,
+      "clip_s": 0.061838735127821565,
+      "scoring_s": 0.02487716288305819,
+      "peak_mib": 878.78564453125
+    },
+    {
+      "clip": "person06_walking_d1",
+      "video": "person06_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 6,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          72
+        ],
+        [
+          126,
+          192
+        ],
+        [
+          240,
+          308
+        ],
+        [
+          350,
+          420
+        ]
+      ],
+      "bytes": 1581056,
+      "crc32": "b16f0467",
+      "sha256": "09e4c586f6e3c2052debc4858a2794e69242374d54a3c6fa9dda8ce36b91963a",
+      "frames": 420,
+      "sampled_frames": 52,
+      "known_frames": 279,
+      "decode_s": 0.023217251058667898,
+      "clip_s": 0.048106150003150105,
+      "scoring_s": 0.024704593932256103,
+      "peak_mib": 829.890625
+    },
+    {
+      "clip": "person07_walking_d1",
+      "video": "person07_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 7,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          64
+        ],
+        [
+          148,
+          215
+        ],
+        [
+          288,
+          350
+        ],
+        [
+          412,
+          475
+        ]
+      ],
+      "bytes": 1929216,
+      "crc32": "430d83ec",
+      "sha256": "02590fd66f198dd13c1e56bdb029fcad15e93ae780aac270a6db49dac6a627a9",
+      "frames": 475,
+      "sampled_frames": 59,
+      "known_frames": 259,
+      "decode_s": 0.026624469086527824,
+      "clip_s": 0.058272653026506305,
+      "scoring_s": 0.0230476469732821,
+      "peak_mib": 852.09033203125
+    },
+    {
+      "clip": "person08_walking_d1",
+      "video": "person08_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 8,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          78
+        ],
+        [
+          185,
+          258
+        ],
+        [
+          326,
+          398
+        ],
+        [
+          478,
+          552
+        ]
+      ],
+      "bytes": 2902016,
+      "crc32": "0b5a0bea",
+      "sha256": "84e26963cea590bf5129adf5865011847681c42d73869ce35375c2164346c24d",
+      "frames": 647,
+      "sampled_frames": 81,
+      "known_frames": 300,
+      "decode_s": 0.05446553393267095,
+      "clip_s": 0.07431305898353457,
+      "scoring_s": 0.024714051047340035,
+      "peak_mib": 921.86083984375
+    },
+    {
+      "clip": "person09_walking_d1",
+      "video": "person09_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 9,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          65
+        ],
+        [
+          208,
+          275
+        ],
+        [
+          390,
+          460
+        ],
+        [
+          618,
+          685
+        ]
+      ],
+      "bytes": 3026944,
+      "crc32": "b8fe322b",
+      "sha256": "308dc99f0bbfcc5b1d2b11c5d0e49552b14d5a097a561318590df90123a8e64f",
+      "frames": 685,
+      "sampled_frames": 86,
+      "known_frames": 272,
+      "decode_s": 0.08492950606159866,
+      "clip_s": 0.07789130182936788,
+      "scoring_s": 0.02463600318878889,
+      "peak_mib": 937.7177734375
+    },
+    {
+      "clip": "person10_walking_d1",
+      "video": "person10_walking_d1_uncomp.avi",
+      "action": "walking",
+      "split": "holdout",
+      "subject": 10,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          85
+        ],
+        [
+          215,
+          302
+        ],
+        [
+          375,
+          455
+        ],
+        [
+          572,
+          655
+        ]
+      ],
+      "bytes": 2658304,
+      "crc32": "967abacd",
+      "sha256": "9daedb8cfa4721bb472f915ae6406a17c66b0a316896390447acea6eb3317b8f",
+      "frames": 655,
+      "sampled_frames": 82,
+      "known_frames": 338,
+      "decode_s": 0.03692603693343699,
+      "clip_s": 0.0758206860627979,
+      "scoring_s": 0.0248043448664248,
+      "peak_mib": 925.0322265625
+    },
+    {
+      "clip": "person19_jogging_d1",
+      "video": "person19_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 19,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          60
+        ],
+        [
+          108,
+          164
+        ],
+        [
+          185,
+          245
+        ],
+        [
+          300,
+          365
+        ]
+      ],
+      "bytes": 1499136,
+      "crc32": "411c51aa",
+      "sha256": "27722153b9415f83bc43b289923241933020dd8953c29319c2974b8bf2dd8e1c",
+      "frames": 365,
+      "sampled_frames": 46,
+      "known_frames": 244,
+      "decode_s": 0.0232061049900949,
+      "clip_s": 0.04675507196225226,
+      "scoring_s": 0.024878307012841105,
+      "peak_mib": 810.8623046875
+    },
+    {
+      "clip": "person20_jogging_d1",
+      "video": "person20_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 20,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          50
+        ],
+        [
+          185,
+          235
+        ],
+        [
+          286,
+          345
+        ],
+        [
+          410,
+          470
+        ]
+      ],
+      "bytes": 1642496,
+      "crc32": "ed6daef4",
+      "sha256": "8f5ca421be9908e618609e140957117432122d6c6e887368e737194a2a7283e2",
+      "frames": 470,
+      "sampled_frames": 59,
+      "known_frames": 222,
+      "decode_s": 0.027232223888859153,
+      "clip_s": 0.05854632379487157,
+      "scoring_s": 0.022265941835939884,
+      "peak_mib": 852.09033203125
+    },
+    {
+      "clip": "person21_jogging_d1",
+      "video": "person21_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 21,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          45
+        ],
+        [
+          175,
+          225
+        ],
+        [
+          355,
+          402
+        ],
+        [
+          534,
+          580
+        ]
+      ],
+      "bytes": 2422784,
+      "crc32": "a3a0ac87",
+      "sha256": "c117ca8f90876fe9dab4747a5b51ab543fa6f0663352f526c05509858472d1b1",
+      "frames": 580,
+      "sampled_frames": 72,
+      "known_frames": 191,
+      "decode_s": 0.03647981584072113,
+      "clip_s": 0.06667239684611559,
+      "scoring_s": 0.024715421022847295,
+      "peak_mib": 893.318359375
+    },
+    {
+      "clip": "person23_jogging_d1",
+      "video": "person23_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 23,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          46
+        ],
+        [
+          108,
+          154
+        ],
+        [
+          225,
+          272
+        ],
+        [
+          318,
+          368
+        ]
+      ],
+      "bytes": 1347584,
+      "crc32": "25f79f32",
+      "sha256": "9172d244e387e49208262e54cadaefd3cc9674cafe16e3433d25e2fa12b74451",
+      "frames": 368,
+      "sampled_frames": 46,
+      "known_frames": 192,
+      "decode_s": 0.021747367922216654,
+      "clip_s": 0.04599913419224322,
+      "scoring_s": 0.021760975942015648,
+      "peak_mib": 810.8623046875
+    },
+    {
+      "clip": "person24_jogging_d1",
+      "video": "person24_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 24,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          55
+        ],
+        [
+          166,
+          222
+        ],
+        [
+          390,
+          448
+        ],
+        [
+          518,
+          570
+        ]
+      ],
+      "bytes": 2398208,
+      "crc32": "b49f82f0",
+      "sha256": "c2f1ebe99fbbdb3ae2b4a6c6d243bf3506972c5e235f940579bd5f2a991814e6",
+      "frames": 570,
+      "sampled_frames": 71,
+      "known_frames": 224,
+      "decode_s": 0.033090699929744005,
+      "clip_s": 0.06579566514119506,
+      "scoring_s": 0.023636498022824526,
+      "peak_mib": 890.14697265625
+    },
+    {
+      "clip": "person25_jogging_d1",
+      "video": "person25_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 25,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          58
+        ],
+        [
+          82,
+          138
+        ],
+        [
+          148,
+          200
+        ],
+        [
+          235,
+          284
+        ]
+      ],
+      "bytes": 1789952,
+      "crc32": "5229f16f",
+      "sha256": "3d286f6df28e700cc98cae2d322b6e10a287853d0a05919873b757930763d5d0",
+      "frames": 284,
+      "sampled_frames": 35,
+      "known_frames": 218,
+      "decode_s": 0.02801848901435733,
+      "clip_s": 0.03530879504978657,
+      "scoring_s": 0.025167237035930157,
+      "peak_mib": 775.97705078125
+    },
+    {
+      "clip": "person01_jogging_d1",
+      "video": "person01_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 1,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          50
+        ],
+        [
+          120,
+          170
+        ],
+        [
+          250,
+          300
+        ],
+        [
+          362,
+          415
+        ]
+      ],
+      "bytes": 1740800,
+      "crc32": "bf004c79",
+      "sha256": "99b17e98640c631115657778b76c96194aed0d6ed665dfc90c003ab9531f0e23",
+      "frames": 415,
+      "sampled_frames": 52,
+      "known_frames": 206,
+      "decode_s": 0.024160807952284813,
+      "clip_s": 0.046848464058712125,
+      "scoring_s": 0.02377033792436123,
+      "peak_mib": 829.890625
+    },
+    {
+      "clip": "person04_jogging_d1",
+      "video": "person04_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "dev",
+      "subject": 4,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          50
+        ],
+        [
+          86,
+          142
+        ],
+        [
+          201,
+          254
+        ],
+        [
+          278,
+          335
+        ]
+      ],
+      "bytes": 1628160,
+      "crc32": "b7f54a74",
+      "sha256": "a2580a9d54efec4ffbe782bc7adf2e441710bf672456c58fe935478aba41fa17",
+      "frames": 335,
+      "sampled_frames": 42,
+      "known_frames": 219,
+      "decode_s": 0.021837471053004265,
+      "clip_s": 0.042995617957785726,
+      "scoring_s": 0.02465290203690529,
+      "peak_mib": 798.1767578125
+    },
+    {
+      "clip": "person22_jogging_d1",
+      "video": "person22_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 22,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          45
+        ],
+        [
+          145,
+          192
+        ],
+        [
+          252,
+          306
+        ],
+        [
+          436,
+          496
+        ]
+      ],
+      "bytes": 1998848,
+      "crc32": "bb88ce5b",
+      "sha256": "9f13aff6e3e72ceb3046668a43643038e309809cc23bf25ec41810e56d1d7f9c",
+      "frames": 496,
+      "sampled_frames": 62,
+      "known_frames": 209,
+      "decode_s": 0.031091498909518123,
+      "clip_s": 0.060993388062343,
+      "scoring_s": 0.02513379813171923,
+      "peak_mib": 861.6044921875
+    },
+    {
+      "clip": "person02_jogging_d1",
+      "video": "person02_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 2,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          54
+        ],
+        [
+          112,
+          164
+        ],
+        [
+          185,
+          240
+        ],
+        [
+          294,
+          345
+        ]
+      ],
+      "bytes": 1619968,
+      "crc32": "7a2403c4",
+      "sha256": "a7c70601fa5889663acc0b854a27314d9db4c353e5d163b9a7b2a535b978c6d6",
+      "frames": 345,
+      "sampled_frames": 43,
+      "known_frames": 215,
+      "decode_s": 0.01998358592391014,
+      "clip_s": 0.04349082917906344,
+      "scoring_s": 0.025576942833140492,
+      "peak_mib": 801.34814453125
+    },
+    {
+      "clip": "person03_jogging_d1",
+      "video": "person03_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 3,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          58
+        ],
+        [
+          122,
+          175
+        ],
+        [
+          300,
+          355
+        ],
+        [
+          435,
+          492
+        ]
+      ],
+      "bytes": 2035712,
+      "crc32": "a89848e6",
+      "sha256": "aaf378c08dce6ca46cf486b22351c5625acbbaac19fa758c75291b340c55e415",
+      "frames": 492,
+      "sampled_frames": 61,
+      "known_frames": 226,
+      "decode_s": 0.03173873410560191,
+      "clip_s": 0.05986874899826944,
+      "scoring_s": 0.02458294201642275,
+      "peak_mib": 858.43310546875
+    },
+    {
+      "clip": "person05_jogging_d1",
+      "video": "person05_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 5,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          45
+        ],
+        [
+          110,
+          156
+        ],
+        [
+          212,
+          260
+        ],
+        [
+          330,
+          378
+        ]
+      ],
+      "bytes": 2299904,
+      "crc32": "0fb42620",
+      "sha256": "cb2a2478289889fd427eb0004d7def8c688dfce54ce2fe72422b6cf9d423e688",
+      "frames": 378,
+      "sampled_frames": 47,
+      "known_frames": 190,
+      "decode_s": 0.04512989311479032,
+      "clip_s": 0.046550307888537645,
+      "scoring_s": 0.024313363013789058,
+      "peak_mib": 814.03369140625
+    },
+    {
+      "clip": "person06_jogging_d1",
+      "video": "person06_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 6,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          50
+        ],
+        [
+          78,
+          128
+        ],
+        [
+          186,
+          242
+        ],
+        [
+          243,
+          305
+        ]
+      ],
+      "bytes": 1101824,
+      "crc32": "b0cb87d1",
+      "sha256": "50e78fec140cc3f2897a6362b9a464519bb865f7472340773de12f58b683e390",
+      "frames": 305,
+      "sampled_frames": 38,
+      "known_frames": 221,
+      "decode_s": 0.022075918968766928,
+      "clip_s": 0.03881793119944632,
+      "scoring_s": 0.024402137845754623,
+      "peak_mib": 785.4912109375
+    },
+    {
+      "clip": "person07_jogging_d1",
+      "video": "person07_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 7,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          42
+        ],
+        [
+          84,
+          126
+        ],
+        [
+          206,
+          248
+        ],
+        [
+          282,
+          330
+        ]
+      ],
+      "bytes": 1253376,
+      "crc32": "7bd21260",
+      "sha256": "ff83b9f943af98aa9c81a57aa4b7c28b9433720cb2f7f1005feb93541fb3d90a",
+      "frames": 330,
+      "sampled_frames": 41,
+      "known_frames": 177,
+      "decode_s": 0.0221382740419358,
+      "clip_s": 0.04191368701867759,
+      "scoring_s": 0.029220866039395332,
+      "peak_mib": 795.00537109375
+    },
+    {
+      "clip": "person08_jogging_d1",
+      "video": "person08_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 8,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          58
+        ],
+        [
+          128,
+          182
+        ],
+        [
+          216,
+          270
+        ],
+        [
+          344,
+          400
+        ]
+      ],
+      "bytes": 2086912,
+      "crc32": "53744081",
+      "sha256": "ed6daa2a55b297edaff1d2382e3b62951538e005b28dbdbb360cae71bb8380ae",
+      "frames": 400,
+      "sampled_frames": 50,
+      "known_frames": 225,
+      "decode_s": 0.02512141107581556,
+      "clip_s": 0.04664641502313316,
+      "scoring_s": 0.030225292081013322,
+      "peak_mib": 823.8330078125
+    },
+    {
+      "clip": "person09_jogging_d1",
+      "video": "person09_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 9,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          50
+        ],
+        [
+          144,
+          192
+        ],
+        [
+          272,
+          315
+        ],
+        [
+          412,
+          465
+        ]
+      ],
+      "bytes": 2527232,
+      "crc32": "b90d4b7f",
+      "sha256": "cb757b8119cd038a78700cdc443f3b6d7bfa17011a5dd5e6e5c6adac18567361",
+      "frames": 465,
+      "sampled_frames": 58,
+      "known_frames": 197,
+      "decode_s": 0.052164474967867136,
+      "clip_s": 0.05788933904841542,
+      "scoring_s": 0.024898063857108355,
+      "peak_mib": 848.9189453125
+    },
+    {
+      "clip": "person10_jogging_d1",
+      "video": "person10_jogging_d1_uncomp.avi",
+      "action": "jogging",
+      "split": "holdout",
+      "subject": 10,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          50
+        ],
+        [
+          135,
+          190
+        ],
+        [
+          230,
+          290
+        ],
+        [
+          365,
+          425
+        ]
+      ],
+      "bytes": 1644544,
+      "crc32": "cfc96ea6",
+      "sha256": "774b3d5a796e6e148bb1f8f13712fc86299caf299cdd582261189a4d4e07abcf",
+      "frames": 425,
+      "sampled_frames": 53,
+      "known_frames": 228,
+      "decode_s": 0.03147094091400504,
+      "clip_s": 0.04835176281630993,
+      "scoring_s": 0.025224663084372878,
+      "peak_mib": 833.06201171875
+    },
+    {
+      "clip": "person19_running_d1",
+      "video": "person19_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 19,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          45
+        ],
+        [
+          98,
+          140
+        ],
+        [
+          205,
+          250
+        ],
+        [
+          310,
+          355
+        ]
+      ],
+      "bytes": 1265664,
+      "crc32": "210e1ad3",
+      "sha256": "57bed022da9d16155e2f91df44d341d4b0b4e21724bc06bbcb1a4e70185fc434",
+      "frames": 355,
+      "sampled_frames": 44,
+      "known_frames": 180,
+      "decode_s": 0.030757971107959747,
+      "clip_s": 0.04442212893627584,
+      "scoring_s": 0.025536260101944208,
+      "peak_mib": 804.51953125
+    },
+    {
+      "clip": "person20_running_d1",
+      "video": "person20_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 20,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          30
+        ],
+        [
+          89,
+          120
+        ],
+        [
+          200,
+          235
+        ],
+        [
+          298,
+          330
+        ]
+      ],
+      "bytes": 1118208,
+      "crc32": "b5655d2a",
+      "sha256": "cea714d2afe7029f9de5e9accd8d26a4b0eb3670cbf0b17123a284120bbd7658",
+      "frames": 330,
+      "sampled_frames": 41,
+      "known_frames": 131,
+      "decode_s": 0.02638604398816824,
+      "clip_s": 0.04145832313224673,
+      "scoring_s": 0.023022063076496124,
+      "peak_mib": 795.00537109375
+    },
+    {
+      "clip": "person21_running_d1",
+      "video": "person21_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 21,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          32
+        ],
+        [
+          115,
+          155
+        ],
+        [
+          262,
+          300
+        ],
+        [
+          392,
+          430
+        ]
+      ],
+      "bytes": 1779712,
+      "crc32": "46e6c1c7",
+      "sha256": "925434044b69235050d61f15467e95791257e55ef89e18a08454fbe04bd68ec6",
+      "frames": 430,
+      "sampled_frames": 54,
+      "known_frames": 151,
+      "decode_s": 0.03179533500224352,
+      "clip_s": 0.05307348514907062,
+      "scoring_s": 0.025573795894160867,
+      "peak_mib": 836.2333984375
+    },
+    {
+      "clip": "person23_running_d1",
+      "video": "person23_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 23,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          26
+        ],
+        [
+          96,
+          122
+        ],
+        [
+          212,
+          242
+        ],
+        [
+          314,
+          342
+        ]
+      ],
+      "bytes": 1196032,
+      "crc32": "4d09b05b",
+      "sha256": "7d76e9aafa58b527c86ba3a53619c0a87b7853be084560b5c5b300be37349014",
+      "frames": 342,
+      "sampled_frames": 43,
+      "known_frames": 113,
+      "decode_s": 0.03038047906011343,
+      "clip_s": 0.04304118501022458,
+      "scoring_s": 0.02366665587760508,
+      "peak_mib": 801.34814453125
+    },
+    {
+      "clip": "person24_running_d1",
+      "video": "person24_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 24,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          32
+        ],
+        [
+          108,
+          140
+        ],
+        [
+          226,
+          260
+        ],
+        [
+          340,
+          376
+        ]
+      ],
+      "bytes": 1585152,
+      "crc32": "92865295",
+      "sha256": "20080ef306b514ac44173e11a19590af6e1d55015eb8bcb7670e92e6b43af4f5",
+      "frames": 376,
+      "sampled_frames": 47,
+      "known_frames": 137,
+      "decode_s": 0.031295798951759934,
+      "clip_s": 0.04545082617551088,
+      "scoring_s": 0.030407856917008758,
+      "peak_mib": 814.03369140625
+    },
+    {
+      "clip": "person25_running_d1",
+      "video": "person25_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 25,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          42
+        ],
+        [
+          70,
+          108
+        ],
+        [
+          124,
+          165
+        ],
+        [
+          192,
+          232
+        ]
+      ],
+      "bytes": 1527808,
+      "crc32": "f3669277",
+      "sha256": "6a22541dac5caa64240f8ee485f5d22c1c59aa46f16b1d3fdc9e26d5b9d8b6a8",
+      "frames": 232,
+      "sampled_frames": 29,
+      "known_frames": 164,
+      "decode_s": 0.038721214048564434,
+      "clip_s": 0.028708165045827627,
+      "scoring_s": 0.02659084787592292,
+      "peak_mib": 756.94873046875
+    },
+    {
+      "clip": "person01_running_d1",
+      "video": "person01_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 1,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          35
+        ],
+        [
+          95,
+          130
+        ],
+        [
+          202,
+          235
+        ],
+        [
+          295,
+          335
+        ]
+      ],
+      "bytes": 1378304,
+      "crc32": "16e6dfeb",
+      "sha256": "7e27528c9a83d1ee2933597f081e1bdc911e204a25cd9e41a6174b961d465f28",
+      "frames": 335,
+      "sampled_frames": 42,
+      "known_frames": 146,
+      "decode_s": 0.029820026829838753,
+      "clip_s": 0.04209661413915455,
+      "scoring_s": 0.024869939079508185,
+      "peak_mib": 798.1767578125
+    },
+    {
+      "clip": "person04_running_d1",
+      "video": "person04_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "dev",
+      "subject": 4,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          35
+        ],
+        [
+          58,
+          98
+        ],
+        [
+          142,
+          180
+        ],
+        [
+          202,
+          242
+        ]
+      ],
+      "bytes": 1206272,
+      "crc32": "fd244865",
+      "sha256": "a60a09e7651ee31e7abd651267b56ffe81eb9bc074d4032436636547bc33a223",
+      "frames": 242,
+      "sampled_frames": 30,
+      "known_frames": 156,
+      "decode_s": 0.02006287593394518,
+      "clip_s": 0.028796210885047913,
+      "scoring_s": 0.028830811847001314,
+      "peak_mib": 760.1201171875
+    },
+    {
+      "clip": "person22_running_d1",
+      "video": "person22_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 22,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          32
+        ],
+        [
+          130,
+          164
+        ],
+        [
+          212,
+          250
+        ],
+        [
+          344,
+          375
+        ]
+      ],
+      "bytes": 1460224,
+      "crc32": "c10478f7",
+      "sha256": "7b2e86e8025606d9fe0b2b3681cb4e19cd07e2b61a43ff0e5b08ae957a3e1f39",
+      "frames": 375,
+      "sampled_frames": 47,
+      "known_frames": 138,
+      "decode_s": 0.031098317820578814,
+      "clip_s": 0.045324095990508795,
+      "scoring_s": 0.02902398002333939,
+      "peak_mib": 814.03369140625
+    },
+    {
+      "clip": "person02_running_d1",
+      "video": "person02_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 2,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          45
+        ],
+        [
+          94,
+          145
+        ],
+        [
+          160,
+          212
+        ],
+        [
+          265,
+          314
+        ]
+      ],
+      "bytes": 1540096,
+      "crc32": "b8bb84ec",
+      "sha256": "76fd34e0906ecf8101f929e2d4a013c7d1d8dab106959dfa2cd33d7c47baa936",
+      "frames": 314,
+      "sampled_frames": 39,
+      "known_frames": 200,
+      "decode_s": 0.026901915902271867,
+      "clip_s": 0.04106877697631717,
+      "scoring_s": 0.025120859034359455,
+      "peak_mib": 788.66259765625
+    },
+    {
+      "clip": "person03_running_d1",
+      "video": "person03_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 3,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          38
+        ],
+        [
+          104,
+          142
+        ],
+        [
+          222,
+          262
+        ],
+        [
+          336,
+          380
+        ]
+      ],
+      "bytes": 1615872,
+      "crc32": "c2d8a84c",
+      "sha256": "bf01cbe22babfe5175577446bcc63568c55e1220d7fb39d9b4de742ee3490fa3",
+      "frames": 380,
+      "sampled_frames": 47,
+      "known_frames": 163,
+      "decode_s": 0.03088170289993286,
+      "clip_s": 0.04563981597311795,
+      "scoring_s": 0.024013140937313437,
+      "peak_mib": 814.03369140625
+    },
+    {
+      "clip": "person05_running_d1",
+      "video": "person05_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 5,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          36
+        ],
+        [
+          80,
+          118
+        ],
+        [
+          170,
+          202
+        ],
+        [
+          252,
+          285
+        ]
+      ],
+      "bytes": 1832960,
+      "crc32": "6ff08137",
+      "sha256": "5839aa214cf2b007a2d4946cacbe13d98f8241ddf834e151aeaa50c9ed8dac6f",
+      "frames": 285,
+      "sampled_frames": 36,
+      "known_frames": 142,
+      "decode_s": 0.03864333592355251,
+      "clip_s": 0.03752200212329626,
+      "scoring_s": 0.025916569866240025,
+      "peak_mib": 779.1484375
+    },
+    {
+      "clip": "person06_running_d1",
+      "video": "person06_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 6,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          35
+        ],
+        [
+          75,
+          115
+        ],
+        [
+          164,
+          205
+        ],
+        [
+          242,
+          285
+        ]
+      ],
+      "bytes": 935936,
+      "crc32": "3f29549a",
+      "sha256": "046f917eb843335fb97f4ef550c24cc42952174f741ddcef7fd79eeffc5b8c23",
+      "frames": 285,
+      "sampled_frames": 36,
+      "known_frames": 162,
+      "decode_s": 0.023946586064994335,
+      "clip_s": 0.03681798302568495,
+      "scoring_s": 0.02451482811011374,
+      "peak_mib": 779.1484375
+    },
+    {
+      "clip": "person07_running_d1",
+      "video": "person07_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 7,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          28
+        ],
+        [
+          78,
+          110
+        ],
+        [
+          192,
+          220
+        ],
+        [
+          280,
+          312
+        ]
+      ],
+      "bytes": 1183744,
+      "crc32": "d2e2ba01",
+      "sha256": "e798e04dbe43865749315232a8988d2391f1a71cd0fb05345934431651f90e3f",
+      "frames": 312,
+      "sampled_frames": 39,
+      "known_frames": 123,
+      "decode_s": 0.022762445965781808,
+      "clip_s": 0.03991308598779142,
+      "scoring_s": 0.024687012191861868,
+      "peak_mib": 788.66259765625
+    },
+    {
+      "clip": "person08_running_d1",
+      "video": "person08_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 8,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          42
+        ],
+        [
+          92,
+          130
+        ],
+        [
+          168,
+          208
+        ],
+        [
+          268,
+          306
+        ]
+      ],
+      "bytes": 1613824,
+      "crc32": "4d347c5c",
+      "sha256": "10b4a56fcb4e31b61e3a3ff23d2d404e48b0e2c6f25a8c611a6e447806a28d59",
+      "frames": 306,
+      "sampled_frames": 38,
+      "known_frames": 161,
+      "decode_s": 0.02326821186579764,
+      "clip_s": 0.040997745003551245,
+      "scoring_s": 0.02346464991569519,
+      "peak_mib": 785.4912109375
+    },
+    {
+      "clip": "person09_running_d1",
+      "video": "person09_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 9,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          36
+        ],
+        [
+          100,
+          134
+        ],
+        [
+          190,
+          225
+        ],
+        [
+          290,
+          325
+        ]
+      ],
+      "bytes": 1937408,
+      "crc32": "61e2d217",
+      "sha256": "ac1ee03ab05634406246542c292b4b57aaa22506322af04b1acfe4b8620d2d3a",
+      "frames": 325,
+      "sampled_frames": 41,
+      "known_frames": 143,
+      "decode_s": 0.03656379203312099,
+      "clip_s": 0.04463444999419153,
+      "scoring_s": 0.023297901963815093,
+      "peak_mib": 795.00537109375
+    },
+    {
+      "clip": "person10_running_d1",
+      "video": "person10_running_d1_uncomp.avi",
+      "action": "running",
+      "split": "holdout",
+      "subject": 10,
+      "spans_original_1_based_closed": [
+        [
+          1,
+          35
+        ],
+        [
+          95,
+          125
+        ],
+        [
+          180,
+          210
+        ],
+        [
+          290,
+          322
+        ]
+      ],
+      "bytes": 1255424,
+      "crc32": "6979acac",
+      "sha256": "5180977213e7ac1a20978e543fca75efe5fe7dd4776f139974e6f49043ef73b5",
+      "frames": 322,
+      "sampled_frames": 40,
+      "known_frames": 130,
+      "decode_s": 0.02721733506768942,
+      "clip_s": 0.044535437831655145,
+      "scoring_s": 0.024704794166609645,
+      "peak_mib": 791.833984375
+    }
+  ]
+}
