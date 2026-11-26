@@ -39,3 +39,5 @@ UR Fall 仅为摄像机前的室内阶段性对照，少量数据和有限场景
 上一阶段的完整交接见 Git 起点 `ed94ee02e6ebc670287b2be21daa7c55fcaa704b`。 [UCF 官方复现](UCF_OFFICIAL_RESULTS.md) [KTH 查询对照](C_TRACK_MODEL_RESEARCH.md)
 
 账号接续的最新状态、文件和断点续跑命令见 [第二阶段工作交接](C_TRACK_HANDOFF.md)。ComplexVAD 13 段已评估，融合及滞回 S 0.5477，原版 LaGoVAD S 0.2446，无目标误报 10/11 降至 3/11。UR Fall 中英文联合训练已完成。
+
+2026-11-26 新增中文查询离线翻译对照。Windows CPU，固定 Marian 译器版本、原多尺度头及开发阈值，不训练、不重选阈值。UR Fall 室内 7 段中，主句 mF1 从 0 到 0.8571，误报 0/3。ComplexVAD 街景 5 段中，主句 mF1 从 0 到 0.2133，误报从 0/11 到 4/11，综合 S 从 0.3818 降至 0.3650。滑板车术语被误译。建议在新视频上先验证术语保真，当前保留原入口。 [实验与复跑](TRANSLATION_ABLATION.md)

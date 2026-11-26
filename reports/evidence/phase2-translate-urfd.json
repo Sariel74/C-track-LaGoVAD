@@ -1,0 +1,395 @@
+{
+  "revision": "cf109095479db38d6df799875e34039d4938aaa6",
+  "translation_checkpoint_sha256": "9d8ceb91d103ef89400c9d9d62328b4858743cf8924878aee3b8afc594242ce0",
+  "translations": {
+    "有没有人失去平衡倒在地上没有马上起身": "Has anyone fallen out of balance and didn't get up right away?",
+    "检测有人跌倒在地并且没有立刻起身": "I tested someone who fell down and didn't get up right away.",
+    "检测行人进入车道后又回到人行道": "Checked the pedestrians into the driveway and returned to the sidewalk.",
+    "检测骑滑板车但没有佩戴头盔的人": "Checking for people on skateboards who don't wear helmets."
+  },
+  "chosen": "selected_hysteresis",
+  "threshold": 0.4602560777474721,
+  "translation_seconds": 0.8492397000081837,
+  "videos": 7,
+  "model_timings": {
+    "adl-11": {
+      "clip": 2.770717900013551,
+      "lagovad": 0.06172789994161576,
+      "xclip": 6.457934300065972,
+      "siglip2": 2.79427970002871
+    },
+    "adl-12": {
+      "clip": 2.316856399993412,
+      "lagovad": 0.04018830007407814,
+      "xclip": 4.968501700088382,
+      "siglip2": 2.3374325999757275
+    },
+    "adl-14": {
+      "clip": 2.1257117999484763,
+      "lagovad": 0.04281750007066876,
+      "xclip": 5.647587999934331,
+      "siglip2": 2.2516380000161007
+    },
+    "fall-11": {
+      "clip": 1.1360955000855029,
+      "lagovad": 0.040371499955654144,
+      "xclip": 2.58048849995248,
+      "siglip2": 1.2964587999740615
+    },
+    "fall-12": {
+      "clip": 1.1264836000045761,
+      "lagovad": 0.08549159998074174,
+      "xclip": 2.621557499980554,
+      "siglip2": 1.0542456000111997
+    },
+    "fall-13": {
+      "clip": 0.8102410000283271,
+      "lagovad": 0.04314819991122931,
+      "xclip": 1.8560460000298917,
+      "siglip2": 0.8833575999597088
+    },
+    "fall-14": {
+      "clip": 0.5780850000446662,
+      "lagovad": 0.04545959993265569,
+      "xclip": 1.4814350999658927,
+      "siglip2": 0.7565084000816569
+    }
+  },
+  "manifest_sha256": "e59a222b129b7a2fa7d721a5eec98e57c4bebc549063cc1e3e9c945ce8205d4c",
+  "results": {
+    "zh": {
+      "raw_chinese": {
+        "roc_auc": 0.7535988729508196,
+        "ap": 0.7196217003185276,
+        "positive_frames": 256,
+        "frames": 1171,
+        "iou": {
+          "0.1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.2": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.3": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.4": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "mf1": 0.0,
+        "negative_queries": 3,
+        "false_alarm_queries": 0,
+        "false_alarm_rate": 0.0,
+        "score": 0.3767994364754098,
+        "query_choice_accuracy": null,
+        "query_choice_videos": 0
+      },
+      "translation": {
+        "roc_auc": 0.9205302254098361,
+        "ap": 0.8633640399170129,
+        "positive_frames": 256,
+        "frames": 1171,
+        "iou": {
+          "0.1": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "0.2": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "0.3": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "0.4": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "0.5": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          }
+        },
+        "mf1": 0.8571428571428571,
+        "negative_queries": 3,
+        "false_alarm_queries": 0,
+        "false_alarm_rate": 0.0,
+        "score": 0.8888365412763466,
+        "query_choice_accuracy": null,
+        "query_choice_videos": 0
+      },
+      "reference_english": {
+        "roc_auc": 0.9454747267759562,
+        "ap": 0.8911574938718057,
+        "positive_frames": 256,
+        "frames": 1171,
+        "iou": {
+          "0.1": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          },
+          "0.2": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          },
+          "0.3": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          },
+          "0.4": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          },
+          "0.5": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1": 0.8888888888888888
+          }
+        },
+        "mf1": 0.888888888888889,
+        "negative_queries": 3,
+        "false_alarm_queries": 1,
+        "false_alarm_rate": 0.3333333333333333,
+        "score": 0.9171818078324225,
+        "query_choice_accuracy": null,
+        "query_choice_videos": 0
+      }
+    },
+    "alt_zh": {
+      "raw_chinese": {
+        "roc_auc": 0.7300973360655738,
+        "ap": 0.521054944695648,
+        "positive_frames": 256,
+        "frames": 1171,
+        "iou": {
+          "0.1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.2": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.3": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.4": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "mf1": 0.0,
+        "negative_queries": 3,
+        "false_alarm_queries": 0,
+        "false_alarm_rate": 0.0,
+        "score": 0.3650486680327869,
+        "query_choice_accuracy": null,
+        "query_choice_videos": 0
+      },
+      "translation": {
+        "roc_auc": 0.9019552595628415,
+        "ap": 0.8450491494711303,
+        "positive_frames": 256,
+        "frames": 1171,
+        "iou": {
+          "0.1": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "0.2": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "0.3": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "0.4": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "0.5": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          }
+        },
+        "mf1": 0.6666666666666666,
+        "negative_queries": 3,
+        "false_alarm_queries": 0,
+        "false_alarm_rate": 0.0,
+        "score": 0.784310963114754,
+        "query_choice_accuracy": null,
+        "query_choice_videos": 0
+      },
+      "reference_english": {
+        "roc_auc": 0.9230020491803279,
+        "ap": 0.8805192963192491,
+        "positive_frames": 256,
+        "frames": 1171,
+        "iou": {
+          "0.1": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "0.2": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          "0.3": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714
+          },
+          "0.4": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714
+          },
+          "0.5": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714
+          }
+        },
+        "mf1": 0.6857142857142856,
+        "negative_queries": 3,
+        "false_alarm_queries": 0,
+        "false_alarm_rate": 0.0,
+        "score": 0.8043581674473068,
+        "query_choice_accuracy": null,
+        "query_choice_videos": 0
+      }
+    }
+  }
+}
