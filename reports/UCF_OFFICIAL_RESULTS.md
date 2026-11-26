@@ -27,6 +27,36 @@
 - 11 项模型、CLIP 和配置哈希列于仓库，按作者原样保留。
 - 数据处理基于用户确认的许可和私有实例。原视频、缓存和模型文件均保存在各自独立存储。
 
+## 定位能力的离线诊断
+
+使用保存分数和固定注释，独立按相同的特征步协议重算，无新增 GPU 推理。阳性步占 7.57%。全量 AUC 的正负步配对中，99.61% 来自不同视频。同视频配对加权 AUC 为 0.6488，140 段同时含两类帧的视频宏平均为 0.6506，跨视频配对为 0.8090。模型的全测试集排序强于同一视频内的定位排序，这解释了为何高 UCF AUC 仍不足以确认 C 题区间定位能力。该差异可以由跨视频分值偏移、视频内容差异等因素共同产生。
+
+| 特征步长度 | 视频数 | ROC-AUC | AP |
+| --- | ---: | ---: | ---: |
+| 512 步及以下 | 228 | 0.7739 | 0.2588 |
+| 超过 512 步 | 62 | 0.8325 | 0.3117 |
+
+两组视频数量、时长和阳性率不同。这组观察无法单独识别 512 步分块的效果。按视频进行 400 次分层 bootstrap，ROC-AUC 的 95% 区间为 0.7335–0.8644，AP 为 0.1672–0.3977。这反映对测试视频重采样的敏感性，论文分差仍以固定 290 段的直接差值报告。 [汇总统计](evidence/ucf-official-20261126-ranking.json)
+
+复核归档时，传入作者注释和上述分数 SHA-256 对应的原始文件。
+
+~~~bash
+python "$project/cloud/ucf_rank_diagnostic.py" \
+  "$LAGOVAD_OFFICIAL_ROOT/data/other_datasets/ucf_test_anno.json" \
+  "$UCF_RUN/official-results/predictions.jsonl" "$UCF_RUN/ucf-ranking.json"
+~~~
+
+## VadCLIP 同视频对照状态
+
+VadCLIP 官方提交 `c41067f07d252efcda18008bea367886070c33b0` 的测试 CSV 与本次 LaGoVAD 的 290 个媒体 ID 完全一致，150 正常与 140 异常的视频级标签也一致。CSV 特征名带 `__5` 后缀，按视频 ID 去除后匹配。两个文件只有 58 个同位置条目。VadCLIP 自带的扁平二值真值有 1,109,888 位、84,160 个阳性位。将本次真实解码帧按段向下取到 16 的倍数仅得 1,109,824，仍差 64 帧。它的官方流程用 256 步特征分块，再把二分类和文本两路的每个输出各重复 16 次。后续应以原测试特征清单取得逐段长度和对应标签，按视频 ID 和原始时间轴重映射，分开报告两个官方口径及相同标签下的对照。 [VadCLIP 官方名单](https://github.com/nwpu-zxr/VadCLIP/blob/c41067f07d252efcda18008bea367886070c33b0/list/ucf_CLIP_rgbtest.csv) [评估源码](https://github.com/nwpu-zxr/VadCLIP/blob/c41067f07d252efcda18008bea367886070c33b0/src/ucf_test.py) [名单核对摘要](evidence/vadclip-roster-20261126-summary.json)
+
+VadCLIP README 提供的 UCF 权重链接重定向至 Microsoft 登录，百度盘官方入口本轮未成功读取。未取得原作者权重，因此只有数据协议核对，当前无 VadCLIP 实测 AUC/AP、速度或显存。VadCLIP 论文的 88.02% 使用 UCF 弱监督训练；LaGoVAD 论文的 VadCLIP 79.37% 是 PreVAD 重训对照；本轮 LaGoVAD 80.8343% 用 PreVAD 发布权重，三者需保留各自训练与评估条件。 [VadCLIP 论文](https://arxiv.org/abs/2308.11681) [LaGoVAD Table 2](https://arxiv.org/html/2503.13160v3#S6.T2) [权重发布入口](https://github.com/nwpu-zxr/VadCLIP/blob/c41067f07d252efcda18008bea367886070c33b0/README.md)
+
+~~~bash
+python "$project/cloud/audit_vadclip_split.py" "$VADCLIP/list/ucf_CLIP_rgbtest.csv" \
+  "$VADCLIP/list/gt_ucf.npy" "$UCF_RUN/official-results/video-summary.csv"
+~~~
+
 ## 复跑
 
 安装环境的既有步骤见 [云端交接](../CLOUD_HANDOFF.md)。以下命令假定作者工作树及模型文件已经准备好，`UCF_RUN` 是云端数据盘的独立实验目录，已获官方数据处理权限。评估时会创建 `official-results`，恢复时使用新的结果名以保留历史。

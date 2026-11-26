@@ -36,4 +36,4 @@
 
 CUDA 独立运行环境已安装并通过 `pip check`。作者 LaGoVAD 与 CLIP 权重完整加载到 RTX 3090。合成视频 48 帧抽取 6 帧，六个分数均有限。LaGoVAD 前向 0.242 秒，显存峰值分配 691.8 MiB。本次保持原实例运行。 [连接、安装与实测](reports/AUTODL_SSH_STATUS.md)
 
-运行记录保存在 `/root/autodl-tmp/lagovad-3090-resume-20261126.RB96fi/`。首次下载超时后以校验过的软件源续装。Decord 0.6.0 的本地 wheel 仅修正了包装标签和校验清单。UCF-Crime 数据和 290 段评估仍待确认。 [最新交接](reports/HANDOFF.md) · [部署步骤](docs/cloud/CLOUD_SETUP.md)
+运行记录保存在 `/root/autodl-tmp/lagovad-3090-resume-20261126.RB96fi/`。首次下载超时后以校验过的软件源续装。Decord 0.6.0 的本地 wheel 仅修正了包装标签和校验清单。UCF-Crime 290 段官方评估和归档均已完成，ROC-AUC 80.8343%、AP 26.4106%。本地和私有 GitHub 均有核验摘要。后续云端复查受电脑操作服务额度拦截，原视频和特征清理待确认。 [正式评估与证据](reports/UCF_OFFICIAL_RESULTS.md) [最新交接](reports/HANDOFF.md) · [部署步骤](docs/cloud/CLOUD_SETUP.md)

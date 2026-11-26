@@ -66,3 +66,38 @@ python cloud/score_competition.py --competition-code "$COMP_CODE" --development 
 ~~~
 
 用作者 VideoLoader 和原模型公开 `query_captions` 前向，保存异常 logits、文本相似度、原始帧号、采样 PTS、FPS、解码帧数和时间。官方比较沿用 512 步分块。保留 raw logit 给历史第 0 轮阈值，冻结原解码。比较是**整套输入协议的对照**。需拆分尺寸、采样和分块因素时再逐项控制。先手工比对首尾帧、异常边界、长视频的分块边缘及短区间。若标签计数或历史第 0 轮 TP/FP/FN 对不上，结论待定，禁止直接择优。后续视觉／文本探索复用官方分支和同一批特征。新入口已通过静态检查与 40 条合成输入的历史预测和新区间评分对照，尚未在真实 40 段运行。
+
+## 新开发数据的来源与标注核验
+
+在此前的共享对话中，题目被称为“文本定义的异常行为检测”，目标为按监控视频和自然语言确定目标行为是否发生及起止帧。赛题原附件的正文未能从对话记录读取。当前有待对照原件的字段包括视频容器、语言和查询分隔、空结果、起止帧是否闭区间、是否允许多段和评分细则。此处的清单用于团队自建开发实验。
+
+将自建目录及 `manifest.json` 放在 Git 跟踪之外。每段视频只登记一次，可列多条查询。每条查询有人工明确确认的 `present` 或 `absent`。有目标条目使用零基半开区间 `[start,end)`，无目标条目提供空列表。尚未查清的查询从评估清单保留到待复核记录。连续素材的同源裁剪、重编码、同场景同主体，应使用同一 `source_id`，以便留出分组。根据实际条数计算，避免沿用旧 40+75。
+
+~~~json
+{
+  "schema_version": 1,
+  "videos": [
+    {
+      "id": "practice_001",
+      "file": "videos/practice_001.mp4",
+      "source_id": "session_001",
+      "split": "dev",
+      "permission_note": "Team-recorded clip, approved for project evaluation",
+      "sha256": "<lowercase SHA-256 of the video>",
+      "queries": [
+        {"text": "有人快跑", "status": "present", "intervals": [[42, 96]]},
+        {"text": "有人原地蹲下", "status": "absent", "intervals": []}
+      ]
+    }
+  ]
+}
+~~~
+
+上面只示例一段。实际 `dev` 和 `holdout` 都需要有目标和无目标样本。审计程序检查解码帧、区间边界、文件字节哈希、同源分组、重复素材和明示的无目标查询。许可备注和来源 ID 由团队据实登记。字节哈希无法独立发现重编码，标注员须合并同源项目。清单的源说明与原视频留在实验证据目录，只同步计数、哈希及可公开摘要。
+
+~~~bash
+python "$project/cloud/audit_competition_split.py" "$DEV_DATA" \
+  "$DEV_DATA/manifest.json" --output "$DEV_RUN/data-audit.json"
+~~~
+
+当前核验已通过两段生成视频的流程测试，包含错误哈希、区间越界、未审标签、相同文件和同源跨划分的拒绝测试。生成视频仅用于入口测试。从真实开发数据锁定模型与阈值后再运行留出。 [当前查询基线](C_TRACK_MODEL_RESEARCH.md)

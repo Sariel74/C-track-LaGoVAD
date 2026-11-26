@@ -1,0 +1,25 @@
+{
+  "revision": "c41067f07d252efcda18008bea367886070c33b0",
+  "test_list_sha256": "d621f4ccfb3e26274d215ad53b83fd1f596bb7e9f85cde69e01399db3da97c7f",
+  "test_ground_truth_sha256": "c6448801e0f73d19adf82506cd58d60a90c4f0913e49dcc1ad1d677ee12d6301",
+  "total": 290,
+  "unique": 290,
+  "matching": 290,
+  "binary_video_label_matching": 290,
+  "order_matching_positions": 58,
+  "normal": 150,
+  "gt_shape": [
+    1109888
+  ],
+  "gt_dtype": "float32",
+  "gt_values": {
+    "0.0": 1025728,
+    "1.0": 84160
+  },
+  "lagovad_decoded_frames": 1111808,
+  "floor_16_frames": 1109824,
+  "ceil_16_frames": 1114144,
+  "list_feature_suffix_counts": {
+    "__5": 290
+  }
+}

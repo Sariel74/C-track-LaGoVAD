@@ -94,3 +94,9 @@
 - 补录 UCF 下载、评估及逐段审计证据。此前 `794d1bb` 增加了可续的 ZIP64 Range 下载、原作者评估包装、PTS 对齐和独立指标复算；`dbc9291` 记录首份完整报告。
 - 新增 `cloud/kth_stage.py`、`cloud/kth_query_control.py` 和 `reports/C_TRACK_MODEL_RESEARCH.md`。把实测方法、人员划分、阈值和摘要交接给队友。
 - 更新 `reports/HANDOFF.md`、`reports/EXPERIMENT_LOG.md`、`reports/UCF_OFFICIAL_RESUME.md` 和 `reports/UCF_OFFICIAL_RESULTS.md`。更新采用的阶段标识，保留历史记录。
+
+## 2026-11-26 · 核对 UCF 跨视频排序与比赛查询模型
+
+- 新增 `cloud/ucf_rank_diagnostic.py` 和 `cloud/audit_vadclip_split.py`，附独立指标摘要、同视频与跨视频配对分解、两套标签口径及可复跑命令。
+- 新增 `cloud/kth_xclip.py`，提供八帧及中心帧重复实验。原 KTH 对照复用抽出的 `cloud/kth_query_metrics.py`，评价逻辑保持一致。
+- 新增 `cloud/audit_competition_split.py`，验证来源分组、文件哈希、解码长度与明示的查询标签。更新现有比赛、论文、云端和交接报告。已归档结果、作者模型及权重保留。

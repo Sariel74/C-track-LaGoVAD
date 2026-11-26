@@ -1,0 +1,45 @@
+{
+  "annotation_sha256": "64b8886b94897c681c4b21fdb46072e1ca4901a1157a3d2fe5077afd304ae1fe",
+  "prediction_sha256": "5e7271614a3fd1480c6188ae25d24481479213f331e36a0b43782aa30e9eb8da",
+  "official_aggregation": {
+    "roc_auc": 0.8083433762948106,
+    "ap": 0.2641060549879007,
+    "steps": 138953,
+    "positive_steps": 10523
+  },
+  "pair_decomposition": {
+    "mixed_videos": 140,
+    "same_video_pairs": 5249156,
+    "same_video_auc": 0.648814304623448,
+    "macro_mixed_video_auc": 0.6506250451298429,
+    "cross_video_pairs": 1346219734,
+    "cross_video_auc": 0.808965409208598
+  },
+  "up_to_512_steps": {
+    "videos": 228,
+    "roc_auc": 0.7739083725415327,
+    "ap": 0.2587929172539587,
+    "steps": 45885,
+    "positive_steps": 5108
+  },
+  "over_512_steps": {
+    "videos": 62,
+    "roc_auc": 0.8324921670535432,
+    "ap": 0.3116653770183951,
+    "steps": 93068,
+    "positive_steps": 5415
+  },
+  "stratified_video_bootstrap": {
+    "replicates": 400,
+    "seed": 7,
+    "confidence_level": 0.95,
+    "roc_auc_interval": [
+      0.7334634261561058,
+      0.864445792720145
+    ],
+    "ap_interval": [
+      0.16721228485748346,
+      0.39772142460403836
+    ]
+  }
+}

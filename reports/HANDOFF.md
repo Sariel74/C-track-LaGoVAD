@@ -4,37 +4,39 @@
 
 ### 1. 本次任务
 
-完成作者 UCF-Crime 全部 290 段的正式评估，独立重算作者指标，完成 KTH 的跨数据集动作定位与文本对照。核查比赛归档可用性、后续候选论文与权重入口。
+完成作者 UCF-Crime 全部 290 段的正式评估，独立重算作者指标，完成 KTH 的跨数据集动作定位与文本对照。完成 X-CLIP 同视频对照和中心帧消融，核对 VadCLIP 官方名单及帧口径，增加比赛自建数据审计。
 
 ### 2. 修改的代码
 
-UCF 分段下载、作者入口及审计位于 `cloud/stage_ucf_ranges.py`、`cloud/official_entry.py`、`cloud/run_ucf.sh`、`cloud/ucf_alignment.py`、`cloud/ucf_audit.py`，源提交 `794d1bb`。新增两份实跑的 KTH 脚本和可复核摘要，更新交接文件。独立作者工作树未变更。 [正式复现](UCF_OFFICIAL_RESULTS.md) [C 题对照](C_TRACK_MODEL_RESEARCH.md)
+UCF 分段下载、作者入口及审计位于 `cloud/stage_ucf_ranges.py`、`cloud/official_entry.py`、`cloud/run_ucf.sh`、`cloud/ucf_alignment.py`、`cloud/ucf_audit.py`，源提交 `794d1bb`。KTH 运行入口为 `kth_stage.py`、`kth_query_control.py` 和 `kth_xclip.py`，调用共享 `kth_query_metrics.py`。新增 `ucf_rank_diagnostic.py`、`audit_vadclip_split.py` 和 `audit_competition_split.py`，并记录核验摘要。独立作者工作树未变更。 [正式复现](UCF_OFFICIAL_RESULTS.md) [C 题对照](C_TRACK_MODEL_RESEARCH.md)
 
 ### 3. 实验环境
 
-AutoDL RTX 3090 24,576 MiB，Python 3.11.9、Torch 2.6.0+cu124、CUDA 12.4、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3、TorchMetrics 1.4.0.post0、Decord 0.6.0、FFmpeg 4.3。保留之前 CPU、Intel XPU 和 RTX 部署记录。 [XPU 环境](XPU_TEST.md)
+AutoDL RTX 3090 24,576 MiB，Python 3.11.9、Torch 2.6.0+cu124、CUDA 12.4、TorchVision 0.21.0+cu124、Transformers 4.56.0、Lightning 2.3.3、TorchMetrics 1.4.0.post0、Decord 0.6.0、FFmpeg 4.3。X-CLIP 本机 CPU 为 Python 3.14.7、Torch 2.15.0+cpu、TorchMetrics 1.9.0、Transformers 4.57.6、PyAV 19.0.2。保留之前 CPU、Intel XPU 和 RTX 部署记录。 [XPU 环境](XPU_TEST.md)
 
 ### 4. 实验设置
 
-作者固定提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`，11 份配置和权重核对 SHA-256。UCF 290 段，150 正常、140 异常、156 个异常区间。第 4 帧起每 8 帧，224×224，batch 256，种子 7，512 步分块，作者 UCF verbalizer 与 `cls_bin_logits.sigmoid()`，按作者特征步标签聚合。KTH d1 原片 25 FPS，人员分组 24 开发／27 留出，沿用同帧采样与特征，比较 walking/running 的两条查询及 jogging 难负例，开发集锁定阈值。 [设置、提示词与命令](C_TRACK_MODEL_RESEARCH.md)
+作者固定提交 `e2b93f859ff3077e8ce35e4ce7abae52dfe6a49b`，11 份配置和权重核对 SHA-256。UCF 290 段，150 正常、140 异常、156 个异常区间。第 4 帧起每 8 帧，224×224，batch 256，种子 7，512 步分块，作者 UCF verbalizer 与 `cls_bin_logits.sigmoid()`，按作者特征步标签聚合。KTH d1 原片 25 FPS，人员分组 24 开发／27 留出，沿用同帧采样与特征，比较 walking/running 的两条查询及 jogging 难负例，开发集锁定阈值。X-CLIP 同组同标注，固定发布模型、224×224、八帧窗口与相同中心帧重复对照，本机 8 线程、batch 2。 [设置、提示词与命令](C_TRACK_MODEL_RESEARCH.md)
 
 ### 5. 实验结果
 
 - UCF 独立重算 ROC-AUC 80.834335%、AP 26.410607%，与作者程序输出的 0.8083 和 0.2641 一致。比论文 AUC 低 0.285665 个百分点。全程 290 段与采样时间戳完全对齐，未解决的视频失败数为 0。模型同步前向累计 7.95 秒，Torch 峰值分配 353.77 MiB，整条流程设备峰值 4,032 MiB。
 - KTH 留出集 LaGoVAD 开放查询 ROC-AUC/AP 0.6056/0.3722，P/R/F1 0.3529/0.9167/0.5097，30/36 无目标查询误报。单帧 CLIP 为 0.4528/0.3733，区间 F1 0.5017，36/36 误报。竞争文本和三步均值未带来稳定提升。19.64 秒，Torch 峰值 1,062.94 MiB。
-- 当前无可验证的电信杯正式成绩。VadCLIP 同视频对照待发布权重。基础合成验证、UCF 正式结果和 KTH 查询任务各自保留原口径。
+- UCF 同视频配对 AUC 0.6488，跨视频 0.8090。VadCLIP 290 段名单及二值标签完全重合，只有 58 个条目在同一位置，官方帧真值长度差异已记录。
+- X-CLIP 八帧区间 F1 0.4746，重复中心帧为 0.5000。竞争文本版本分别为 0.5035、0.5017。四路无目标查询误报均 36/36。两轮 CPU 耗时 426.79 秒和 425.15 秒。
+- 当前无可验证的电信杯正式成绩。VadCLIP 的权重和逐段特征长度待获得，暂无该模型实测指标。
 
 ### 6. 问题与分析
 
-UCF 首轮一个大成员超出单请求限额，96 MB 连续区间恢复后通过 ZIP CRC32 和完整解码。跨场景、查询目标和标签口径有差别。UCF 原版成功，仍须用同材料隔离解释早期比赛低分。旧 40+75 缺可核验原件，缺数据使正式比赛比较无法成立。已下载保存 UCF 完整分值和审计包；云端原视频及特征须在确认对照和归档后核对清理范围。
+UCF 首轮一个大成员超出单请求限额，96 MB 连续区间恢复后通过 ZIP CRC32 和完整解码。同一 RTX 3090 上出现 UCF 稳定排序和 Avenue 近随机结果。把低分完全归于设备缺乏证据。公开测试的任务、数据分布、查询分支和帧口径仍须分别检验。旧 40+75 缺可核验原件，缺数据使正式比赛比较无法成立。已下载保存 UCF 完整分值和审计包；前一轮云端同源 CLIP 对照已提交运行，读取动作被电脑操作服务的额度检查拦截，结果待核验。最后核对时数据盘约 28 GiB 可用。此后没有发起新的付费实验。云端原视频与特征待完成对照后按运行目录清理。
 
 ### 7. 下一步建议
 
-用同批 UCF 测试视频和固定标签在全新目录验证 VadCLIP 的官方权重与 16 帧分数映射。比赛应先用带无目标查询的实际标注开发集，比较多帧动作语义，并只在开发集选择拒绝门控。KTH 阈值专用于 KTH。 [候选与评分协议](C_TRACK_MODEL_RESEARCH.md)
+获取 VadCLIP 作者权重和逐视频特征长度后按视频 ID 对齐，在固定原帧标签上完成同协议对照。比赛用已有审计入口核验带无目标查询的实际标注开发集。以 LaGoVAD 开放查询为基线，优先按固定误报目标检验拒绝门控。KTH 阈值专用于 KTH。 [候选与评分协议](C_TRACK_MODEL_RESEARCH.md)
 
 ### 8. Git 信息
 
-仓库 `Sariel74/C-track-LaGoVAD`，分支 `exp/real-video-20261126`。UCF 初版报告基于 `dbc929195b49d5eea6ac16123252b80ec87638d0`；本轮更新的提交 SHA 以该分支推送回执为准。同步范围为源码、脱敏摘要与报告。
+仓库 `Sariel74/C-track-LaGoVAD`，分支 `exp/real-video-20261126`。UCF 全量和初版 KTH 报告已推送 `6f311ebcfb02b022b084c147d9c1db2e14172652`；本轮更新的提交 SHA 以该分支推送回执为准。同步范围为源码、脱敏摘要与报告。
 
 ## 历史记录
 
