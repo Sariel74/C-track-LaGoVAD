@@ -1,0 +1,342 @@
+{
+  "frozen": {
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "category": "检测有人跌倒在地并且没有立刻起身",
+    "category_source": "query",
+    "found": false,
+    "mode": "raw",
+    "strategy": "frozen",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身"
+    ],
+    "fps": 30.0,
+    "frames": 75,
+    "events": [],
+    "models": {
+      "frozen": {
+        "found": false,
+        "events": []
+      },
+      "lagovad": {
+        "found": true,
+        "events": [
+          {
+            "frames": [
+              0,
+              75
+            ],
+            "sources": [
+              "lagovad"
+            ],
+            "confidence": 0.1815650314092636,
+            "confidence_type": "baseline_score",
+            "start_seconds": 0.0,
+            "end_seconds": 2.5
+          }
+        ]
+      }
+    },
+    "elapsed_seconds": 9.841310700052418,
+    "model_seconds": {
+      "clip": 0.9104777999455109,
+      "lagovad": 0.06207770004402846,
+      "xclip": 2.013044999912381,
+      "siglip2": 0.9662422999972478
+    },
+    "grounding_seconds": {}
+  },
+  "weighted": {
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "category": "检测有人跌倒在地并且没有立刻起身",
+    "category_source": "query",
+    "found": false,
+    "mode": "raw",
+    "strategy": "weighted",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身"
+    ],
+    "fps": 30.0,
+    "frames": 75,
+    "events": [],
+    "models": {
+      "frozen": {
+        "found": false,
+        "events": []
+      },
+      "lagovad": {
+        "found": true,
+        "events": [
+          {
+            "frames": [
+              0,
+              75
+            ],
+            "sources": [
+              "lagovad"
+            ],
+            "confidence": 0.1815650314092636,
+            "confidence_type": "baseline_score",
+            "start_seconds": 0.0,
+            "end_seconds": 2.5
+          }
+        ]
+      }
+    },
+    "elapsed_seconds": 10.330659399973229,
+    "model_seconds": {
+      "clip": 0.9358267999486998,
+      "lagovad": 0.10697039996739477,
+      "xclip": 2.0761744000483304,
+      "siglip2": 1.0144841999281198
+    },
+    "grounding_seconds": {}
+  },
+  "cascade": {
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "category": "检测有人跌倒在地并且没有立刻起身",
+    "category_source": "query",
+    "found": false,
+    "mode": "raw",
+    "strategy": "cascade",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身"
+    ],
+    "fps": 30.0,
+    "frames": 75,
+    "events": [],
+    "models": {
+      "frozen": {
+        "found": false,
+        "events": []
+      },
+      "lagovad": {
+        "found": true,
+        "events": [
+          {
+            "frames": [
+              0,
+              75
+            ],
+            "sources": [
+              "lagovad"
+            ],
+            "confidence": 0.1815650314092636,
+            "confidence_type": "baseline_score",
+            "start_seconds": 0.0,
+            "end_seconds": 2.5
+          }
+        ]
+      },
+      "qd": {
+        "found": false,
+        "events": [],
+        "raw_proposals": [
+          {
+            "frames": [
+              72,
+              75
+            ],
+            "confidence": 0.9713053703308105,
+            "start_seconds": 2.4,
+            "end_seconds": 2.5
+          },
+          {
+            "frames": [
+              44,
+              56
+            ],
+            "confidence": 0.06314011663198471,
+            "start_seconds": 1.4666666666666666,
+            "end_seconds": 1.8666666666666667
+          },
+          {
+            "frames": [
+              66,
+              73
+            ],
+            "confidence": 0.10116981714963913,
+            "start_seconds": 2.2,
+            "end_seconds": 2.433333333333333
+          },
+          {
+            "frames": [
+              1,
+              75
+            ],
+            "confidence": 0.8185818195343018,
+            "start_seconds": 0.03333333333333333,
+            "end_seconds": 2.5
+          },
+          {
+            "frames": [
+              1,
+              47
+            ],
+            "confidence": 0.42944613099098206,
+            "start_seconds": 0.03333333333333333,
+            "end_seconds": 1.5666666666666667
+          },
+          {
+            "frames": [
+              35,
+              73
+            ],
+            "confidence": 0.03645840659737587,
+            "start_seconds": 1.1666666666666667,
+            "end_seconds": 2.433333333333333
+          },
+          {
+            "frames": [
+              1,
+              21
+            ],
+            "confidence": 0.19902458786964417,
+            "start_seconds": 0.03333333333333333,
+            "end_seconds": 0.7
+          }
+        ]
+      },
+      "uni": {
+        "found": false,
+        "events": [],
+        "raw_proposals": [
+          {
+            "frames": [
+              10,
+              56
+            ],
+            "confidence": 0.8346164226531982,
+            "start_seconds": 0.3333333333333333,
+            "end_seconds": 1.8666666666666667
+          },
+          {
+            "frames": [
+              48,
+              75
+            ],
+            "confidence": 0.6745683550834656,
+            "start_seconds": 1.6,
+            "end_seconds": 2.5
+          }
+        ]
+      }
+    },
+    "elapsed_seconds": 16.507394900079817,
+    "model_seconds": {
+      "clip": 0.971385300043039,
+      "lagovad": 0.115163299953565,
+      "xclip": 2.146667300025001,
+      "siglip2": 1.0627210999373347
+    },
+    "grounding_seconds": {
+      "qd": 2.806081400020048,
+      "uni": 2.6244035999989137
+    }
+  },
+  "negative": {
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "category": "检测有人跌倒在地并且没有立刻起身",
+    "category_source": "query",
+    "found": false,
+    "mode": "raw",
+    "strategy": "weighted",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身"
+    ],
+    "fps": 30.0,
+    "frames": 250,
+    "events": [],
+    "models": {
+      "frozen": {
+        "found": false,
+        "events": []
+      },
+      "lagovad": {
+        "found": true,
+        "events": [
+          {
+            "frames": [
+              0,
+              250
+            ],
+            "sources": [
+              "lagovad"
+            ],
+            "confidence": 0.09511008113622665,
+            "confidence_type": "baseline_score",
+            "start_seconds": 0.0,
+            "end_seconds": 8.333333333333334
+          }
+        ]
+      }
+    },
+    "elapsed_seconds": 19.602551899966784,
+    "model_seconds": {
+      "clip": 2.9114959998987615,
+      "lagovad": 0.11910850007552654,
+      "xclip": 6.7205650000832975,
+      "siglip2": 3.1448551999637857
+    },
+    "grounding_seconds": {}
+  },
+  "positive": {
+    "query": "检测有人跌倒在地并且没有立刻起身",
+    "category": "检测有人跌倒在地并且没有立刻起身",
+    "category_source": "query",
+    "found": true,
+    "mode": "raw",
+    "strategy": "weighted",
+    "prompts": [
+      "检测有人跌倒在地并且没有立刻起身"
+    ],
+    "fps": 30.0,
+    "frames": 61,
+    "events": [
+      {
+        "frames": [
+          16,
+          40
+        ],
+        "sources": [
+          "weighted"
+        ],
+        "confidence": 0.7361430195180425,
+        "confidence_type": "normalized_ranking_score",
+        "start_seconds": 0.5333333333333333,
+        "end_seconds": 1.3333333333333333
+      }
+    ],
+    "models": {
+      "frozen": {
+        "found": false,
+        "events": []
+      },
+      "lagovad": {
+        "found": true,
+        "events": [
+          {
+            "frames": [
+              0,
+              61
+            ],
+            "sources": [
+              "lagovad"
+            ],
+            "confidence": 0.23113173246383667,
+            "confidence_type": "baseline_score",
+            "start_seconds": 0.0,
+            "end_seconds": 2.033333333333333
+          }
+        ]
+      }
+    },
+    "elapsed_seconds": 12.473407600075006,
+    "model_seconds": {
+      "clip": 0.8815737999975681,
+      "lagovad": 0.11284150008577853,
+      "xclip": 1.944002200034447,
+      "siglip2": 0.9511981999967247
+    },
+    "grounding_seconds": {}
+  }
+}

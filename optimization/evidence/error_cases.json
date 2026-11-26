@@ -1,0 +1,9417 @@
+[
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "frozen",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "frozen",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "frozen",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "rerank",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "rerank",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "rerank",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "weighted",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "weighted",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "weighted",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "cascade",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "cascade",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "en",
+    "method": "cascade",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "avenue-test-11",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 472,
+    "gt": [
+      [
+        12,
+        34
+      ],
+      [
+        47,
+        96
+      ],
+      [
+        112,
+        125
+      ],
+      [
+        143,
+        164
+      ],
+      [
+        307,
+        346
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          34
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          47,
+          96
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          112,
+          125
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          143,
+          164
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          307,
+          346
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "avenue-test-13",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 549,
+    "gt": [
+      [
+        258,
+        286
+      ],
+      [
+        457,
+        466
+      ],
+      [
+        472,
+        510
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          258,
+          286
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          457,
+          466
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          472,
+          510
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "avenue",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "avenue-test-14",
+    "query": "generic",
+    "fps": 25.0,
+    "frames": 507,
+    "gt": [
+      [
+        398,
+        410
+      ],
+      [
+        416,
+        455
+      ],
+      [
+        484,
+        507
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          398,
+          410
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          416,
+          455
+        ],
+        "best_iou": 0
+      },
+      {
+        "gt": [
+          484,
+          507
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        32,
+        40
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.16326530612244897
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        32,
+        40
+      ],
+      [
+        41,
+        54
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.2653061224489796
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        23,
+        71
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.43548387096774194
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        32,
+        40
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.16326530612244897
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [
+      [
+        16,
+        27
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0.22448979591836735
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        32,
+        40
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.16326530612244897
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [
+      [
+        10,
+        56
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0.46153846153846156
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        9,
+        62
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.23684210526315788
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        32,
+        48
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.32653061224489793
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [
+      [
+        16,
+        40
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0.4897959183673469
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "frozen",
+    "video": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        120
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "frozen",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.4823529411764706
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        7,
+        123
+      ],
+      [
+        96,
+        120
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.4823529411764706
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "rerank",
+    "video": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        120
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "weighted",
+    "video": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        120
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "weighted",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.4823529411764706
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "cascade",
+    "video": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        120
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "indoor",
+    "mode": "en",
+    "method": "cascade",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        0,
+        85
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.4823529411764706
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        42,
+        57
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.30612244897959184
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [
+      [
+        25,
+        72
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0.4666666666666667
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        32,
+        48
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.32653061224489793
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [
+      [
+        16,
+        40
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0.4897959183673469
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "adl-31",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 250,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        134
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [
+      [
+        10,
+        56
+      ],
+      [
+        72,
+        75
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0.46153846153846156
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        39,
+        43
+      ],
+      [
+        45,
+        60
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.30612244897959184
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [
+      [
+        40,
+        48
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0.16326530612244897
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [
+      [
+        16,
+        40
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0.4897959183673469
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "fall-23",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 75,
+    "gt": [
+      [
+        26,
+        75
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          26,
+          75
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "fall-24",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 60,
+    "gt": [
+      [
+        11,
+        60
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          11,
+          60
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "fall-25",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 85,
+    "gt": [
+      [
+        44,
+        85
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          44,
+          85
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "indoor",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "fall-26",
+    "query": "fall",
+    "fps": 30.0,
+    "frames": 61,
+    "gt": [
+      [
+        12,
+        61
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          12,
+          61
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        240
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        96,
+        208
+      ],
+      [
+        216,
+        240
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.36666666666666664
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        80
+      ],
+      [
+        176,
+        660
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        216,
+        272
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.3076923076923077
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        168,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "frozen",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        144,
+        200
+      ],
+      [
+        256,
+        360
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0.25555555555555554
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        240
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        96,
+        208
+      ],
+      [
+        216,
+        240
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.36666666666666664
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        80
+      ],
+      [
+        176,
+        660
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        216,
+        272
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.3076923076923077
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        168,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        144,
+        200
+      ],
+      [
+        256,
+        360
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0.25555555555555554
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        240
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        96,
+        208
+      ],
+      [
+        216,
+        240
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.36666666666666664
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        80
+      ],
+      [
+        176,
+        660
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        216,
+        272
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.3076923076923077
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        168,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "rerank",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        144,
+        200
+      ],
+      [
+        256,
+        360
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0.25555555555555554
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        240
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        96,
+        208
+      ],
+      [
+        216,
+        240
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.36666666666666664
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        80
+      ],
+      [
+        176,
+        660
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        216,
+        272
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.3076923076923077
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        168,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "weighted",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        160,
+        192
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0.19672131147540983
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        96,
+        240
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        96,
+        208
+      ],
+      [
+        216,
+        240
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.36666666666666664
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4256",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        80
+      ],
+      [
+        176,
+        660
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        216,
+        272
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.3076923076923077
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4287",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        168,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "direct",
+    "method": "cascade",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [
+      [
+        144,
+        200
+      ],
+      [
+        256,
+        360
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0.25555555555555554
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "frozen",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "rerank",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "weighted",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "dual",
+    "method": "cascade",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "frozen",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        104,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "frozen",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.13953488372093023
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "frozen",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "frozen",
+    "video": "4287-context",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        48
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "frozen",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "frozen",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        104,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.13953488372093023
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "4287-context",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        48
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "rerank",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        104,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "rerank",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.13953488372093023
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "rerank",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "rerank",
+    "video": "4287-context",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        48
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "rerank",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "rerank",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        104,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        168,
+        184
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.05714285714285714
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4287-context",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        48
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        216,
+        224
+      ],
+      [
+        232,
+        272
+      ],
+      [
+        280,
+        296
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.21978021978021978
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        168,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "weighted",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "cascade",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        104,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "cascade",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [
+      [
+        152,
+        192
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0.13953488372093023
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "cascade",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "cascade",
+    "video": "4287-context",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 210,
+    "gt": [],
+    "predicted": [
+      [
+        0,
+        48
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "cascade",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        152,
+        368
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "en",
+    "method": "cascade",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "frozen",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "rerank",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [
+      [
+        232,
+        256
+      ]
+    ],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0.13186813186813187
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "weighted",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "4218",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        128,
+        208
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "4289",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [],
+    "predicted": [
+      [
+        160,
+        200
+      ],
+      [
+        272,
+        296
+      ]
+    ],
+    "events": []
+  },
+  {
+    "dataset": "street",
+    "mode": "normalized",
+    "method": "cascade",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "frozen",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "previous_union",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "rerank",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "weighted",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "4218",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        238
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          238
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "4256",
+    "query": "car",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        660
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          660
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "4287",
+    "query": "skateboard",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        362
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          362
+        ],
+        "best_iou": 0
+      }
+    ]
+  },
+  {
+    "dataset": "street",
+    "mode": "raw",
+    "method": "cascade",
+    "video": "4289",
+    "query": "scooter",
+    "fps": 30.0,
+    "frames": 660,
+    "gt": [
+      [
+        180,
+        302
+      ]
+    ],
+    "predicted": [],
+    "events": [
+      {
+        "gt": [
+          180,
+          302
+        ],
+        "best_iou": 0
+      }
+    ]
+  }
+]

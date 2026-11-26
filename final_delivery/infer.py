@@ -16,6 +16,8 @@ from fusion import COMBINATIONS, curves, decisions, fuse, native
 from query_experiment import normalize, variants
 from translate_ablation import translate
 
+OPTIMIZED=("rerank","weighted","cascade")
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -23,9 +25,9 @@ def main():
         p.add_argument(name,type=Path)
     p.add_argument("--query",required=True)
     p.add_argument("--category",help="User-supplied competition category; defaults to the query")
-    p.add_argument("--mode",choices=("raw","direct","dual"),default="raw")
+    p.add_argument("--mode",choices=("raw","direct","normalized","dual"),default="raw")
     p.add_argument("--translator",type=Path)
-    p.add_argument("--strategy",choices=("frozen",*COMBINATIONS),default="frozen")
+    p.add_argument("--strategy",choices=("frozen",*COMBINATIONS,*OPTIMIZED),default="frozen")
     p.add_argument("--clip-b32",type=Path)
     p.add_argument("--qd",type=Path)
     p.add_argument("--uni",type=Path)
@@ -39,6 +41,8 @@ def main():
         p.error("Translated modes need --translator")
     supplied={n:getattr(a,n) for n in ("qd","uni") if getattr(a,n)}
     needed=set(COMBINATIONS[a.strategy][1]) if a.strategy in COMBINATIONS else set()
+    if a.strategy in ("rerank","cascade"):
+        needed={"qd","uni"}
     if needed-set(supplied) or (supplied and not a.clip_b32) or ("uni" in supplied and not a.uni_config):
         p.error("Provide the selected proposal weights, shared --clip-b32 and --uni-config for UniVTG")
     if a.output.exists():
@@ -78,7 +82,12 @@ def main():
     edges=np.r_[times,times[-1]+np.median(np.diff(times))]
     centers=np.arange(4,len(frames),8)
     scorer=Scorer(torch.device("cpu"),a.xclip,a.siglip)
-    features,timing=scorer.run(frames,centers,prompts)
+    if a.strategy in OPTIMIZED:
+        from optimize import NORMAL, run_live
+        combined,timing=scorer.run(frames,centers,[*prompts,*NORMAL])
+        features,normal=combined[:len(prompts)],combined[len(prompts):]
+    else:
+        features,timing=scorer.run(frames,centers,prompts)
     del scorer
     row=dict(fps=fps,base=curves(features,centers,len(frames),lock),native={})
     proposals={}
@@ -108,7 +117,13 @@ def main():
                 proposals[name]=[dict(frames=[int(i),int(j)],confidence=float(c)) for (i,j),c in zip(windows,conf,strict=True) if j>i]
                 grounding_times[name]=perf_counter()-t
     outputs=decisions(row,final["policies"],final["native_thresholds"])
-    selected=outputs["frozen"] if a.strategy=="frozen" else fuse(row,a.strategy,final["policies"],final["combinations"][a.strategy])
+    extra={}
+    if a.strategy in OPTIMIZED:
+        opt=json.loads((root/"optimization/evidence/lock.json").read_bytes())
+        selected,ranking,margin=run_live(features,normal,centers,len(frames),lock,fps,row["native"],opt,a.strategy)
+        extra={"optimized_ranking":ranking,"query_minus_normal":margin}
+    else:
+        selected=outputs["frozen"] if a.strategy=="frozen" else fuse(row,a.strategy,final["policies"],final["combinations"][a.strategy])
 
     def timestamp(entry):
         left,right=entry["frames"]
@@ -125,9 +140,9 @@ def main():
     (a.output/"result.json").write_bytes((json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+"\n").encode())
     with (a.output/"scores.csv").open("w",encoding="utf-8",newline="") as stream:
         out=csv.writer(stream)
-        out.writerow(("frame","seconds","frozen","lagovad","anomaly_prior",*row["native"]))
+        out.writerow(("frame","seconds","frozen","lagovad","anomaly_prior",*row["native"],*extra))
         out.writerows(zip(range(len(frames)),times,row["base"]["frozen"],row["base"]["lagovad"],row["base"]["prior"],
-                          *(x[0] for x in row["native"].values()),strict=True))
+                          *(x[0] for x in row["native"].values()),*extra.values(),strict=True))
 
 
 if __name__=="__main__":

@@ -1,0 +1,191 @@
+{
+  "normal": [
+    "People carry on with ordinary activities appropriate to this scene.",
+    "\u4eba\u4eec\u7ee7\u7eed\u8fdb\u884c\u7b26\u5408\u8fd9\u4e2a\u573a\u666f\u7684\u65e5\u5e38\u6d3b\u52a8\u3002"
+  ],
+  "normalization": {
+    "center": [
+      0.008932642781395349,
+      0.05832122266292572,
+      1.1806449890136719,
+      -0.0003630518913269043,
+      0.33731902264883157
+    ],
+    "scale": [
+      0.02517402054474379,
+      0.016454294323921204,
+      1.740163803100586,
+      0.015452712774276733,
+      0.2861401537956643
+    ]
+  },
+  "methods": {
+    "rerank": {
+      "threshold": 1.6933131990454635,
+      "fallback_floor": -100.0
+    },
+    "weighted": {
+      "threshold": 0.8859886135669943
+    },
+    "cascade": {
+      "prior_floor": 1.3719706822826112,
+      "text_floor": 1.1945124898325346,
+      "fallback_floor": -100.0
+    }
+  },
+  "development": {
+    "rerank": {
+      "iou": {
+        "0.1": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        },
+        "0.2": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        },
+        "0.3": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        },
+        "0.4": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        },
+        "0.5": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        }
+      },
+      "mf1": 0.36363636363636365,
+      "negative_queries": 4,
+      "false_alarm_queries": 4,
+      "false_alarm_rate": 1.0
+    },
+    "weighted": {
+      "iou": {
+        "0.1": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        },
+        "0.2": {
+          "tp": 2,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.2222222222222222,
+          "recall": 1.0,
+          "f1": 0.36363636363636365
+        },
+        "0.3": {
+          "tp": 1,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.1111111111111111,
+          "recall": 0.5,
+          "f1": 0.18181818181818182
+        },
+        "0.4": {
+          "tp": 1,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.1111111111111111,
+          "recall": 0.5,
+          "f1": 0.18181818181818182
+        },
+        "0.5": {
+          "tp": 1,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.1111111111111111,
+          "recall": 0.5,
+          "f1": 0.18181818181818182
+        }
+      },
+      "mf1": 0.2545454545454546,
+      "negative_queries": 4,
+      "false_alarm_queries": 4,
+      "false_alarm_rate": 1.0
+    },
+    "cascade": {
+      "iou": {
+        "0.1": {
+          "tp": 2,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.18181818181818182,
+          "recall": 1.0,
+          "f1": 0.3076923076923077
+        },
+        "0.2": {
+          "tp": 2,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.18181818181818182,
+          "recall": 1.0,
+          "f1": 0.3076923076923077
+        },
+        "0.3": {
+          "tp": 2,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.18181818181818182,
+          "recall": 1.0,
+          "f1": 0.3076923076923077
+        },
+        "0.4": {
+          "tp": 2,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.18181818181818182,
+          "recall": 1.0,
+          "f1": 0.3076923076923077
+        },
+        "0.5": {
+          "tp": 2,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.18181818181818182,
+          "recall": 1.0,
+          "f1": 0.3076923076923077
+        }
+      },
+      "mf1": 0.3076923076923077,
+      "negative_queries": 4,
+      "false_alarm_queries": 4,
+      "false_alarm_rate": 1.0
+    }
+  },
+  "baseline_policy": {
+    "threshold": 0.4602560777474721,
+    "decoder": "hysteresis"
+  },
+  "split_hashes": {
+    "phase2-complex-manifest.json": "07ae9f76612059f38a045283a6c6b75de194196511b780bd2cfafcae38dc2745",
+    "avenue.json": "37254a268eef99abf2269fdacb4b1263cd102b604056736e69ef5db136d748e2",
+    "phase3-final-manifest.json": "66daff4dfd85d0c992984e5ee706068018b88129aa8ca9fc278659ecc1fc74c3"
+  }
+}

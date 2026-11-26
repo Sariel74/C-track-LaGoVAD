@@ -1,3 +1,31 @@
+# C-track-LaGoVAD 优化交接
+
+## 1. 本次任务
+锁定并实测三套现有模型优化，完成统一入口与队友交接。
+
+## 2. 修改文件
+`optimization/` 包含正常参照、时间候选、三种融合、五种文本设置的比较及证据。`final_delivery/infer.py` 增加可选策略和规范后英译，默认冻结保持原行为。
+
+## 3. 环境
+Windows CPU，Python 3.14.7，Torch 2.15.0+cpu，Transformers 4.57.6、PyAV 19.0.2。复用本地模型。
+
+## 4. 实验设置
+以三个既定 ComplexVAD 开发片段锁定参数，16 段历史公开诊断样本比较，逐来源隔离。覆盖中文原句、直译、规范译、双路及预写英语。 [运行说明](../optimization/README.md)
+
+## 5. 结果
+室内原中文加权 mF1 0→.3333，正常仍 0/1；旧并集为 1/1。街景英文加权 mF1 .2667→.0667。Avenue 短事件全部 0/6。默认继续冻结与原句。 [完整结果](../optimization/REPORT.md)
+
+## 6. 遗留限制
+正常样本少，且诊断集前期已有使用，不能称新机位盲测。加权有中文室内收益，尚无法跨场景采用。短事件仍漏检。
+
+## 7. 队友运行
+按 README 准备四套基础权重，运行统一入口。比赛提交前核对实际字段和帧号协议。 [模型与哈希](../final_delivery/evidence/model_manifest.json)
+
+## 8. Git
+分支 `exp/c-track-optimization-20261127`，起点 `60cf3dc574fb8d03f492ca48a5c56bc2dad9b5d2`。权重、视频与缓存保存在本地。
+
+## 上一轮交接存档
+
 # C-track-LaGoVAD 最终交接
 
 ## 1. 本次任务

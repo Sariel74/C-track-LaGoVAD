@@ -43,3 +43,5 @@ python final_delivery/benchmark.py . "$STREET_CACHE" "$PHASE5_CACHE" "$QD_JSON" 
 ~~~
 
 [实测报告](REPORT.md) · [完整指标](evidence/results.json) · [逐条预测](evidence/predictions.jsonl) · [交接](../reports/HANDOFF.md)
+
+现有模型优化分支的运行命令与可选策略见 [优化交付说明](../optimization/README.md)。
