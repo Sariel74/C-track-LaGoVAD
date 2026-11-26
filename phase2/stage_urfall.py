@@ -5,8 +5,11 @@ import csv
 from hashlib import file_digest
 import json
 from pathlib import Path
+import ssl
+from urllib.request import urlopen
 
 import av
+import certifi
 import numpy as np
 
 from competition_metrics import spans
@@ -16,6 +19,21 @@ TEXT = {"en":"A person falls onto the floor and remains down.",
         "zh":"检测有人跌倒在地并且没有立刻起身",
         "alt_en":"Someone drops to the ground in a fall and lies there.",
         "alt_zh":"有没有人失去平衡倒在地上没有马上起身"}
+
+
+def fetch(path, limit):
+    if path.exists():
+        return
+    with urlopen(ROOT+path.name,context=ssl.create_default_context(cafile=certifi.where()),timeout=20) as data:
+        size = data.headers.get("Content-Length")
+        if size is not None and int(size) > limit:
+            raise OSError(f"Publisher object exceeds byte limit: {path.name}")
+        body = data.read(limit+1)
+    if not 0 < len(body) <= limit or (size is not None and len(body) != int(size)):
+        raise OSError(f"Invalid publisher transfer for {path.name}")
+    tmp=path.with_suffix(".partial")
+    tmp.write_bytes(body)
+    tmp.replace(path)
 
 
 def digest(path):
@@ -28,9 +46,17 @@ def main():
     parser.add_argument("root",type=Path)
     parser.add_argument("output",type=Path)
     parser.add_argument("--new-holdout",action="store_true")
+    parser.add_argument("--holdout-start",type=int,default=11)
+    parser.add_argument("--adl-controls",action="store_true",help="Choose up to four frame-aligned ADL clips from 19–26")
+    parser.add_argument("--download",action="store_true")
     args=parser.parse_args()
+    args.root.mkdir(parents=True,exist_ok=True)
     rows, skipped = [], []
     for group, file in (("adl","urfall-cam0-adls.csv"),("fall","urfall-cam0-falls.csv")):
+        if args.adl_controls and group != "adl":
+            continue
+        if args.download:
+            fetch(args.root/file, 2_000_000)
         gt = defaultdict(dict)
         with (args.root/file).open(encoding="utf-8-sig",newline="") as stream:
             for v,num,state,*_ in csv.reader(stream):
@@ -38,10 +64,15 @@ def main():
                 if ix in gt[v]:
                     raise ValueError(f"Repeated publisher label for {v}, frame {ix}")
                 gt[v][ix]=int(state)
-        for i in (range(11,15) if args.new_holdout else range(5,11)):
+        indices = range(19,27) if args.adl_controls else (range(args.holdout_start,args.holdout_start+4) if args.new_holdout else range(5,11))
+        for i in indices:
+            if args.adl_controls and len(rows) >= 4:
+                break
             sample=f"{group}-{i:02d}"
             name=f"{sample}-cam0.mp4"
             media=args.root/name
+            if args.download:
+                fetch(media, 12_000_000)
             if not media.exists():
                 skipped.append({"id":sample,"reason":"Missing official preview"})
                 continue
@@ -61,7 +92,7 @@ def main():
             if group=="fall" and (not targets or not (values==0).any() or not (values==1).any()):
                 skipped.append({"id":sample,"reason":"Missing onset or lying label","frames":n})
                 continue
-            split="holdout" if args.new_holdout else "fit" if i<=6 else "dev" if i<=8 else "holdout"
+            split="holdout" if args.new_holdout or args.adl_controls else "fit" if i<=6 else "dev" if i<=8 else "holdout"
             rows.append(dict(id=sample,file=name,source_id=sample,split=split,frame_count=n,fps=rate,
                 sha256=digest(media),source_url=ROOT+name,annotation_sha256=digest(args.root/file),
                 queries=[dict(category="fall",text=TEXT,intervals=targets)]))

@@ -1,0 +1,682 @@
+{
+  "source_url": "https://zenodo.org/api/records/15707073/files/TestAndAnnotations.zip/content",
+  "license": "CC-BY-SA-4.0",
+  "original_credit": "Mitsubishi Electric Research Laboratories (MERL), 2024",
+  "videos": [
+    {
+      "id": "4236",
+      "file": "videos/4236.mp4",
+      "source_id": "complexvad-4236",
+      "split": "fit",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "4d24415dfee6336822cf09b4c5f1076a6cd428ebcc3ead38a786382b27e1e9d1",
+      "source_sha256": "e61d7f5b33adb5fa5d90fe0dfcc600e0590a72ccd59a0cb79efb0519bbb07174",
+      "source_member": "Test/4236.mp4",
+      "annotation_sha256": "923bd3a8d1ec407cbe454dd7f69bb4ab53a51d82bef479885beb4b40e4cb781b",
+      "source_span": [
+        8520,
+        9180
+      ],
+      "source_time_bounds": [
+        284.0,
+        305.96666666666664
+      ],
+      "source_frame_count": 13590,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              660
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4272",
+      "file": "videos/4272.mp4",
+      "source_id": "complexvad-4272",
+      "split": "fit",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "1809eb9d9913ff479bcd337ae2e4f3d974e6d67dfd71e21e8fc43270c8aa2c53",
+      "source_sha256": "8a2bb7f80eb3c8b18e2f600dd6350e5c651fb7222d8659bff1834ccba2fc1c4f",
+      "source_member": "Test/4272.mp4",
+      "annotation_sha256": "effc6cc08de6fb43e7c0ee3949f91e6373bb18a149ad6c6611921961d14bb39e",
+      "source_span": [
+        4833,
+        5493
+      ],
+      "source_time_bounds": [
+        161.1,
+        183.06666666666666
+      ],
+      "source_frame_count": 23102,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              660
+            ]
+          ]
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "4283",
+      "file": "videos/4283.mp4",
+      "source_id": "complexvad-4283",
+      "split": "fit",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "65e77aad24971a632c26ed16c6dc55cc19ebc224bddb524b18898d66e1655b77",
+      "source_sha256": "554aad312ded5c4044400f9a79773bc49da93d5bc9c113dfd187ef931aa2aafb",
+      "source_member": "Test/4283.mp4",
+      "annotation_sha256": "6ee808a6ff00503d7b34a2b9135247de68573e67002ad74bf0c9ce9e6ee2f347",
+      "source_span": [
+        11240,
+        11900
+      ],
+      "source_time_bounds": [
+        374.6666666666667,
+        396.6333333333333
+      ],
+      "source_frame_count": 21482,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              660
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4285",
+      "file": "videos/4285.mp4",
+      "source_id": "complexvad-4285",
+      "split": "fit",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "071548034dd61e4251f7c4bfe22355306ea12f326706eb3cb77268ea2ca9bf7b",
+      "source_sha256": "f97c7edf3b8a1aec87fc960ade266df1a6de2bf8d2013db1ddc54be6ba0a7459",
+      "source_member": "Test/4285.mp4",
+      "annotation_sha256": "130e1772ce74c8427b3d0a9ae31d420e9bca96833133aa9fa0b92868bf843abc",
+      "source_span": [
+        8396,
+        9056
+      ],
+      "source_time_bounds": [
+        279.8666666666667,
+        301.8333333333333
+      ],
+      "source_frame_count": 21482,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              660
+            ]
+          ]
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "4229",
+      "file": "videos/4229.mp4",
+      "source_id": "complexvad-4229",
+      "split": "dev",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "1db69eccf7f67ed0707d2537e904be4da91e805694b51eef3c808d4c6f2c75c5",
+      "source_sha256": "a25e4feab26f961e9fa6839c417fba3ea8f25f931c1ef7dfd505afc85b530a6b",
+      "source_member": "Test/4229.mp4",
+      "annotation_sha256": "10f319f0f8b7727db93a22f3cb60699298ae927c46790e1fe9cf34ebf562edc3",
+      "source_span": [
+        8916,
+        9576
+      ],
+      "source_time_bounds": [
+        297.2,
+        319.1666666666667
+      ],
+      "source_frame_count": 12588,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              330
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4238",
+      "file": "videos/4238.mp4",
+      "source_id": "complexvad-4238",
+      "split": "dev",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "583ce1b8c99326e44fc08b72c5879cd1f99b513c2583da8a807e2219b8aa76c1",
+      "source_sha256": "a1eb98ade0949cf08a35908b64ea35a21f4d4a93a268bfad7eeeac6f77824b2f",
+      "source_member": "Test/4238.mp4",
+      "annotation_sha256": "612886ea9f349e2121d62efa8f24dcaba7a06b05405719f11a2748bd2a8f6e38",
+      "source_span": [
+        18790,
+        19450
+      ],
+      "source_time_bounds": [
+        626.3333333333334,
+        648.3
+      ],
+      "source_frame_count": 21602,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              320
+            ]
+          ]
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "4287",
+      "file": "videos/4287.mp4",
+      "source_id": "complexvad-4287",
+      "split": "holdout",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "a12ec64de5e98a9e13705f563ee8eeb287d1bfcacd16748cdf914a07386942d4",
+      "source_sha256": "c1985ba9fd8f0577a9fce09f6cfbc975a0b2dacb6c59644411056b3e32bf6bdb",
+      "source_member": "Test/4287.mp4",
+      "annotation_sha256": "533ede487910fb0733179f68052458f7652f451c6a60e352524affc96833d51a",
+      "source_span": [
+        3688,
+        4348
+      ],
+      "source_time_bounds": [
+        122.93333333333334,
+        144.9
+      ],
+      "source_frame_count": 9145,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              362
+            ]
+          ]
+        },
+        {
+          "category": "scooter",
+          "text": {
+            "en": "An unusual event involving a rider on a scooter.",
+            "zh": "检测涉及滑板车的异常事件",
+            "alt_en": "An abnormal incident involving a person with a kick scooter.",
+            "alt_zh": "有没有滑板车相关的异常情况"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "4256",
+      "file": "videos/4256.mp4",
+      "source_id": "complexvad-4256",
+      "split": "holdout",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "4165720cce42c0be082bcde77dfaa074efb43894505058b2b8a8a732fba748b7",
+      "source_sha256": "7915f1ebe024f980735ebe137eb7808d719d92cbcce40978317627b830a5cbfe",
+      "source_member": "Test/4256.mp4",
+      "annotation_sha256": "1f603f21b1e031645a136afcdad5591ba991acaac68ac6682de60dc5cf747367",
+      "source_span": [
+        11916,
+        12576
+      ],
+      "source_time_bounds": [
+        397.2,
+        419.1666666666667
+      ],
+      "source_frame_count": 22592,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              660
+            ]
+          ]
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "scooter",
+          "text": {
+            "en": "An unusual event involving a rider on a scooter.",
+            "zh": "检测涉及滑板车的异常事件",
+            "alt_en": "An abnormal incident involving a person with a kick scooter.",
+            "alt_zh": "有没有滑板车相关的异常情况"
+          },
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "id": "4218",
+      "file": "videos/4218.mp4",
+      "source_id": "complexvad-4218",
+      "split": "holdout",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "f9c954fcce970cacf2e9fac9302517083eca8d943867f78291ddd3667ec084bb",
+      "source_sha256": "95f2193f67ba8ad577fce0d27106f606cdde227134ea7a9f8e206e982e31ffb3",
+      "source_member": "Test/4218.mp4",
+      "annotation_sha256": "1e03a09c9b3e2095b28af3d94640a27771fe20a2eb46c6659dcbdd3bb49b52aa",
+      "source_span": [
+        7746,
+        8406
+      ],
+      "source_time_bounds": [
+        258.2,
+        280.1666666666667
+      ],
+      "source_frame_count": 21872,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "scooter",
+          "text": {
+            "en": "An unusual event involving a rider on a scooter.",
+            "zh": "检测涉及滑板车的异常事件",
+            "alt_en": "An abnormal incident involving a person with a kick scooter.",
+            "alt_zh": "有没有滑板车相关的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              238
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4289",
+      "file": "videos/4289.mp4",
+      "source_id": "complexvad-4289",
+      "split": "holdout",
+      "fps": 30.0,
+      "frame_count": 660,
+      "sha256": "89757d131fc997ddeebdb50f5b971c67ff557969858db2655624843f1c0dd7f1",
+      "source_sha256": "22550ef57ecca48b693d6c286ee75eaab0b4550d89f44137668d99ab8faa0d63",
+      "source_member": "Test/4289.mp4",
+      "annotation_sha256": "7f1aeff03523f10b6a131c3bb708922a74ff02a1e492ae59168dba9808760a33",
+      "source_span": [
+        9199,
+        9859
+      ],
+      "source_time_bounds": [
+        306.6333333333333,
+        328.6
+      ],
+      "source_frame_count": 22832,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "scooter",
+          "text": {
+            "en": "An unusual event involving a rider on a scooter.",
+            "zh": "检测涉及滑板车的异常事件",
+            "alt_en": "An abnormal incident involving a person with a kick scooter.",
+            "alt_zh": "有没有滑板车相关的异常情况"
+          },
+          "intervals": [
+            [
+              180,
+              302
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4272-context",
+      "file": "videos/4272-context.mp4",
+      "source_id": "complexvad-4272",
+      "split": "fit",
+      "fps": 30.0,
+      "frame_count": 210,
+      "sha256": "d83f9893656694c711210defa307a14c71d87af540d7b4d3e22dd939ab3efd94",
+      "source_sha256": "8a2bb7f80eb3c8b18e2f600dd6350e5c651fb7222d8659bff1834ccba2fc1c4f",
+      "source_member": "Test/4272.mp4",
+      "annotation_sha256": "effc6cc08de6fb43e7c0ee3949f91e6373bb18a149ad6c6611921961d14bb39e",
+      "source_span": [
+        4593,
+        4803
+      ],
+      "source_time_bounds": [
+        153.1,
+        160.06666666666666
+      ],
+      "source_frame_count": 23102,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        }
+      ],
+      "selection": "no publisher track anywhere in crop"
+    },
+    {
+      "id": "4229-context",
+      "file": "videos/4229-context.mp4",
+      "source_id": "complexvad-4229",
+      "split": "dev",
+      "fps": 30.0,
+      "frame_count": 210,
+      "sha256": "62d1f45450c2ea7164c863a12577b50f4b849652ed94f63058508632053f13d5",
+      "source_sha256": "a25e4feab26f961e9fa6839c417fba3ea8f25f931c1ef7dfd505afc85b530a6b",
+      "source_member": "Test/4229.mp4",
+      "annotation_sha256": "10f319f0f8b7727db93a22f3cb60699298ae927c46790e1fe9cf34ebf562edc3",
+      "source_span": [
+        8676,
+        8886
+      ],
+      "source_time_bounds": [
+        289.2,
+        296.1666666666667
+      ],
+      "source_frame_count": 12588,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        }
+      ],
+      "selection": "no publisher track anywhere in crop"
+    },
+    {
+      "id": "4287-context",
+      "file": "videos/4287-context.mp4",
+      "source_id": "complexvad-4287",
+      "split": "holdout",
+      "fps": 30.0,
+      "frame_count": 210,
+      "sha256": "60c3d743e75cf1a8c755e173b3c42aed5bf2440744035c80273e9ed78625b059",
+      "source_sha256": "c1985ba9fd8f0577a9fce09f6cfbc975a0b2dacb6c59644411056b3e32bf6bdb",
+      "source_member": "Test/4287.mp4",
+      "annotation_sha256": "533ede487910fb0733179f68052458f7652f451c6a60e352524affc96833d51a",
+      "source_span": [
+        3448,
+        3658
+      ],
+      "source_time_bounds": [
+        114.93333333333334,
+        121.9
+      ],
+      "source_frame_count": 9145,
+      "source_data_split": "Test",
+      "queries": [
+        {
+          "category": "car",
+          "text": {
+            "en": "An unusual event involving a car in the street scene.",
+            "zh": "检测涉及汽车的异常事件",
+            "alt_en": "A car is involved in an abnormal incident.",
+            "alt_zh": "有没有汽车参与的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "skateboard",
+          "text": {
+            "en": "An unusual event involving a person with a skateboard.",
+            "zh": "检测涉及滑板的异常事件",
+            "alt_en": "An abnormal incident involving someone on a skateboard.",
+            "alt_zh": "有没有滑板相关的异常情况"
+          },
+          "intervals": []
+        },
+        {
+          "category": "scooter",
+          "text": {
+            "en": "An unusual event involving a rider on a scooter.",
+            "zh": "检测涉及滑板车的异常事件",
+            "alt_en": "An abnormal incident involving a person with a kick scooter.",
+            "alt_zh": "有没有滑板车相关的异常情况"
+          },
+          "intervals": []
+        }
+      ],
+      "selection": "no publisher track anywhere in crop"
+    }
+  ]
+}

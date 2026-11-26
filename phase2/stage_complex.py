@@ -30,6 +30,21 @@ TEXT = {
 }
 
 
+def annotation_bytes(path, video):
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with ZipFile(RangeZip(URL, SIZE)) as archive:
+            member = archive.getinfo(f"annotations/{video}_annotation.json")
+            if member.file_size > 16_000_000:
+                raise ValueError("Unexpected publisher annotation size")
+            raw = archive.read(member)
+        json.loads(raw)
+        tmp = path.with_suffix(".partial")
+        tmp.write_bytes(raw)
+        tmp.replace(path)
+    return path.read_bytes()
+
+
 def sha(path):
     with path.open("rb") as stream:
         return file_digest(stream, "sha256").hexdigest()
@@ -99,7 +114,7 @@ def stage(root, annotation_root, only=None):
         if only and video != only:
             continue
         anno = annotation_root / f"{video}_annotation.json"
-        document = json.loads(anno.read_bytes())
+        document = json.loads(annotation_bytes(anno, video))
         labeled = labels(document)
         query_categories = CLASSES if split == "holdout" else CLASSES[:2]
         if split != "holdout" and labeled["scooter"]:

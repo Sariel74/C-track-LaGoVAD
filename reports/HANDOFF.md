@@ -37,3 +37,5 @@ UR Fall 仅为摄像机前的室内阶段性对照，少量数据和有限场景
 ## 历史交接
 
 上一阶段的完整交接见 Git 起点 `ed94ee02e6ebc670287b2be21daa7c55fcaa704b`。 [UCF 官方复现](UCF_OFFICIAL_RESULTS.md) [KTH 查询对照](C_TRACK_MODEL_RESEARCH.md)
+
+账号接续的最新状态、文件和断点续跑命令见 [第二阶段工作交接](C_TRACK_HANDOFF.md)。ComplexVAD 原视频下载与 13 个片段清单已完成，推理仍待核验。UR Fall 中英文联合训练已完成。
