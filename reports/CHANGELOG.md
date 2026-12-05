@@ -152,3 +152,8 @@
 ## 2026-11-27 · 现有模型优化
 
 - 新增普通活动参照、多尺度候选和三种融合策略，并接入统一入口。
+
+## 2026-12-05 · 队友交接文档
+
+- 新增 [项目总体说明](../docs/team_handoff/PROJECT_OVERVIEW.md)、[实验沿革](../docs/team_handoff/EXPERIMENT_HISTORY.md)、[下一步任务](../docs/team_handoff/NEXT_STEPS.md) 和 [运行指南](../docs/team_handoff/REPRODUCTION_GUIDE.md)。
+- 更新维护者交接与实验日志。模型、配置和实验结果文件保持原样。

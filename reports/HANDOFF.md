@@ -1,3 +1,39 @@
+# C-track-LaGoVAD 队友交接
+
+## 1. 本次任务
+
+2026-12-05。整理四份中文队友文档，核对统一入口、默认策略和各阶段实际结果。 [交接入口](../docs/team_handoff/PROJECT_OVERVIEW.md)
+
+## 2. 修改文件
+
+`docs/team_handoff/` 新增 [总体说明](../docs/team_handoff/PROJECT_OVERVIEW.md)、[实验沿革](../docs/team_handoff/EXPERIMENT_HISTORY.md)、[下一步](../docs/team_handoff/NEXT_STEPS.md) 和 [运行指南](../docs/team_handoff/REPRODUCTION_GUIDE.md)。同时登记实验日志及变更记录。
+
+## 3. 实验环境
+
+核对的本地环境为 Windows CPU，Python 3.14.7、PyTorch 2.15.0+cpu、Transformers 4.57.6、PyAV 19.0.2、NumPy 2.5.5、SciPy 1.18.1，CUDA 不可用。 [环境细节](../docs/team_handoff/REPRODUCTION_GUIDE.md)
+
+## 4. 实验设置
+
+本次未运行新实验。使用归档结果和现有配置作复核，验证 `final_delivery/infer.py --help` 的 CLI 入口。默认仍为 `frozen + raw`，原语查询、四套基础权重、零基第 4 帧起每 8 帧和锁定滞回。
+
+## 5. 实验结果
+
+旧记录复核确认室内原中文加权 mF1 0→.3333、示例区间 IoU .4898，街景英文 mF1 .2667→.0667，Avenue 六个短事件均 0/6。默认继续第五阶段冻结融合＋滞回。 [实测归档](../optimization/evidence/results.json) · [真实入口记录](../optimization/evidence/live.json)
+
+## 6. 问题与分析
+
+短事件、正常误报和新机位泛化仍需独立验收。原始媒体、权重和缓存按清单在本地获取或复用。比赛正式结果和字段待主办方数据与要求确认。
+
+## 7. 下一步
+
+队友先独立跑通中英文和空结果，再建立源／机位隔离的留出，最后用同条件对照定位短事件与误报问题。 [验收任务](../docs/team_handoff/NEXT_STEPS.md)
+
+## 8. Git 信息
+
+本次文档提交在 `exp/c-track-optimization-20261127`，核查基准为 GitHub 提交 `6e6b1316ed2f18377e253c16cc2a84b9a1dfae4c`。 [分支提交记录](https://github.com/Sariel74/C-track-LaGoVAD/commits/exp/c-track-optimization-20261127)
+
+## 上一轮交接存档
+
 # C-track-LaGoVAD 优化交接
 
 ## 1. 本次任务
